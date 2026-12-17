@@ -1,0 +1,1 @@
+Previous organization checks: all 40 runtime files match the uploaded archive byte for byte; six backend checks passed; baseline scores matched 774 saved test records to within 2.22e-16. English-interface checks are recorded separately. The Windows experiment is preserved without retraining.

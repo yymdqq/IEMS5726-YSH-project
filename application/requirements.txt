@@ -1,0 +1,2 @@
+-r ../source_code/requirements.txt
+streamlit>=1.40,<2

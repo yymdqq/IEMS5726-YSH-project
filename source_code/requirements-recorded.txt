@@ -1,0 +1,9 @@
+# Versions recorded by the uploaded Windows run. Python 3.11.0.
+numpy==2.4.6
+pandas==2.3.3
+scikit-learn==1.9.1
+joblib==1.6.0
+matplotlib==3.11.2
+tqdm==4.70.1
+torch==2.15.0
+streamlit>=1.40,<2
