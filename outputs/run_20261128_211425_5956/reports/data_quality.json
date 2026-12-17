@@ -1,0 +1,41 @@
+{
+  "source_file": "C:\\Users\\于沈豪\\Desktop\\sms+spam+collection\\SMSSpamCollection",
+  "content_name": "SMSSpamCollection",
+  "content_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+  "encoding": "utf-8-sig",
+  "parsed_rows": 5574,
+  "empty_rows_removed": 0,
+  "conflicting_groups_removed": 0,
+  "conflicting_rows_removed": 0,
+  "duplicate_rows_removed": 415,
+  "clean_rows": 5159,
+  "class_counts": {
+    "ham": 4517,
+    "spam": 642
+  },
+  "deduplication": "Unicode NFKC + casefold + whitespace; conflicting groups dropped",
+  "limitation": "Exact normalized duplicates are removed; near-duplicate templates may remain.",
+  "no_normalized_duplicates_across_partitions": true,
+  "partitions": {
+    "train": {
+      "rows": 3353,
+      "ham": 2935,
+      "spam": 418
+    },
+    "validation": {
+      "rows": 516,
+      "ham": 452,
+      "spam": 64
+    },
+    "calibration": {
+      "rows": 516,
+      "ham": 452,
+      "spam": 64
+    },
+    "test": {
+      "rows": 774,
+      "ham": 678,
+      "spam": 96
+    }
+  }
+}

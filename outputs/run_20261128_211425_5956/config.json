@@ -1,0 +1,32 @@
+{
+  "settings": {
+    "data_dir": "C:\\Users\\于沈豪\\Desktop\\sms+spam+collection",
+    "output_dir": "C:\\Users\\于沈豪\\Desktop\\sms+spam+collection\\outputs",
+    "run_name": null,
+    "models": "both",
+    "epochs": 15,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "patience": 4,
+    "target_fpr": 0.01,
+    "seed": 42,
+    "device": "cpu",
+    "threads": 4,
+    "max_length": 128,
+    "max_vocab": 10000,
+    "embedding_dim": 64,
+    "channels": 64,
+    "dropout": 0.5
+  },
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2",
+    "tqdm": "4.70.1",
+    "torch": "2.15.0"
+  },
+  "python": "3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0"
+}

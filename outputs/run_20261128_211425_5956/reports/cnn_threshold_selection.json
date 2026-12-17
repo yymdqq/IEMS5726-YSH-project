@@ -1,0 +1,43 @@
+{
+  "selected_on": "calibration",
+  "target_empirical_ham_fpr": 0.01,
+  "calibration_ham_count": 452,
+  "max_allowed_calibration_fp": 4,
+  "selection_rule": "Maximize spam recall subject to empirical ham FPR constraint; ties prefer fewer FP then higher threshold.",
+  "score_semantics": "Uncalibrated model score; spam iff score > threshold.",
+  "limitation": "The FPR constraint is empirical on calibration data, not a guarantee on test or future messages.",
+  "calibration_controlled_metrics": {
+    "threshold": 0.6190662980079651,
+    "samples": 516,
+    "accuracy": 0.9864341085271318,
+    "spam_precision": 0.9384615384615385,
+    "spam_recall": 0.953125,
+    "spam_f1": 0.9457364341085271,
+    "macro_f1": 0.9689922480620154,
+    "average_precision": 0.9829041278415922,
+    "roc_auc": 0.9974073561946902,
+    "ham_false_positive_rate": 0.008849557522123894,
+    "spam_false_negative_rate": 0.046875,
+    "tn": 448,
+    "fp": 4,
+    "fn": 3,
+    "tp": 61
+  },
+  "calibration_default_metrics": {
+    "threshold": 0.5,
+    "samples": 516,
+    "accuracy": 0.9844961240310077,
+    "spam_precision": 0.9117647058823529,
+    "spam_recall": 0.96875,
+    "spam_f1": 0.9393939393939394,
+    "macro_f1": 0.9652525252525253,
+    "average_precision": 0.9829041278415922,
+    "roc_auc": 0.9974073561946902,
+    "ham_false_positive_rate": 0.01327433628318584,
+    "spam_false_negative_rate": 0.03125,
+    "tn": 446,
+    "fp": 6,
+    "fn": 2,
+    "tp": 62
+  }
+}

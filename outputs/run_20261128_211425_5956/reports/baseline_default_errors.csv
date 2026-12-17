@@ -1,0 +1,15 @@
+﻿message_id,label,label_id,text,spam_score,threshold,predicted_label,outcome
+f881a16735d5fbc84fe139af90add440d08d2c95f1e77c4397c82f42bdfa1cf6,ham,0,Glad to see your reply.,0.6067054562050089,0.5,spam,FP
+d2a7efef87ddc1b60795a269df8886d598d1e81d104d8bb54c65a1f409647696,spam,1,Sorry I missed your call let's talk when you have the time. I'm on 07090201529,0.06638998975584993,0.5,ham,FN
+cf3ec2e3ddb704de3e95dfedb2ed94a0bb7df9bd00011c34340bb75d112afcb6,spam,1,Hi I'm sue. I am 20 years old and work as a lapdancer. I love sex. Text me live - I'm i my bedroom now. text SUE to 89555. By TextOperator G2 1DA 150ppmsg 18+,0.1638552049112074,0.5,ham,FN
+4869ecfc56497b63d6a38d642f95fe8190709e1924c13ea2dfbb55d4f7770f71,ham,0,hanks lotsly!,0.8913675008213929,0.5,spam,FP
+e3d64cea3fbff28dbbb479cfb7a8fb24584bc2686d802823da570f3df3fb512d,spam,1,Babe: U want me dont u baby! Im nasty and have a thing 4 filthyguys. Fancy a rude time with a sexy bitch. How about we go slo n hard! Txt XXX SLO(4msgs),0.33158943644883465,0.5,ham,FN
+e6177ded2cbee8c28df560476ea7dbec608ca5a4cf353fb8628357656b2adae8,ham,0,Your brother is a genius,0.5777829456503952,0.5,spam,FP
+99f337f26e094cd31b9cd75aaca55144f5497c43bdab45e30e732fdd1719172e,spam,1,ASKED 3MOBILE IF 0870 CHATLINES INCLU IN FREE MINS. INDIA CUST SERVs SED YES. L8ER GOT MEGA BILL. 3 DONT GIV A SHIT. BAILIFF DUE IN DAYS. I O £250 3 WANT £800,0.4941205060188878,0.5,ham,FN
+6b670ba97072113d2fe04c637dc0e527393b614c8676fb57347af4fd65e89553,spam,1,"SMS. ac JSco: Energy is high, but u may not know where 2channel it. 2day ur leadership skills r strong. Psychic? Reply ANS w/question. End? Reply END JSCO",0.4687245576854364,0.5,ham,FN
+05abd7f122fad86ea097fd715c99ab3548f06a37ee9ee44c6191dfa86e228219,ham,0,"Please protect yourself from e-threats. SIB never asks for sensitive information like Passwords,ATM/SMS PIN thru email. Never share your password with anybody.",0.6040850082095155,0.5,spam,FP
+b5e52a8112858d3385a96b35e2e8eb1ac6be5c1ac8e1d58537a8463ab6d9e321,spam,1,thesmszone.com lets you send free anonymous and masked messages..im sending this message from there..do you see the potential for abuse???,0.49894842728505584,0.5,ham,FN
+d1b01fc049e49622f5385c28957ea7a13438287b3080ac6431fd6cd648adc673,ham,0,Your daily text from me – a favour this time,0.5160969128699632,0.5,spam,FP
+f306b1909aa7257ca1816ecef1427355799936730be4537fc8dcd4fb77a70b79,spam,1,Guess who am I?This is the first time I created a web page WWW.ASJESUS.COM read all I wrote. I'm waiting for your opinions. I want to be your friend 1/1,0.2834282818762774,0.5,ham,FN
+a5a84764a04b2b1a5f0e63df39b653783e5037f8bf32ce77061863cde279a6b8,spam,1,"Hi this is Amy, we will be sending you a free phone number in a couple of days, which will give you an access to all the adult parties...",0.26256848280465883,0.5,ham,FN
+24607fe69ff4df94c98dcc7612247375ce40f5129add0e4314ec6ffbcde35ec8,ham,0,Dont you have message offer,0.558270106917762,0.5,spam,FP

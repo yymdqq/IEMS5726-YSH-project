@@ -1,0 +1,24 @@
+﻿message_id,label,label_id,text,spam_score,threshold,predicted_label,outcome
+614db6c285b162c16159d83d80ecc55fc7f30eb3765f9aa27c79a486d3c79dc1,ham,0,Yes.. now only saw your message..,0.83418554,0.5,spam,FP
+fd1a20b920442645b3cfb2ee91c137968635ca0ebc86abd4cf6ab5e2368a9eb6,ham,0,"Damn, poor zac doesn't stand a chance",0.9461336,0.5,spam,FP
+f881a16735d5fbc84fe139af90add440d08d2c95f1e77c4397c82f42bdfa1cf6,ham,0,Glad to see your reply.,0.5508683,0.5,spam,FP
+d2a7efef87ddc1b60795a269df8886d598d1e81d104d8bb54c65a1f409647696,spam,1,Sorry I missed your call let's talk when you have the time. I'm on 07090201529,0.06767619,0.5,ham,FN
+ee80faa25ec7b553395c28db32ca281d187aa6bee6bacc12f15294360a3d47c6,ham,0,No chikku nt yet.. Ya i'm free,0.7733011,0.5,spam,FP
+cf3ec2e3ddb704de3e95dfedb2ed94a0bb7df9bd00011c34340bb75d112afcb6,spam,1,Hi I'm sue. I am 20 years old and work as a lapdancer. I love sex. Text me live - I'm i my bedroom now. text SUE to 89555. By TextOperator G2 1DA 150ppmsg 18+,0.0035315056,0.5,ham,FN
+4869ecfc56497b63d6a38d642f95fe8190709e1924c13ea2dfbb55d4f7770f71,ham,0,hanks lotsly!,0.5169601,0.5,spam,FP
+759fb55f0c45a522356f8f97b6d7d7952e54f97c88827b64af6affd0cd7d0da0,ham,0,Wot u up 2? Thout u were gonna call me!! Txt bak luv K,0.6997617,0.5,spam,FP
+e3d64cea3fbff28dbbb479cfb7a8fb24584bc2686d802823da570f3df3fb512d,spam,1,Babe: U want me dont u baby! Im nasty and have a thing 4 filthyguys. Fancy a rude time with a sexy bitch. How about we go slo n hard! Txt XXX SLO(4msgs),0.40164313,0.5,ham,FN
+b5b6763fd986a86724851aaed42199714b9b4a65540e07eba089c4f3e0ce5c8f,ham,0,Actually getting ready to leave the house.,0.5222794,0.5,spam,FP
+00ee0e75407ba69e591a421023b26053111524a1b6dd7387a62e97389627794b,ham,0,S:)8 min to go for lunch:),0.7182946,0.5,spam,FP
+6b670ba97072113d2fe04c637dc0e527393b614c8676fb57347af4fd65e89553,spam,1,"SMS. ac JSco: Energy is high, but u may not know where 2channel it. 2day ur leadership skills r strong. Psychic? Reply ANS w/question. End? Reply END JSCO",0.05422743,0.5,ham,FN
+82ac10a09722b91c79396788e6844fc9b1308f2bd606b7d621fa1ce435fb6995,spam,1,"FreeMsg Hey U, i just got 1 of these video/pic fones, reply WILD to this txt & ill send U my pics, hurry up Im so bored at work xxx (18 150p/rcvd STOP2stop)",0.27054912,0.5,ham,FN
+05abd7f122fad86ea097fd715c99ab3548f06a37ee9ee44c6191dfa86e228219,ham,0,"Please protect yourself from e-threats. SIB never asks for sensitive information like Passwords,ATM/SMS PIN thru email. Never share your password with anybody.",0.59574753,0.5,spam,FP
+a975b1feb4df2c224385f63b0ef7a4966e675906ccaf3417470b7889c9d0729a,spam,1,"FREE GAME. Get Rayman Golf 4 FREE from the O2 Games Arcade. 1st get UR games settings. Reply POST, then save & activ8. Press 0 key for Arcade. Termsapply",0.15197468,0.5,ham,FN
+8a34d7d0bcde994adcbfef25e6f1ced4b16fca3a8505f1079951065886616a45,spam,1,Hey I am really horny want to chat or see me naked text hot to 69698 text charged at 150pm to unsubscribe text stop 69698,0.16694994,0.5,ham,FN
+f306b1909aa7257ca1816ecef1427355799936730be4537fc8dcd4fb77a70b79,spam,1,Guess who am I?This is the first time I created a web page WWW.ASJESUS.COM read all I wrote. I'm waiting for your opinions. I want to be your friend 1/1,0.0074071395,0.5,ham,FN
+183f418b9f2e1c06eeff5113021dc7e1124940f5cb544f36005e0aabb5a42015,ham,0,Jordan got voted out last nite!,0.51187193,0.5,spam,FP
+424fe5b5026e0f5bd2cef874ef867883b0d7c7fab81d0241b07b4bded772d1f4,ham,0,Happy new years melody!,0.72637206,0.5,spam,FP
+a5a84764a04b2b1a5f0e63df39b653783e5037f8bf32ce77061863cde279a6b8,spam,1,"Hi this is Amy, we will be sending you a free phone number in a couple of days, which will give you an access to all the adult parties...",0.27416945,0.5,ham,FN
+64d937bd145b6a9a82ac110088a0bf79103600fe63cb6573d3a25e4b15ec02de,ham,0,"It‘s reassuring, in this crazy world.",0.57470477,0.5,spam,FP
+890bba29d84878a5bded807e13613bdb3eae82e9a9623f2e779eb3ec59a3d95f,spam,1,"Rock yr chik. Get 100's of filthy films &XXX pics on yr phone now. rply FILTH to 69669. Saristar Ltd, E14 9YT 08701752560. 450p per 5 days. Stop2 cancel",0.2081662,0.5,ham,FN
+402c2a404ec85a4bdf45e18596e491adb5b6aa4a7cfd691899f8fbba597b2de1,ham,0,CERI U REBEL! SWEET DREAMZ ME LITTLE BUDDY!! C YA 2MORO! WHO NEEDS BLOKES,0.78651,0.5,spam,FP

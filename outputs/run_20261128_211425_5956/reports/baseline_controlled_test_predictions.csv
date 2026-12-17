@@ -1,0 +1,775 @@
+﻿message_id,label,label_id,text,spam_score,threshold,predicted_label,outcome
+3342d24a2986eb11b46c1a9a492ca2bd33871ace0aa629efa78b0b2d433cb9b5,ham,0,Ugh just got outta class,0.029646521745414777,0.6874010331930496,ham,TN
+a722db38b8bdbb870ec777fae44b6ac6216aac7a427b4afdbe4be239f5176a17,ham,0,Yo im right by yo work,0.028208458646471868,0.6874010331930496,ham,TN
+933aff5af3efb15bdfbff0104cea51343f655cb33bf79cbc30e0d0c5650e88bd,ham,0,Sorry i've not gone to that place. I.ll do so tomorrow. Really sorry.,0.010781673554608477,0.6874010331930496,ham,TN
+56641ea5c002a361f2926555dac8aadc4df4e2e85e3c11db4db02a74efc4edc5,ham,0,Yes da. Any plm at ur office,0.03813004559534335,0.6874010331930496,ham,TN
+ef0529fa38374d307d5cc4cbeed0f80dd9ae757e1651c70243c9f7d922048fdc,ham,0,Horrible gal. Me in sch doing some stuff. How come u got mc?,0.015410540017609168,0.6874010331930496,ham,TN
+8b80f662c0880823e9bb7d2fe2e0b12cf02faf7ef85ee4c0c50247661a14954e,ham,0,"Alright, we're all set here, text the man",0.14804111260804306,0.6874010331930496,ham,TN
+d3a43870c81c0149dd8e6bed714f4043b275f7ce746753d4b8f75845bf604b85,ham,0,"Good afternoon, my love ! Any job prospects ? Are you missing me ? What do you do ? Are you being lazy and bleak, hmmm ? Or happy and filled with my love ?",0.037829090964671026,0.6874010331930496,ham,TN
+20ebc7dd416491b0a188c25f0fc8af75a2c6066fd3ac4a28ca6f2a656943a234,ham,0,Yes i will be there. Glad you made it.,0.04352846500642926,0.6874010331930496,ham,TN
+e3d8fa62763309b3f44e6bbd25081d8e9348d4edba08e0e86a0bd4d42e3e690a,ham,0,Arun can u transfr me d amt,0.024771615227811922,0.6874010331930496,ham,TN
+9eba2a762791968f79cdc8862b6c836e94fdc855fb46ecc72358230f9e78e62c,ham,0,Ok. Every night take a warm bath drink a cup of milk and you'll see a work of magic. You still need to loose weight. Just so that you know,0.049352045277152895,0.6874010331930496,ham,TN
+6ddd562690fea74e7e9028353304dee0c4d122206a714eda3f9be04d8da341e6,ham,0,Whom you waited for yesterday,0.1209673940216851,0.6874010331930496,ham,TN
+0e41dfbe55460ca65e7897f70665675d544aa99b4aa6e299aa0b15ab364784fe,spam,1,Promotion Number: 8714714 - UR awarded a City Break and could WIN a £200 Summer Shopping spree every WK. Txt STORE to 88039 . SkilGme. TsCs087147403231Winawk!Age16 £1.50perWKsub,0.9656236705139597,0.6874010331930496,spam,TP
+b04bd2bc603b613f49d1781ca5648f488e3e1c9c16f7cad56614eb7fe8f913e2,ham,0,I'm going out to buy mum's present ar.,0.05554417503723475,0.6874010331930496,ham,TN
+3228fb9ca6835c98bbc351d80981a9ba143ec3b8b91cc2f8d49cf720dbf0b839,ham,0,"I am late,so call you tomorrow morning.take care sweet dreams....u and me...ummifying...bye.",0.016885119233961594,0.6874010331930496,ham,TN
+ace0d718dc3a785c1c8892173fd619a060b213ab8f9877db8d0ba0634665053d,ham,0,I had it already..sabarish asked me to go..,0.021433086026708216,0.6874010331930496,ham,TN
+de2ca275ff2d3c0c7539cd528fc8d25284fda902104aca93492984fbc2c23d4d,ham,0,Omg you can make a wedding chapel in frontierville? Why do they get all the good stuff?,0.06473347272604453,0.6874010331930496,ham,TN
+1283413f88f8e7cc06fa4c1b6f60241758ee3ad38732978e12b12e0b068a5540,ham,0,"Hey... Thk we juz go accordin to wat we discussed yest lor, except no kb on sun... Cos there's nt much lesson to go if we attend kb on sat...",0.036726374889549676,0.6874010331930496,ham,TN
+0fa155230804c6b00e38e0cc15bc7847fdd1b26f1479f7e9f697e868d891175a,spam,1,Do you want a new video handset? 750 anytime any network mins? Half Price Line Rental? Camcorder? Reply or call 08000930705 for delivery tomorrow,0.9407904251856081,0.6874010331930496,spam,TP
+de90291c4052fdc47131aee76f4232b16156fac411fbdb0ce68c65d5eee6f8ff,ham,0,Life style garments account no please.,0.23344142267885237,0.6874010331930496,ham,TN
+72643348c4e061e54c6624cffd45a438a375b28f3884afbd1be2052ea0beb74d,ham,0,Have a good evening! Ttyl,0.15693577143950085,0.6874010331930496,ham,TN
+6d95a09c5dcb9c37df7b05af5adde3106170777e6bdcdacd32a9e9d4e2690eb1,ham,0,Stupid auto correct on my phone,0.05668670366655147,0.6874010331930496,ham,TN
+2429f7466c5c2e4a8cda040e1f9284ccab487471cb2f3e2248f9138a42573a72,ham,0,Cps is causing the outages to conserve energy.,0.30486429390893,0.6874010331930496,ham,TN
+76e014dcca3bc68e81fcb86b8d8b0db3548083af7ce2bcc489b0fc01d7d2b2a4,ham,0,Ü still got lessons?  Ü in sch?,0.01570455671314463,0.6874010331930496,ham,TN
+7adf94daa2a8e9809e0a0a23fd14fedb754a472a18bb6e83ac4b2d4dd77da6b0,ham,0,"I don,t think so. You don't need to be going out that late on a school night. ESPECIALLY when the one class you have is the one you missed last wednesday and probably failed a test in on friday",0.03662550279620087,0.6874010331930496,ham,TN
+e51e1953cef48e92fd42c1c021d173b3629a92e9afc302fdf734b26abdbe634b,spam,1,Bored housewives! Chat n date now! 0871750.77.11! BT-national rate 10p/min only from landlines!,0.9567536677895927,0.6874010331930496,spam,TP
+2d1ff757a2fcf1d46e4e4072afdade5f6d25cd4fdea575970024f64e56d3e54f,ham,0,They did't play one day last year know even though they have very good team.. Like india.,0.05131659587377423,0.6874010331930496,ham,TN
+5c5de294422bb37748efb9726f91a67e9cfbc7c7202493af0c9d5b7d900020f7,ham,0,NEFT Transaction with reference number  &lt;#&gt;  for Rs. &lt;DECIMAL&gt;  has been credited to the beneficiary account on  &lt;#&gt;  at  &lt;TIME&gt; : &lt;#&gt;,0.03714552224811368,0.6874010331930496,ham,TN
+95a650d146750f995f395cca9ac9c241e578f02b143bb00afb5c0badefe6f183,ham,0,When're you guys getting back? G said you were thinking about not staying for mcr,0.06056675014295375,0.6874010331930496,ham,TN
+8ef1200b5c50f60e092a53cd981253a66409ad5b80dd548199b96c3a2f84beb5,ham,0,Let me know when you've got the money so carlos can make the call,0.042799251346115494,0.6874010331930496,ham,TN
+cb4ded43911cdb22fe5fd2a49abd652f57013356b9711d9db673021157c4abfc,ham,0,Even i cant close my eyes you are in me our vava playing umma :-D,0.030572929330324912,0.6874010331930496,ham,TN
+614db6c285b162c16159d83d80ecc55fc7f30eb3765f9aa27c79a486d3c79dc1,ham,0,Yes.. now only saw your message..,0.45465801973601755,0.6874010331930496,ham,TN
+15baffd17afb2c9469f42f6fc955c66b465ba4f644ced245477cd67bb96c42e1,ham,0,PS U no ur a grown up now right?,0.07610272729582213,0.6874010331930496,ham,TN
+e2e665794952ba5d58778866708cd26a72cea3aa5e82425e256d96d5d90617f7,ham,0,"It's wylie, you in tampa or sarasota?",0.047847345044476006,0.6874010331930496,ham,TN
+6615fbd414795a954997d1265d2b017f789f70f435aaf67bfe6bbe5846836109,ham,0,Its ok my arm is feeling weak cuz i got a shot so we can go another time,0.0063756045677479485,0.6874010331930496,ham,TN
+6121088f73d73a5fce92013527f6c71aea56d164b0306e678816a8356ee87f02,ham,0,Amazing : If you rearrange these letters it gives the same meaning... Dormitory = Dirty room Astronomer = Moon starer The eyes = They see Election results = Lies lets recount Mother-in-law = Woman Hitler Eleven plus two =Twelve plus one Its Amazing... !:-),0.0828106793066359,0.6874010331930496,ham,TN
+ac3310f8e26fca34eb9327a211e672c6b215afc30366ba43de6baf04023d546f,ham,0,K. I will sent it again,0.01473396253531592,0.6874010331930496,ham,TN
+fd1a20b920442645b3cfb2ee91c137968635ca0ebc86abd4cf6ab5e2368a9eb6,ham,0,"Damn, poor zac doesn't stand a chance",0.13887524932561515,0.6874010331930496,ham,TN
+21f1aef22106d56472c48380db1396484a73b57d266d8d1b80040ea12f3612fe,ham,0,Ffffffffff. Alright no way I can meet up with you sooner?,0.023276697246756954,0.6874010331930496,ham,TN
+e31d839b40231ce840538a62019ffd8d8bfc7657d3b1c6e4565db3b6d9c6e4d1,ham,0,Its sunny in california. The weather's just cool,0.022587027198452413,0.6874010331930496,ham,TN
+b07ddcf5b8886dfce0ababd60ff8e45e3e86807523d4d0f3c931211b98c9bcf6,ham,0,"No i'm not. I can't give you everything you want and need. You actually could do better for yourself on yor own--you've got more money than i do. I can't get work, i can't get a man, i can't pay the rent, i can't even fill my fucking gas tank. yes, i'm stressed and depressed. I didn't even call home for thanksgiving cuz i'll have to tell them i,m up to nothing.",0.03509475973558743,0.6874010331930496,ham,TN
+e4c5604adb0d1b0ecc6f0fe42115ac907e4a6048b8311e3343ab1a696126983a,spam,1,Want explicit SEX in 30 secs? Ring 02073162414 now! Costs 20p/min Gsex POBOX 2667 WC1N 3XX,0.8423311351507051,0.6874010331930496,spam,TP
+654f61b39813d2236566308e4e0aeaaaf1983155ebf9fd50e8b6a6225fbe1f43,ham,0,Senthil group company Apnt 5pm.,0.07381595011970624,0.6874010331930496,ham,TN
+3f529111a5bc70fb64120c844e4f3a1f53b7efba98e1c96c8f5ca7bbe863767f,ham,0,"Hi elaine, is today's meeting confirmed?",0.05000860839562827,0.6874010331930496,ham,TN
+50dd609f78583a694b93713969c8a49b7bea9d56f3d82cb0ca2dd29750721872,ham,0,Poor girl can't go one day lmao,0.03721999857721419,0.6874010331930496,ham,TN
+cae3d1b415e39ab76017e15ff01e3a291bd38854197b9f4ffd7bdaefac2d78c9,ham,0,So when you gonna get rimac access ,0.03568857169983042,0.6874010331930496,ham,TN
+f80a068194bcf91f809c2d3a5c3905110d79f80a2631e481c5dd3d1ef1cc8708,ham,0,I like you peoples very much:) but am very shy pa.,0.008841528767253914,0.6874010331930496,ham,TN
+75364e65c9a687f0d660dee3cafd3e7c1d1e0272ccfe4f51cd0439cf2834474a,ham,0,Text her. If she doesnt reply let me know so i can have her log in,0.053261777494144354,0.6874010331930496,ham,TN
+b404f5c7c9685799a5f4064a93e2c96db8b0cde2657c9a36cee95deb5daea670,ham,0,I attended but nothing is there.,0.012721091919986596,0.6874010331930496,ham,TN
+0b834578e6a71c2711c1552012d0919940af747efcfa1d96f7239bc7d359a3fe,ham,0,Neshanth..tel me who r u?,0.05191666920801954,0.6874010331930496,ham,TN
+48aeff4be5c09eb3e47b5d27ba9894800eb17f5686c4231fd53a7054f3f690c6,ham,0,But really quite funny lor wat... Then u shd haf run shorter distance wat...,0.013658227668047439,0.6874010331930496,ham,TN
+a9cbdf61e12fb6cacd44bf1b669b48071d2a5816becbef6f92d4e69a9e63c317,ham,0,Are you wet right now?,0.06488219452383383,0.6874010331930496,ham,TN
+be4d80b7f33f4659032c076b3648b56f05370ee8d05918a0ce7e975b8c4da6b0,ham,0,"""HEY KATE, HOPE UR OK... WILL GIVE U A BUZ WEDLUNCH. GO OUTSOMEWHERE 4 ADRINK IN TOWN..CUD GO 2WATERSHD 4 A BIT? PPL FROMWRK WILL BTHERE. LOVE PETEXXX.""",0.03409211092695108,0.6874010331930496,ham,TN
+687c17a7326c8bdc127def8a4ad7526c85bd96f212c0e6645b5affcd9e82de60,ham,0,"""HEY DAS COOL... IKNOW ALL 2 WELLDA PERIL OF STUDENTFINANCIAL CRISIS!SPK 2 U L8R.""",0.2679938008862381,0.6874010331930496,ham,TN
+d9287e046b2ea2244634da224fce57aa4847bff692c8398863fd2f670596a4ea,ham,0,Reading gud habit.. Nan bari hudgi yorge pataistha ertini kano:-),0.04742528658800965,0.6874010331930496,ham,TN
+d7eeb38f54e88fde8e2b280f23d62d09f4b8157e1c70fd3cab33ba8d4e9a3052,ham,0,Oh thanks a lot..i already bought 2 eggs ..,0.05573832733839163,0.6874010331930496,ham,TN
+d7bd6d59569d64d45f2a162e15c04707a9199abfc495229b753f3968353d6751,ham,0,Guai... Ü shd haf seen him when he's naughty... Ü so free today? Can go jogging...,0.04407670559647134,0.6874010331930496,ham,TN
+5d6a16d57037c2e2ea12e8594bc0e9dc3a10f44e5a36f04a1acc9f193d8ad4f0,ham,0,Yo you around? A friend of mine's lookin to pick up later tonight,0.06628318811804262,0.6874010331930496,ham,TN
+80d0ee72c79368da112f3e9e22561e419fab3195829935280ea1ff4c96e09855,ham,0,";-( oh well, c u later",0.03466145440523471,0.6874010331930496,ham,TN
+eb0b4b60cc9fc36e6bb6582252bb06c03a3590e828d4d7272427303dc9475a67,ham,0,Boy you best get yo ass out here quick,0.042614938682052364,0.6874010331930496,ham,TN
+3c2691eb609b76b1c411f96eec0a04b04df52561f696d4d06b214c0c56b69c40,ham,0,Hey company elama po mudyadhu.,0.09867863239802964,0.6874010331930496,ham,TN
+2ca93321860a697c0c3b25453de9aa7b93f02ae9f5d2c182d1b4b617bcdcbffd,ham,0,Yup ok thanx...,0.016130393652712436,0.6874010331930496,ham,TN
+2dc539a6d8c51e3a9452f3a0a08e38061fc812f025105dce6600662844db2c88,ham,0,I am waiting for your call sir.,0.10553036809925673,0.6874010331930496,ham,TN
+f55ca03fcb841d5e41376398af001052aaf6d75edf3a7a3461cce3b64fcfa449,ham,0,Yeah I imagine he would be really gentle. Unlike the other docs who treat their patients like turkeys.,0.026955932619480996,0.6874010331930496,ham,TN
+ab22fbb89204f2f5b0e70d8e671d93a4e0c36031d8771c645e3f78ce76611e00,ham,0,Huh but i cant go 2 ur house empty handed right?,0.042590411548249815,0.6874010331930496,ham,TN
+eec8083b5b508cb74a2725f1122658800cb7fe34cf1cdab641d5472b1d8830b5,ham,0,Hey gals.. Anyone of u going down to e driving centre tmr?,0.0737586839245536,0.6874010331930496,ham,TN
+5551aad4fb04e2826f3e1fd3303648e4f801bfb0e03eac7cb0ba30a08eb53980,ham,0,How do you guys go to see movies on your side.,0.24267142792098098,0.6874010331930496,ham,TN
+f3c1e6c701a9fd31d70e772b2089f80d5b5544467a7b72a9ae1feb5c30954555,ham,0,I will be outside office take all from there,0.04764447403143099,0.6874010331930496,ham,TN
+e7a103917da8bbb029efcb19c4cbd427dfb6f143a722fb0d2d43950f7d59ec85,ham,0,"Yes, i'm small kid.. And boost is the secret of my energy..",0.035211867059922984,0.6874010331930496,ham,TN
+3b14d966bbbf1270545229c69ced2ef13dc29522e0c9f40dc41a5639c9b9cd93,ham,0,O we cant see if we can join denis and mina? Or does denis want alone time,0.053062297008578625,0.6874010331930496,ham,TN
+79b173b1352ba5daf1c6ddba5538d995050a521bb550318a9158da412f3671ee,spam,1,Block Breaker now comes in deluxe format with new features and great graphics from T-Mobile. Buy for just £5 by replying GET BBDELUXE and take the challenge,0.9270950605392367,0.6874010331930496,spam,TP
+c169c57c18d8dbc257e8383f5430c0d1347b86a4b6b1ae593f4d1bd9d24aa5dc,ham,0,I knew it... U slept v late yest? Wake up so late...,0.012757410052006025,0.6874010331930496,ham,TN
+f3ea0b629a7c8a5c944a57361e72cbe7283afbd23efdc8184612be2502dc5b7d,ham,0,Pls clarify back if an open return ticket that i have can be preponed for me to go back to kerala.,0.05544224376555759,0.6874010331930496,ham,TN
+55fd8991de9f4935d1d90d22088db7a92ad556a9cdc3aa606a5fbc5a4c83a6c2,ham,0,Pls send me your address sir.,0.09180637343213438,0.6874010331930496,ham,TN
+b21803bf9feb87ecefa7d830d74adc58b3f1ec027e940d18085a7e455cc328c8,ham,0,"Good evening Sir, Al Salam Wahleykkum.sharing a happy news.By the grace of God, i got an offer from Tayseer,TISSCO and i joined.Hope you are fine.Inshah Allah,meet you sometime.Rakhesh,visitor from India.",0.050797298910677434,0.6874010331930496,ham,TN
+22547a4904bdfc3a78ee4bad6dabbee4516cda82e12edbcc9d3ab32b5e1b8807,ham,0,Aiyo u so poor thing... Then u dun wan 2 eat? U bathe already?,0.034197088306124744,0.6874010331930496,ham,TN
+d1052e257305cdb0ac24a02c01fc314c9d8459c84abe1d4e076bb25abe984445,ham,0,"Very hurting n meaningful lines ever: ""I compromised everything for my love, But at d end my love compromised me for everything:-("".. Gud mornin:-)",0.008783416084364701,0.6874010331930496,ham,TN
+14d79a7918e35dc13930f2a2e152c735eeabb3636d03dade2e2384a9a7a8fdde,ham,0,i dnt wnt to tlk wid u,0.050602357553320196,0.6874010331930496,ham,TN
+a374cfa0fc45f47759dfdba8f89e28c8161c9d42e6f9ad0d56d05e5af74ca335,spam,1,"This is the 2nd time we have tried 2 contact u. U have won the 750 Pound prize. 2 claim is easy, call 08712101358 NOW! Only 10p per min. BT-national-rate",0.9765647158105052,0.6874010331930496,spam,TP
+f7ea54f4ef992dc29cc7fe7fb11003f0efb7af9a511a6e87c4453412114114b5,ham,0,I think asking for a gym is the excuse for lazy people. I jog.,0.045646904573322586,0.6874010331930496,ham,TN
+5cedce05fccef537403aacb166aa2f924171943083f5e20e8293ce7b2f5638b9,ham,0,Nothing spl..wat abt u and whr ru?,0.054097519580974585,0.6874010331930496,ham,TN
+41f633ab98e1068f7b6b449424f798ff7b206849e43c9ea78b749e6d0ca4afbd,spam,1,ree entry in 2 a weekly comp for a chance to win an ipod. Txt POD to 80182 to get entry (std txt rate) T&C's apply 08452810073 for details 18+,0.9525770884513488,0.6874010331930496,spam,TP
+ab00b09f50a4ce65c6cf40ce76368af9828c58ea122305c910a0c467946801a8,ham,0,S'fine. Anytime. All the best with it.,0.08420007973242152,0.6874010331930496,ham,TN
+b8c621cb114bdecd6405cc77fe944a254d6161e3cdc5e35cfb04514bc52a9dc5,ham,0,This single single answers are we fighting? Plus i said am broke and you didnt reply,0.06309267245719274,0.6874010331930496,ham,TN
+0c5ad9fd3cdb09ee25a0f0b3ae09b298dee01805f172f382c88eb826a7b6507a,ham,0,He dint tell anything. He is angry on me that why you told to abi.,0.023584648412663972,0.6874010331930496,ham,TN
+9a9332a4b0dd8c3a08bc9ef03cf68e8c83f8944b0e93423c7462e2f6a02b7d2e,ham,0,Also track down any lighters you can find,0.12092890672564946,0.6874010331930496,ham,TN
+3518d80db2b892cb9220fd08cd9fa2fe9e95457aba7273d1eb101b8084147ae3,ham,0,What you need. You have a person to give na.,0.20228692525437486,0.6874010331930496,ham,TN
+4c0f762eb5a70f8b4ad3d44c9c3da04113defc95c2a7ab334b18991cb2cc9db5,ham,0,Taka lor. Wat time u wan 2 come n look 4 us?,0.04437822823511993,0.6874010331930496,ham,TN
+5d95421aac2de4aeaa22d7c74a374281fe5bf7eee22e53d34af75fcef49b6698,ham,0,"Set a place for me in your heart and not in your mind, as the mind easily forgets but the heart will always remember. Wish you Happy Valentines Day!",0.07092784205930674,0.6874010331930496,ham,TN
+a68e62c429afb6b0a3d6670c226c70668619cc2b13bab9ccfe8bbd4768a1d7d5,ham,0,I wonder if you'll get this text?,0.15731726452458547,0.6874010331930496,ham,TN
+dcd9fab00bcb91e30d97e8506f8bf00627cbfedda1d970b35ed52f4deee9b6f3,ham,0,Lol I would but despite these cramps I like being a girl.,0.044080902572027486,0.6874010331930496,ham,TN
+fd74954148b926ee8d3c57a9fa1e16d7291510ea115dd97e8c90d9de9161cf4a,ham,0,"K, wen ur free come to my home and also tel vikky i hav sent mail to him also.. Better come evening il be free today aftr 6pm..:-)",0.06088882105969709,0.6874010331930496,ham,TN
+9b16185a1e69e21f02656d858f896a6557f96e7b43a6637fa5712f29c962b03d,ham,0,"Ah, well that confuses things, doesnt it? I thought was friends with now. Maybe i did the wrong thing but i already sort of invited -tho he may not come cos of money.",0.008210004177025231,0.6874010331930496,ham,TN
+094b9bf36f8ca9f3489193035c3be022f4ebac5d49746568eb8bdf57f28c1a1f,ham,0,Enjoy ur life. . Good night,0.11653036211992149,0.6874010331930496,ham,TN
+f881a16735d5fbc84fe139af90add440d08d2c95f1e77c4397c82f42bdfa1cf6,ham,0,Glad to see your reply.,0.6067054562050089,0.6874010331930496,ham,TN
+8c41a379dd2502c6aeba0ad264d1ef2ce4fcbfda2a710e37a1c2f028b5a0acd8,ham,0,That depends. How would you like to be treated? :),0.09682366059944314,0.6874010331930496,ham,TN
+cb28acf1b4c0154986f9162be7fe8bdebba03588e371c66f2e5551d61db3fb94,ham,0,"Babe, I'm answering you, can't you see me ? Maybe you'd better reboot YM ... I got the photo ... It's great !",0.02343737156318874,0.6874010331930496,ham,TN
+2bf24bf1be43ad38aa10fde22cda54201ce5438caff2b0678f654a24d190dabf,ham,0,"Okay. No no, just shining on. That was meant to be signing, but that sounds better.",0.037334529873766696,0.6874010331930496,ham,TN
+04f0f4cdc32e85c981e0f5df29db936b8dd59cbe7a2649c875c6f6ac4f5a8644,ham,0,I got a call from a landline number. . . I am asked to come to anna nagar . . . I will go in the afternoon,0.17710777400352487,0.6874010331930496,ham,TN
+7ce29155e4bec8fbfb86c213e89a499e8b2318c32363750e49ebc14b2975c33b,ham,0,"Come round, it's . ",0.037273558265444616,0.6874010331930496,ham,TN
+6036437be60dba51573c39da85e0c72f1c7015a462965ef089e720117959435a,ham,0,Maybe?! Say hi to  and find out if  got his card. Great escape or wetherspoons? ,0.17343509025472553,0.6874010331930496,ham,TN
+93a3610dd3869d4259b313588a89ca71edcfd2a899d2ae338bf8036c7ae70fa3,ham,0,What happened in interview?,0.022641449580779113,0.6874010331930496,ham,TN
+e1ccb84cb108a268bd249cb76dbc0b6a3c0c1a1ffc39e52c8dba5687e2decf96,spam,1,YOU ARE CHOSEN TO RECEIVE A £350 AWARD! Pls call claim number 09066364311 to collect your award which you are selected to receive as a valued mobile customer.,0.9918538549768009,0.6874010331930496,spam,TP
+640a2f83f3aa11b9c3caf66fc1d1690f9faeac844d00734bc9a8f916661c7b69,ham,0,"Mostly sports type..lyk footbl,crckt..",0.07449704077503769,0.6874010331930496,ham,TN
+373561d8e016c43a46250f9eff3af263ae128cef7bd339a8b159630e73ff50dd,ham,0,Do you know when dad will be back?,0.06644250853368534,0.6874010331930496,ham,TN
+158004507c48bba1c4710c91dd0a9fafef7aaf53177446e673fd2dbc34f44b64,ham,0,Gibbs unsold.mike hussey,0.07514394725157901,0.6874010331930496,ham,TN
+39a522e0f23afad8274a70d46871967a8357c3f7d6ea6c6058cdd20bb3e344dc,ham,0,Eat at old airport road... But now 630 oredi... Got a lot of pple...,0.050085828529406816,0.6874010331930496,ham,TN
+b116c8fdd0e4934d7a4be0d36cb7071bc21d68f86dcd4df883222dfdbb227378,ham,0,"Hi, wlcome back, did wonder if you got eaten by a lion or something, nothing much",0.06985126070535692,0.6874010331930496,ham,TN
+304c716ae75df73135764ede9311cbe25778cbf619cb1c28bfafc1c242d429da,ham,0,Friends that u can stay on fb chat with,0.17660735504560868,0.6874010331930496,ham,TN
+16f0cfb2e0357814b75e081d7f1cf98fb078192e41ea15d1194e9cca3b2aace1,ham,0,"sry can't talk on phone, with parents",0.17122446551604933,0.6874010331930496,ham,TN
+31e3cfd6f016c31fe97046613132ba068786e14698ab4dba3763f58d7350ff83,spam,1,"LookAtMe!: Thanks for your purchase of a video clip from LookAtMe!, you've been charged 35p. Think you can do better? Why not send a video in a MMSto 32323.",0.5002756136002748,0.6874010331930496,ham,FN
+b0da962b697b0f3c9826e018116a16cfd74d15b488732d2bea4a3793f37a283c,ham,0,"Hi Shanil,Rakhesh here.thanks,i have exchanged the uncut diamond stuff.leaving back. Excellent service by Dino and Prem.",0.10275103987321342,0.6874010331930496,ham,TN
+4346a444d162fb10a7750483afe483e9dfc5e4d27c919d95bb2ad1353e282245,ham,0,Or remind me in a few hrs.,0.053114442020499295,0.6874010331930496,ham,TN
+3e7c6852691c108618a3ea3cd4e3f739f34e8c9b88179322ffc151b35326bb3f,ham,0,"""Hi missed your Call and my mumHas beendropping red wine all over theplace! what is your adress?""",0.21709963886584802,0.6874010331930496,ham,TN
+fcec1c1eb32d9d08212519c52d1cd8efb753673d830918c3d24f361ec7edf8ec,ham,0,Fwiw the reason I'm only around when it's time to smoke is that because of gas I can only afford to be around when someone tells me to be and that apparently only happens when somebody wants to light up,0.02758270440644344,0.6874010331930496,ham,TN
+a380d193346154de27f4cefb004918ac9c77a84564de73fddbc1aa91f478b175,ham,0,Lol u still feeling sick?,0.01932846234157819,0.6874010331930496,ham,TN
+1a32ffa48c809e2125ea11ad4225cb4852b4cc7c394b82367e4208de5709f034,ham,0,Are you not around or just still asleep? :V,0.039706308333775656,0.6874010331930496,ham,TN
+2ec633ef8dcf8bb5555d1d1d3b6fe29dd1c57558d66e22d9e8ae7f98df67f8b5,ham,0,TaKe CaRE n gET WeLL sOOn,0.02689962117553393,0.6874010331930496,ham,TN
+820f4051114de2376108bb59ca0f67f4395731cc92cd635a13ebc73524682645,ham,0,But if she.s drinkin i'm ok.,0.012333316648191829,0.6874010331930496,ham,TN
+c66ce217437a4434d53d63ada6125f6986b45baffe633db6474120a0789cea84,ham,0,What your plan for pongal?,0.09347578443144042,0.6874010331930496,ham,TN
+1a42353e1fa2d34b304e9f457d8acee86d8de4daa505b5c38fe31bb520237d99,spam,1,"SPJanuary Male Sale! Hot Gay chat now cheaper, call 08709222922. National rate from 1.5p/min cheap to 7.8p/min peak! To stop texts call 08712460324 (10p/min)",0.996857137600501,0.6874010331930496,spam,TP
+ab56cbc1728175b609f8729091024c0a2a33bc7f2e93986eec4dd43ae874b9a1,ham,0,"Dear, take care. I am just reaching home.love u a lot.",0.007854772382269911,0.6874010331930496,ham,TN
+d9c20bcf398b314b19eb3898e35d44fe570184808347b4bb9d3f58560a46b272,ham,0,Mm feeling sleepy. today itself i shall get that dear,0.01680967017514852,0.6874010331930496,ham,TN
+77981a6ea56261b6a2fe507a789f3f879dd558095202a3af55829490531f81b2,spam,1,Do you want 750 anytime any network mins 150 text and a NEW VIDEO phone for only five pounds per week call 08002888812 or reply for delivery tomorrow,0.96471317080917,0.6874010331930496,spam,TP
+d2a7efef87ddc1b60795a269df8886d598d1e81d104d8bb54c65a1f409647696,spam,1,Sorry I missed your call let's talk when you have the time. I'm on 07090201529,0.06638998975584993,0.6874010331930496,ham,FN
+bc1791ffc5a31f9dbf9e7daa0b505d4a85140fb16f9deb96089dbb449c1c072c,ham,0,Oh gei. That happend to me in tron. Maybe ill dl it in 3d when its out,0.009204060299380826,0.6874010331930496,ham,TN
+8cef26830cdc2fc124a188f7de7ffeb3cb8f38196800d1ba3e3fc1a46834a513,spam,1,URGENT! We are trying to contact U. Todays draw shows that you have won a £2000 prize GUARANTEED. Call 09058094507 from land line. Claim 3030. Valid 12hrs only,0.9811591385552562,0.6874010331930496,spam,TP
+2852fd5981516172a29946c5b13eecd717cc277ffbcf91d068904ddb3902da1a,ham,0,"Awesome, that gonna be soon or later tonight?",0.02999918917568122,0.6874010331930496,ham,TN
+fb844c0608c8d7c63b7deea5ff0de583f37cb1f428ba0ccedd12e4e147512e82,ham,0,Are you free now?can i call now?,0.34153007964774523,0.6874010331930496,ham,TN
+d9fbd1628d7c95fe1ec9151b2900815cb8aa542ab76be0cd3e1e93c447269466,ham,0,"Cool, want me to go to kappa or should I meet you outside mu",0.06693240911504816,0.6874010331930496,ham,TN
+5299039acbf30952756b2cf9387bef10c9c8c60ecb8b47193ffa62a6a718abb0,spam,1,100 dating service cal;l 09064012103 box334sk38ch,0.5203654868343857,0.6874010331930496,ham,FN
+c40a84cb745ddcfa4d8677b5e17b1416d675a16eb3f19690c9f920ed10db7210,ham,0,"""Gimme a few"" was  &lt;#&gt;  minutes ago",0.014465831158838377,0.6874010331930496,ham,TN
+e1163262c9dd04e4fc64c1fdf7378dfe72385dfc91f8c47561cf80031838f0da,spam,1,Hi 07734396839 IBH Customer Loyalty Offer: The NEW NOKIA6600 Mobile from ONLY £10 at TXTAUCTION!Txt word:START to No:81151 & get Yours Now!4T&,0.9608796353388448,0.6874010331930496,spam,TP
+d3e72b4966aa2b720971b6d866c9c4844a38df03210c972fc7f52bdb86c0e5aa,ham,0,Or ill be a little closer like at the bus stop on the same street,0.11404496971065264,0.6874010331930496,ham,TN
+b853ef6fecdad985a52cffcb0f3841b364fee02b7b60e61e2efbe98f5e395a5b,ham,0,.Please charge my mobile when you get up in morning.,0.07665693956250673,0.6874010331930496,ham,TN
+954a5efaad0de9ddfa00c4040384dafd23d26bfe2e97751301b1f9b877fb13bb,ham,0,"What are you doing in langport? Sorry, but I'll probably be in bed by 9pm. It sucks being ill at xmas! When do you and go2sri lanka? ",0.017326581732735966,0.6874010331930496,ham,TN
+ee80faa25ec7b553395c28db32ca281d187aa6bee6bacc12f15294360a3d47c6,ham,0,No chikku nt yet.. Ya i'm free,0.09560434800676768,0.6874010331930496,ham,TN
+826e50ad02cd030f53a7cc2406ed68278e8361bb1c6ea9f989599fa32e6b9d0f,ham,0,Can you just come in for a sec? There's somebody here I want you to see,0.049253536027560996,0.6874010331930496,ham,TN
+c6d3cc6495f4f0b06250d17d20bac284b4ac558fcd4081eb4b8dd6a13939f703,ham,0,Gud mrng dear hav a nice day,0.035417524049239264,0.6874010331930496,ham,TN
+91730bdbb8c185cd2deb3c825bb70107bf60a6a1ebd322f9e4ac42aa44334ecf,ham,0,Ok. So april. Cant wait,0.021848050825903798,0.6874010331930496,ham,TN
+83f0e0b8367f32f216e6c828c0188430085ea4bff2fae7d3308c042b0dc8a3a2,ham,0,"Yup, leaving right now, be back soon",0.058762524272630984,0.6874010331930496,ham,TN
+a0b4660e8d3b20bf4160020da65069d657ce59ee8a2c6a123e4e8a328a48e3b0,ham,0,"By the way, make sure u get train to worc foregate street not shrub hill. Have fun night x",0.07321015756510325,0.6874010331930496,ham,TN
+7ec2e2029b01743829a3babbd047e5dadeb5b18fba4c362f56e5bff6e1221299,ham,0,Is avatar supposed to have subtoitles,0.20474258692922453,0.6874010331930496,ham,TN
+212f083c5046444ef1a550cf80bec6e5f01752b510315b370c9c33e46feec940,ham,0,"Yes obviously, but you are the eggs-pert and the potato head… Speak soon! ",0.10784803153745867,0.6874010331930496,ham,TN
+6ce614aa068a1c8ed14050d692bea11b81b9ab5a4d2e8a38ecd6b70df9ff53b3,ham,0,Good afternoon my boytoy. How goes that walking here and there day ? Did you get that police abstract? Are you still out and about? I wake and miss you babe,0.010506859442447943,0.6874010331930496,ham,TN
+972dd24d8e663f02c26bb0d001d29448c64085dcca373cde891c7ca415bf48aa,ham,0,Haha i think i did too,0.008949954964267887,0.6874010331930496,ham,TN
+4e83150def4ddbef12e174a305a0d0b1119f6a6170f2971bb688e2ac375b0a6e,ham,0,Juz go google n search 4 qet...,0.08813908388563722,0.6874010331930496,ham,TN
+10e1a089f41610947782ee52ba27fcc040a72bbc5a85434736c815cfc46d98e9,ham,0,"Thanks again for your reply today. When is ur visa coming in. And r u still buying the gucci and bags. My sister things are not easy, uncle john also has his own bills so i really need to think about how to make my own money. Later sha.",0.03567538570659455,0.6874010331930496,ham,TN
+f74158d2eb39dc187722a198331adfb9eb262a87b02a39eaa936c221cb7a5cc5,ham,0,Cos daddy arranging time c wat time fetch ü mah...,0.037981716884621014,0.6874010331930496,ham,TN
+ce6ceafd1f80b5eea257a5ec60951d7778156d9a521d57a8fe63a5a004556054,ham,0,Hi.what you think about match?,0.07885501630168829,0.6874010331930496,ham,TN
+f6f0671c72d737ec5278724a144512b9832b1a4178b6fe8452061e0cf352644e,ham,0,Ok good then i later come find ü... C lucky i told ü to go earlier... Later pple take finish ü no more again...,0.014463980476180614,0.6874010331930496,ham,TN
+f9bb5c0deca41f13783fc2c4a1e033e63fab0e1e513cb534f63b3ab9e59ce180,ham,0,At home by the way,0.02401616982536307,0.6874010331930496,ham,TN
+48bc0d1ff12def9991d2e77e4d3568d95455e7ef5a603f3f50858e4eaeec0e9f,ham,0,"Ok. Not much to do here though. H&M Friday, cant wait. Dunno wot the hell im gonna do for another 3 weeks! Become a slob- oh wait, already done that! ",0.08821095212759426,0.6874010331930496,ham,TN
+dc3f11fd87e89b69b9eb1a271f3c20ef9a5b17e49a732fb6c6bb6e194e69ef16,ham,0,"No worries, hope photo shoot went well. have a spiffing fun at workage. ",0.06441781895382064,0.6874010331930496,ham,TN
+78284ee5176303e4b6f64c9d8d3d526d5958e29c54cebc5ec3261dcd0a3439d3,ham,0,Can i get your opinion on something first?,0.07016658282281922,0.6874010331930496,ham,TN
+83b362a422c91f63555e7a041190600eb7747708fa0638f2db4ca121dff23282,ham,0,"Once a fishrman woke early in d mrng. It was very dark. He waited a while &amp; found a sack ful of stones. He strtd throwin thm in2 d sea 2 pass time. Atlast he had jus 1stone, sun rose up &amp; he found out tht those r nt stones, those were diamonds. Moral:""Dont wake up early in d mrng'' GOOD night",0.024330984590266207,0.6874010331930496,ham,TN
+19ef07b0df4e66102005a7c6de7634bc9d198e5d4e7864abb226c34bb6c8a21f,ham,0,WOT U UP 2 J?,0.09704690575899,0.6874010331930496,ham,TN
+1bb382605f09ad6a267c96931c6fe74a8e0e54c143530670eb6104592b232cdf,ham,0,"Sorry light turned green, I meant another friend wanted  &lt;#&gt;  worth but he may not be around",0.010201434334846403,0.6874010331930496,ham,TN
+34a19dd7726703fa89fdb52a314142b971e5a2558b2f150fac022d0704e729b4,ham,0,I've reached home n i bathe liao... U can call me now...,0.042486854906069564,0.6874010331930496,ham,TN
+64ab5e24a534085450966d465905b95bdd3cf5a5609fef633e759576c0e029f4,ham,0,Uncle Abbey! Happy New Year. Abiola,0.16442113767479913,0.6874010331930496,ham,TN
+b5a4ec2f87cd1378c69ec48fc7f2331db4121d88b8b38a3d306b6705e4b0a619,ham,0,Havent still waitin as usual... Ü come back sch oredi?,0.024886097713531532,0.6874010331930496,ham,TN
+27f70b72b2bf09faa9f27449df1e864cc6bed7679fd9e684bddda6e702b188fa,spam,1,Someone has contacted our dating service and entered your phone because they fancy you! To find out who it is call from a landline 09111032124 . PoBox12n146tf150p,0.9761693116880027,0.6874010331930496,spam,TP
+74774546669e74b2af81ff420a68f091504acb5b41462538d0b8162d23b3a731,ham,0,IM GONNA MISS U SO MUCH,0.017721616246953627,0.6874010331930496,ham,TN
+1b11b793d12d812cde22cb915a4eaca4a46675c7c9655f15847e9cc80e0fa26f,ham,0,Hope you are having a good week. Just checking in,0.060732649130904474,0.6874010331930496,ham,TN
+191746cabf1203a7e36dc85ce8e28c0541a01bfc3a9a08ccc98e478828106b93,ham,0,Dude while were makin those weirdy brownies my sister made awesome cookies. I took pics.,0.024004348070197277,0.6874010331930496,ham,TN
+e9f907ca10d0fad5390b32657ce63cbbbfb8119e048bfa599c9c7c402de3eb4e,ham,0,Must come later.. I normally bathe him in da afternoon mah..,0.009265049623362939,0.6874010331930496,ham,TN
+3b08ca8b234dc32a75b5b7d673ef2884d6f4e77463a075cd9921d8acc3e936c2,spam,1,"You are being contacted by our Dating Service by someone you know! To find out who it is, call from your mobile or landline 09064017305 PoBox75LDNS7 ",0.9784865986649445,0.6874010331930496,spam,TP
+a3c28ffcff2feace94f4199ae70159e22626cef8089d4ff708995a955a92390c,ham,0,:-( sad puppy noise,0.06681308260164469,0.6874010331930496,ham,TN
+12e4c4b45ed38a1bc8e9571c4a6c42371f00b877265b63883cc85f7e1f5fb156,ham,0,Convey my regards to him,0.05601502647388028,0.6874010331930496,ham,TN
+d9c710e207d1735bf0f458815bf2a0dcad043375f1d224a4c5e1bd44c6bfd7fa,ham,0,Will do. Have a good day,0.04956854944028387,0.6874010331930496,ham,TN
+489bd6893f9252af5619db60f3528c2e64c4ce0e8842b2165063277a2e57b41d,ham,0,Its a big difference.  &lt;#&gt;  versus  &lt;#&gt;  every  &lt;#&gt; hrs,0.007230230558208327,0.6874010331930496,ham,TN
+077c6efcbfcfdd0129df8455735b1436851ded187eee3779e5066f9ed823ad4f,spam,1,Sorry! U can not unsubscribe yet. THE MOB offer package has a min term of 54 weeks> pls resubmit request after expiry. Reply THEMOB HELP 4 more info,0.5313609062200099,0.6874010331930496,ham,FN
+9b2ed95d90d4455a79bac1e67234343eddc81f9415250e95f0929087a4e2f7ae,ham,0,Thank You meet you monday,0.03476781088473639,0.6874010331930496,ham,TN
+d3ce2e07475613cc7638e9a9d869f63da5fe7e8f970a6e94932fbd4be9919a10,ham,0,"Yo my trip got postponed, you still stocked up?",0.010219758674472402,0.6874010331930496,ham,TN
+763f709d5a7819b9f2d9ab3ee33b69e26052c306b92d5b1cb7a807e6835afd69,ham,0,No:-)i got rumour that you going to buy apartment in chennai:-),0.013004285419245356,0.6874010331930496,ham,TN
+bb158d20ca47729d66d27d3b63d513c31b36f004bb1eac6e7576614a8b727a6e,ham,0,Nvm... I'm going to wear my sport shoes anyway... I'm going to be late leh.,0.022852061199660413,0.6874010331930496,ham,TN
+598372c72a6896b74ebda2d7a427017634253db7a8df5c79bd8329e4efb3e615,ham,0,Haha... can... But i'm having dinner with my cousin...,0.014134447895857279,0.6874010331930496,ham,TN
+f61f299caab5a6cff599249bff13c82a6edaeb28545454e2ebaa82afa844d80a,spam,1,Urgent! Please call 09061743810 from landline. Your ABTA complimentary 4* Tenerife Holiday or #5000 cash await collection SAE T&Cs Box 326 CW25WX 150 ppm,0.956454313325731,0.6874010331930496,spam,TP
+2268b615399e6cde8da323d5bd26263f3e8c1d6c2888b06073bba4b00ac9abb4,ham,0,All sounds good. Fingers . Makes it difficult to type,0.05484280242813585,0.6874010331930496,ham,TN
+4cf0d6f1c152fe8e96991c7c3e34b2c815a7928cc8fdb4496487c3da6b3efaa0,ham,0,"Haha just kidding, papa needs drugs",0.041633781952972695,0.6874010331930496,ham,TN
+ea3f1a70c2520362eb1100cdf121a93e8958914e308164c923fdb666466ed2c4,ham,0,1 I don't have her number and 2 its gonna be a massive pain in the ass and i'd rather not get involved if that's possible,0.056665197846890725,0.6874010331930496,ham,TN
+cf3ec2e3ddb704de3e95dfedb2ed94a0bb7df9bd00011c34340bb75d112afcb6,spam,1,Hi I'm sue. I am 20 years old and work as a lapdancer. I love sex. Text me live - I'm i my bedroom now. text SUE to 89555. By TextOperator G2 1DA 150ppmsg 18+,0.1638552049112074,0.6874010331930496,ham,FN
+d5ab6f242191ed7f199ffe4fb1c6eb7457cf47a5650d32fcbdd4c16ac51dfb7a,ham,0,I'll be in sch fr 4-6... I dun haf da book in sch... It's at home...,0.014952849496906593,0.6874010331930496,ham,TN
+c85e8778ee8e2a409219bae0c061e25fda5fff0f641fa197f2b61fcd300b2353,spam,1,As a Registered Subscriber yr draw 4 a £100 gift voucher will b entered on receipt of a correct ans. When are the next olympics. Txt ans to 80062,0.8282033259049901,0.6874010331930496,spam,TP
+d9d791dadaa013365a9b6b1855b3f6b2e78f9e501f903d34cc48501e41ac0b43,ham,0,Stupid.its not possible,0.027865629335330502,0.6874010331930496,ham,TN
+d61aa11b20b9123aac7d4bd7a0dc293bf8f4c4ef8279d960e44c04f610e98a99,spam,1,Hope you enjoyed your new content. text stop to 61610 to unsubscribe. help:08712400602450p Provided by tones2you.co.uk,0.9649454744017656,0.6874010331930496,spam,TP
+a55f30dfe0a20b58e527712137f7fb0c935eecf5c4c248d6c6884951e4263ae5,ham,0,"Ever green quote ever told by Jerry in cartoon ""A Person Who Irritates u Always Is the one Who Loves u Vry Much But Fails to Express It...!..!! :-) :-) gud nyt",0.15894118809635183,0.6874010331930496,ham,TN
+0c72ad3fb4755a105f4ab9fd570428d1c1aa6989655e98c597da79827fb8b7e6,ham,0,Then she dun believe wat?,0.02399887272225646,0.6874010331930496,ham,TN
+d84b5b2fb31ba3921559f544479a3229cd4e7f9e97f4ef89bdc83da191e1516d,ham,0,"Awesome, be there in a minute",0.05686812724301022,0.6874010331930496,ham,TN
+3ae5348df5905bb65e216abca6f9644ab12b6eca090b0d751f6ef722d25cf116,ham,0,"MOON has come to color your dreams, STARS to make them musical and my SMS to give you warm and Peaceful Sleep. Good Night",0.1766235258154278,0.6874010331930496,ham,TN
+d5ee6de08a07f75d0178f9f3bc7de914ebfa78dfe9fe7ee332383a39a6efb71c,ham,0,If anyone calls for a treadmill say you'll buy it. Make sure its working. I found an ad on Craigslist selling for $ &lt;#&gt; .,0.03689308534372844,0.6874010331930496,ham,TN
+6ccc238ac37bb5435f930424f67d545bc79e7559dd938673881bb63d785c2a2e,ham,0,Wat happened to the cruise thing,0.0769371907684211,0.6874010331930496,ham,TN
+2911221574b19f157929f531f4951804d69cf7631260daf99d29d4051ebaab07,ham,0,I havent add ü yet right.. ,0.01362764854705326,0.6874010331930496,ham,TN
+1d567a41be6de247cd47f9af60d6259e4de37c249cf349e5fd6380200bfb0951,spam,1,U have a secret admirer who is looking 2 make contact with U-find out who they R*reveal who thinks UR so special-call on 09058094599,0.9446692216122315,0.6874010331930496,spam,TP
+c56eef719271a5b47e2add7f07c4a45b2a634afa9e8691c4c976067254361202,spam,1,You have won a guaranteed £200 award or even £1000 cashto claim UR award call free on 08000407165 (18+) 2 stop getstop on 88222 PHP,0.9975160476636248,0.6874010331930496,spam,TP
+df7eae8f07006ceb3ce9e190a582170f04a5b7c1e4a9facf007c5955a028d172,ham,0,Sorry . I will be able to get to you. See you in the morning.,0.03915657485003592,0.6874010331930496,ham,TN
+4eb1411328ca4807ad422d743aa203d608c054cde5f83b68f21a8b842ced53de,ham,0,Lol no. I just need to cash in my nitros. Hurry come on before I crash out!,0.04649158723585881,0.6874010331930496,ham,TN
+cc50c148282dcb55cd0b5bf62acf62f21117cbe59ddd252f74c2fb177d8055d9,ham,0,i felt so...not any conveying reason.. Ese he... What about me?,0.011338789911675445,0.6874010331930496,ham,TN
+8fcd0973c5315e0a5a51d96d284b4ac1dde9d3623a138e951910d80e867bd6fc,spam,1,No 1 POLYPHONIC tone 4 ur mob every week! Just txt PT2 to 87575. 1st Tone FREE ! so get txtin now and tell ur friends. 150p/tone. 16 reply HL 4info,0.9707335548968585,0.6874010331930496,spam,TP
+038ff2145e88410fca9f53b8f0efe7f4ae37db1c25b098db0df395b43f7b1434,ham,0,I was gonna ask you lol but i think its at 7,0.0035443849274020556,0.6874010331930496,ham,TN
+ab8a74c413024f9d87061eb0dee045ed3c6e141573c89cb041aadbd62c0e510f,ham,0,Bring it if you got it,0.027822293089095305,0.6874010331930496,ham,TN
+de41431437ff2d64001fa1122ea49a38ab08233cc31fbeb790c675f885de99e1,ham,0,R U &SAM P IN EACHOTHER. IF WE MEET WE CAN GO 2 MY HOUSE,0.042960822478517804,0.6874010331930496,ham,TN
+2a1fc0bc70ed0b47af4c874a74afea02bc54bcbd774d28a0e378d35575190fa7,ham,0,Leave it. U will always be ignorant.,0.028156267168026747,0.6874010331930496,ham,TN
+127d87e52d1cfeed7cced8973c1a8573c6c96a251734363ab64da2612d5f14ad,ham,0,Thanks love. But am i doing torch or bold.,0.018336849790535906,0.6874010331930496,ham,TN
+4869ecfc56497b63d6a38d642f95fe8190709e1924c13ea2dfbb55d4f7770f71,ham,0,hanks lotsly!,0.8913675008213929,0.6874010331930496,spam,FP
+3d493778d3d32f5f2e4f05c09ffbef645e73716e1ca5a575d902bb471fdc55b4,ham,0,Ard 515 like dat. Y?,0.03142383941897571,0.6874010331930496,ham,TN
+3b8517427afac1c8fd7a7408bd0bb2a13521f73932debf41b3a560620b5abe30,ham,0,Oh oh... Wasted... Den muz chiong on sat n sun liao...,0.027846658182548258,0.6874010331930496,ham,TN
+0f5eef19e1c39a88937ad33ad73ec5b94be4c5335fdca5eb93fd2c01d1ef7857,ham,0,Which channel:-):-):):-).,0.03476917947966959,0.6874010331930496,ham,TN
+9d36268617f8a2455c5e6db94ac40d27238c8d082822b0e592949031abad396b,ham,0,* Am on my way,0.01818322666211056,0.6874010331930496,ham,TN
+759fb55f0c45a522356f8f97b6d7d7952e54f97c88827b64af6affd0cd7d0da0,ham,0,Wot u up 2? Thout u were gonna call me!! Txt bak luv K,0.3287911446900699,0.6874010331930496,ham,TN
+8390eeb3dfecc04c511135d17028121e074ac2b2dcc938006d394cebe73952cd,spam,1,"Customer service announcement. We recently tried to make a delivery to you but were unable to do so, please call 07090298926 to re-schedule. Ref:9307622",0.8835523010498391,0.6874010331930496,spam,TP
+137da756ef57fb571aa04f6658e124f74b9eac5c5c4e1e8a08258facd1efba55,ham,0,"Haha... Where got so fast lose weight, thk muz go 4 a month den got effect... Gee,later we go aust put bk e weight.",0.031272275387768826,0.6874010331930496,ham,TN
+e3d64cea3fbff28dbbb479cfb7a8fb24584bc2686d802823da570f3df3fb512d,spam,1,Babe: U want me dont u baby! Im nasty and have a thing 4 filthyguys. Fancy a rude time with a sexy bitch. How about we go slo n hard! Txt XXX SLO(4msgs),0.33158943644883465,0.6874010331930496,ham,FN
+cb283a92e2259183b2709dccf91c13d0e4cc65708523118d19c874b5f4333b80,ham,0,Where are you lover ? I need you ...,0.022387548737468652,0.6874010331930496,ham,TN
+ad06ee4ddf6bb1fb59c082335e17033a97916b50f15749fab331d5d0e600a473,ham,0,Hey... What time is your driving on fri? We go for evaluation on fri?,0.09603649661273823,0.6874010331930496,ham,TN
+fb653e66491720c8502bc87e1bc839be534cb2e35629d987d8896fd00c78f140,ham,0,"Velly good, yes please!",0.2800376087345434,0.6874010331930496,ham,TN
+c423f1acb6b3831ae53ae2b698e9dcd06f5efd6563b660ac7ef973348d0366b4,ham,0,Me too watching surya movie only. . .after 6 pm vijay movie POKKIRI,0.03838966946727686,0.6874010331930496,ham,TN
+a65caac406c4b4cc36d5501b9f83a94e9924b207a252b762f2b8dfe4b04f9e97,ham,0,"Lemme know when I can swing by and pick up, I'm free basically any time after 1 all this semester",0.05728368960268269,0.6874010331930496,ham,TN
+fa66d677a22fae2cdffae3c7ff1fe721fb008169e86ed361baac1b83b3d298f5,ham,0,say thanks2. ,0.03471680403848079,0.6874010331930496,ham,TN
+5151a954eaf5069508b3acfc42c4407c6ad9d935867f42eabcdaa9a95bbd2069,ham,0,"Depends on quality. If you want the type i sent boye, faded glory, then about 6. If you want ralphs maybe 2",0.07477102356877596,0.6874010331930496,ham,TN
+ac8c23b6457b755f61aa105e3c4d97703b57266f4d538bf56697a28d8bb45a80,ham,0,"&lt;#&gt;  is fast approaching. So, Wish u a very Happy New Year Happy Sankranti Happy republic day Happy Valentines Day Happy Shivratri Happy Ugadi Happy Fools day Happy May Day Happy Independence Day, Happy Friendship,Mother,Father,Teachers,Childrens Day, &amp; HAPPY BIRTHDAY 4 U. Happy Ganesh festival Happy Dasara Happy Diwali Happy Christmas  &lt;#&gt;  Good Mornings Afternoons, Evenings Nights. RememberI AM the first to WISHING U ALL THESE...your's Raj",0.018233138475374434,0.6874010331930496,ham,TN
+0184b57f36c5d418f47d784dc7a46a291107877f41d8eb5b5167d219a9c631cb,ham,0,"Hello! Just got here, st andrews-boy its a long way! Its cold. I will keep you posted",0.030465928148564636,0.6874010331930496,ham,TN
+107f1b33ae1a63945e10e3e647e078168aff979ae8639d210ce6c2983c924ed1,ham,0,Well then you have a great weekend!,0.14495848474605788,0.6874010331930496,ham,TN
+47d079518e7a16899ce2b3cb1af0e071194600d0e9e8054e683f44d9e04dd231,ham,0,If you hear a loud scream in about &lt;#&gt; minutes its cause my Gyno will be shoving things up me that don't belong :/,0.012887791521973443,0.6874010331930496,ham,TN
+fc6444e201821f76e5c7e4276acbaa735e6e1eb681edb36f2ba6caca7eb8cf94,ham,0,Then ü wait 4 me at bus stop aft ur lect lar. If i dun c ü then i go get my car then come back n pick ü.,0.01594270284150229,0.6874010331930496,ham,TN
+05cbb00f4a6cfbcc0f73293702ac6d64e5092d03cf266bb8947f99c1b38bd406,spam,1,I am hot n horny and willing I live local to you - text a reply to hear strt back from me 150p per msg Netcollex LtdHelpDesk: 02085076972 reply Stop to end,0.9188176418161714,0.6874010331930496,spam,TP
+bb06bbc0fc0f619f271c02629971dc46ed3bbc7489236be95b6bba273a17a5ba,ham,0,How much it will cost approx . Per month.,0.08006946182248524,0.6874010331930496,ham,TN
+53ec9672d66c3f9127ffe8b82cd8ad0591dddb1f7fe2baeaf8831dd4dfcc52f6,ham,0,O ic lol. Should play 9 doors sometime yo,0.03869086663539292,0.6874010331930496,ham,TN
+6f4e8decfbd6f3827d9feb58c560d1b55c76979867f72590c91f6b7d705b4a96,ham,0,I'm at work. Please call,0.2866331851509179,0.6874010331930496,ham,TN
+ca0bfade369fa693e2f7dd06b0f219c986ce98c5d1d15b449110baf5e02c3dab,ham,0,Where at were hungry too,0.0217474313388362,0.6874010331930496,ham,TN
+a837b3a7d422eb05b762642b77de834a1a20785423f8f5f65c6a0d5595c4433e,ham,0,K..k:)how about your training process?,0.04529818193887871,0.6874010331930496,ham,TN
+7cd62ea8a6c5496de4ec981fa22a067dce75423e5db939ccd5741c2da1448056,ham,0,I've got it down to a tea. not sure which flavour,0.040705036309486964,0.6874010331930496,ham,TN
+b5b6763fd986a86724851aaed42199714b9b4a65540e07eba089c4f3e0ce5c8f,ham,0,Actually getting ready to leave the house.,0.09195087859151767,0.6874010331930496,ham,TN
+273d135d875115c336aac8d6fa07c8b52106bc41b72a79b32a5c9ee2aa80c2ab,ham,0,I have a sore throat. It's scratches when I talk,0.02456156686710615,0.6874010331930496,ham,TN
+a07f8058d137d772cfa7110dbe6617ef400998764e89f438fac351911fc8b8ac,spam,1,"You are guaranteed the latest Nokia Phone, a 40GB iPod MP3 player or a £500 prize! Txt word: COLLECT to No: 83355! IBHltd LdnW15H 150p/Mtmsgrcvd18",0.9646946216863306,0.6874010331930496,spam,TP
+909766fc646fffa7ff1eee5c570d1f7bee407bba134ebcc2ea9e463e06fa6677,ham,0,Sleeping nt feeling well,0.044996749288347224,0.6874010331930496,ham,TN
+8157f123a1aad2eb644715dc1099ed6c73f5303717c5a00fef64cb74471a2643,ham,0,Great! I have to run now so ttyl!,0.19505996736807973,0.6874010331930496,ham,TN
+37477fd8d97794d065af8d35d77f6de082a44e63db6f46fe42bd5a8bfdf8e78a,ham,0,"Awesome, I remember the last time we got somebody high for the first time with diesel :V",0.03331112746143471,0.6874010331930496,ham,TN
+ab77567b9f11316822ae4daaa6eb1a2a495505de56f8dfbd827da66106e75505,ham,0,Congrats ! Treat pending.i am not on mail for 2 days.will mail once thru.Respect mother at home.check mails.,0.030777203352007797,0.6874010331930496,ham,TN
+19aa11695fb56c36fa6afca9f93e7e69a994584616512287c6b99810ae2b912a,ham,0,What u mean u almost done? Done wif sleeping? But i tot u going to take a nap.. Yup i send her liao so i'm picking her up at ard 4 smth lor..,0.007542789904589752,0.6874010331930496,ham,TN
+d2d559d7c2f2cb76faf880c09271341292f706fbe89a7479f238461d1eb78923,ham,0,Unlimited texts. Limited minutes.,0.21066321579749928,0.6874010331930496,ham,TN
+5e4d8b0943c3ce565cf8898524d5c47adafaba6e4f4ed4346aa59272a434bdcf,ham,0,"Vikky, come around  &lt;TIME&gt; ..",0.026283321577132982,0.6874010331930496,ham,TN
+46055a7260fac71a09527f3447711cc2db8d1e424c3178c86631f9b490522021,ham,0,K:)k.are you in college?,0.012133020405578374,0.6874010331930496,ham,TN
+b006fbf5ee9d41868b62776747e4320f57a2145cd10b4bb69640f4454bc496d4,ham,0,No de. But call me after some time. Ill tell you k,0.03254956854859604,0.6874010331930496,ham,TN
+f50e5ae6225e66f6f9df85d4387ec0e7766a3e032b508042ae9e48d985ad9b5e,ham,0,Yes. Nigh you cant aha.,0.03725874070451388,0.6874010331930496,ham,TN
+1e010f090d6423235f7c4134cae0a9d0ff836afa6415b70fe049271944b6e2ac,ham,0,Thanx but my birthday is over already.,0.02580068610723255,0.6874010331930496,ham,TN
+eb4c9655b616c87a3d0882cc7b68842d4381edf856f8502e1ea594ddedc1b2b3,ham,0,Okay lor... Wah... like that def they wont let us go... Haha... What did they say in the terms and conditions?,0.026205968675085192,0.6874010331930496,ham,TN
+7ca85d90ac8f9e9d859f03b0534e678ad1e81ffefcf90319d3148b24e6a29104,spam,1,"""For the most sparkling shopping breaks from 45 per person; call 0121 2025050 or visit www.shortbreaks.org.uk""",0.8751783703068448,0.6874010331930496,spam,TP
+ffe960c09173c29b165130caa0a78958b6619c0a14559743c0f01ebb2b57ee2e,ham,0,"Can you tell Shola to please go to college of medicine and visit the academic department, tell the academic secretary what the current situation is and ask if she can transfer there. She should ask someone to check Sagamu for the same thing and lautech. Its vital she completes her medical education in Nigeria. Its less expensive much less expensive. Unless she will be getting citizen rates in new zealand.",0.0699152505413027,0.6874010331930496,ham,TN
+89411ff109c4e278c53a11ff4efc0fe9cd6f2263a4f624a0d9acfc84bf83021e,ham,0,Lol please do. Actually send a pic of yourself right now. I wanna see. Pose with a comb and hair dryer or something.,0.2363092339690722,0.6874010331930496,ham,TN
+4b0e2d351cfd5624f31e60c6748fb3d5b8a576444e3c60d07178a5bfcc832214,ham,0,Oh... Lk tt den we take e one tt ends at cine lor... Dun wan yogasana oso can... ,0.01626264704864494,0.6874010331930496,ham,TN
+99d7206f854347b7f26503852b42783fd77f154b81fc1ce39be077b570e6270f,ham,0,"Aiyo... Her lesson so early... I'm still sleepin, haha... Okie, u go home liao den confirm w me lor...",0.007737764238693794,0.6874010331930496,ham,TN
+18657261cfe4dac48d29674615304c486a956b46bffdb7b2ed69e74872c294da,ham,0,Just sing HU. I think its also important to find someone female that know the place well preferably a citizen that is also smart to help you navigate through. Even things like choosing a phone plan require guidance. When in doubt ask especially girls.,0.050357474912720614,0.6874010331930496,ham,TN
+dc1dec48a8926c3cfb8b1ba01b8080caf964bf9d6e2f2609c9c49ca119e21c70,ham,0,Ü wait 4 me in sch i finish ard 5..,0.022125731384309018,0.6874010331930496,ham,TN
+09d62e6a5b37b906a5f004c75142b9aaa9f15b14a4016dedca458632ca6f4e74,spam,1,"This is the 2nd time we have tried to contact u. U have won the £400 prize. 2 claim is easy, just call 087104711148 NOW! Only 10p per minute. BT-national-rate",0.9844034664968416,0.6874010331930496,spam,TP
+587636fc617b86fe91249e7b7dcf7ee7cbb9851042bbef0044158e800c229620,ham,0,I'm working technical support :)voice process.networking field.,0.0359936343431918,0.6874010331930496,ham,TN
+c4b0dfb5287ffcb1a5626d42030249e403af3affd7378cd83819be60aa2d5ed6,ham,0,"Think i might have to give it a miss. Am teaching til twelve, then have lecture at two. Damn this working thing.",0.022061609056992275,0.6874010331930496,ham,TN
+fed95bb6033d9ba456599ec5972575793bedaecb1f6dd6bc31008359d500009d,ham,0,With my sis lor... We juz watched italian job.,0.02864618496653921,0.6874010331930496,ham,TN
+dace594e42cfff0c5d4fc01a41d75e3cc8909cd01946234d5d1295b967c802af,ham,0,Dunno da next show aft 6 is 850. Toa payoh got 650.,0.04556135674445481,0.6874010331930496,ham,TN
+0de8feae369ad057126e15e59cc07ee9cae92ed384b94aa96c3f2a0eb16b53db,ham,0,"Hey doc pls I want to get nice t shirt for my hubby nice fiting ones my budget is  &lt;#&gt; k help pls I will load d card abi hw,keep me posted luv. 2 mj",0.008667062239678738,0.6874010331930496,ham,TN
+27cf3822b89da99a9b4c7a4403cdfcbfad3c66694e8bc918d903393eff18816f,spam,1,"I want some cock! My hubby's away, I need a real man 2 satisfy me. Txt WIFE to 89938 for no strings action. (Txt STOP 2 end, txt rec £1.50ea. OTBox 731 LA1 7WS. )",0.9247040628325994,0.6874010331930496,spam,TP
+e5cc4a382e6ef2df41529830e78dc7a41fb5608057d2c4d0d7e1dbd1f8659d50,ham,0,How are you with moneY...as in to you...money aint a thing....how are you sha!,0.22194344769563892,0.6874010331930496,ham,TN
+7b4bc7931dd8ab458d25a896e47df349239b3ee07c7fb32ce2b6bc15c08653e5,ham,0,Oops sorry. Just to check that you don't mind picking me up tomo at half eight from station. Would that be ok?,0.030069576813702224,0.6874010331930496,ham,TN
+e6177ded2cbee8c28df560476ea7dbec608ca5a4cf353fb8628357656b2adae8,ham,0,Your brother is a genius,0.5777829456503952,0.6874010331930496,ham,TN
+573de30cee8f5c2449370e784fb898587f1ae6660c0cfa0e3d8faab8215db80e,ham,0,Hey.. Something came up last min.. Think i wun be signing up tmr.. Hee,0.035732964682967515,0.6874010331930496,ham,TN
+b427ce01a3107240925b520cc959dc905dbac2de41324ded2cbcb6c61dc6d485,ham,0,How are you. Its been ages. How's abj,0.03125157296583783,0.6874010331930496,ham,TN
+fbd4fc120fc10a368967df60ccc94b94c55b0ccabdcab1fbb8336a469e36f667,spam,1,U have a Secret Admirer who is looking 2 make contact with U-find out who they R*reveal who thinks UR so special-call on 09065171142-stopsms-08,0.9446692216122315,0.6874010331930496,spam,TP
+04d855d990ec3f2b928130ee55938897c1173803f50195ec39ffe5b687d4f2e4,ham,0,This pay is  &lt;DECIMAL&gt;  lakhs:),0.03249306014310819,0.6874010331930496,ham,TN
+0c389d85f96596bbbf76930bbb3ff311490e61f5a256e807884826fab8e5c5ad,ham,0,I asked you to call him now ok,0.13918778996546316,0.6874010331930496,ham,TN
+6e68db4fe99a9e6c0e2e29eabab14acae87b5af8d0f18abbe655e421f07906f4,ham,0,"There're some people by mu, I'm at the table by lambda",0.03077640103945716,0.6874010331930496,ham,TN
+573f18b62e224535abc918b2cc2a27f458618c3e82173ec2d30b6c9ec8948a31,spam,1,Want the latest Video handset? 750 anytime any network mins? Half price line rental? Reply or call 08000930705 for delivery tomorrow,0.9293352051904108,0.6874010331930496,spam,TP
+0a804a2a4218683c10209beefcede9d7235243bd9996089bce399532686b9734,ham,0,"Hmph. Go head, big baller.",0.04914597153596782,0.6874010331930496,ham,TN
+afa2e08fbb6e72a5882425034a6e8d48f3932ae191562b425112246b0aac9ef3,ham,0,"They said if its gonna snow, it will start around 8 or 9 pm tonite! They are predicting an inch of accumulation.",0.09492419941375675,0.6874010331930496,ham,TN
+09369eaab17362c0c4fb5f5ac08ee67a18df718185bfa831ee7a60c74cb68cd4,ham,0,"""Hi darlin did youPhone me? Im atHome if youwanna chat.""",0.06593278837942211,0.6874010331930496,ham,TN
+d4862dd224ca7119608e7579535f8bf48fbecd653478267a0b6fc5007da1a5b2,ham,0,"Gal n boy walking in d park. gal-can i hold ur hand? boy-y? do u think i would run away? gal-no, jst wana c how it feels walking in heaven with an prince..GN:-)",0.026566008456299927,0.6874010331930496,ham,TN
+a0d0403f15336a9d228a6abda1d9f0665fa41408c75010339daf2b2248315725,ham,0,Pansy! You've been living in a jungle for two years! Its my driving you should be more worried about!,0.2514229254219775,0.6874010331930496,ham,TN
+18f0e1830ee48236e7359b230d7e2355cb9312adfc2dc4b569e0e214e3f68516,ham,0,Dont flatter yourself... Tell that man of mine two pints of carlin in ten minutes please.... ,0.041846011968935046,0.6874010331930496,ham,TN
+f6712d23c342d70c4ebc8f9c3b8d20437ae0bdd1791b2242863fcc0b1d2055ca,ham,0,Hope you are feeling great. Pls fill me in. Abiola,0.022927518602237424,0.6874010331930496,ham,TN
+cd118255dca4cd56bb60e35c172e56a1889528e2dc03d0439b310275f3fe60e0,ham,0,I will come with karnan car. Please wait till 6pm will directly goto doctor.,0.052602676170758936,0.6874010331930496,ham,TN
+a1ffe8a6221ebfbd2789c9805a122a331998ded8ce9a7e3cbacb25ea975f2dd6,ham,0,I can send you a pic if you like :),0.058503147777714995,0.6874010331930496,ham,TN
+cf087a614421a6f8f681eb36fb0e323b1aed398bc4c1472b804a5665942bff10,ham,0,Are we doing the norm tomorrow? I finish just a 4.15 cos of st tests. Need to sort library stuff out at some point tomo - got letter from today - access til end march so i better get move on!,0.06681763851953637,0.6874010331930496,ham,TN
+437a49e5e6954d0119d46967d3b7c66e0eab92d4fd79d7f7079039598e2e9dce,spam,1,Dear U've been invited to XCHAT. This is our final attempt to contact u! Txt CHAT to 86688 150p/MsgrcvdHG/Suite342/2Lands/Row/W1J6HL LDN 18 yrs,0.9763080415788274,0.6874010331930496,spam,TP
+204a73d52eda72baa3d865ac26fa9e4d16835761ee5312e00a607f736d25c074,spam,1,* FREE* POLYPHONIC RINGTONE Text SUPER to 87131 to get your FREE POLY TONE of the week now! 16 SN PoBox202 NR31 7ZS subscription 450pw,0.9794074003698379,0.6874010331930496,spam,TP
+461d6b2e0e6d858344ab9b6fbec062f294d7a95f2d3a8dfa521a6aafc7e0ba07,ham,0,So why didnt you holla?,0.04161459634978574,0.6874010331930496,ham,TN
+9ebbdecb99ce2f10d8f1d316403ce0cf0584b53623b60363ba457622537c280d,spam,1,Camera - You are awarded a SiPix Digital Camera! call 09061221066 fromm landline. Delivery within 28 days,0.9020196186327648,0.6874010331930496,spam,TP
+21b079972f89f621a4f0bf5ddf31f7b2f333147d8a94f234bb2491144f394c31,spam,1,"URGENT. Important information for 02 user. Today is your lucky day! 2 find out why , log onto http://www.urawinner.com there is a fantastic surprise awaiting you !",0.9516542544575709,0.6874010331930496,spam,TP
+11472b1a5be6fcf6cf9c60acd2deae85846df521b453303aa6bdcbf36e0bff9c,spam,1,WOW! The Boys R Back. TAKE THAT 2007 UK Tour. Win VIP Tickets & pre-book with VIP Club. Txt CLUB to 81303. Trackmarque Ltd info@vipclub4u.,0.8315767540702969,0.6874010331930496,spam,TP
+d3205338c5f3a9607909a55d35387f134e227f2375efa841d0beee1f4c54b227,ham,0,Sent me de webadres for geting salary slip,0.0614744215818421,0.6874010331930496,ham,TN
+a8eaf51984ba6bb358992609c798d8e07d22e63135b435c4429d609b85ea99f2,ham,0,HELLO PEACH! MY CAKE TASTS LUSH!,0.2707173780274836,0.6874010331930496,ham,TN
+06690998bc20bcea3bc5a096230d27ff918cbd3766c1846f075f259534ddb928,ham,0,Am I the only one who doesn't stalk profiles?,0.04505138983092973,0.6874010331930496,ham,TN
+ce1691588008be4364f5f2dab430aa8966276ee167adc0a47fb5dfc0579b6c32,ham,0,"Hey babe, how's it going ? Did you ever figure out where your going for New Years ?",0.12268305727540411,0.6874010331930496,ham,TN
+60a254b5e262d9c35421a5b0325f8979a0f6d40fac9acf1e95a2a65bbe06173f,ham,0,Pls help me tell sura that i'm expecting a battery from hont. And that if should pls send me a message about how to download movies. Thanks,0.046198982064333004,0.6874010331930496,ham,TN
+00ee0e75407ba69e591a421023b26053111524a1b6dd7387a62e97389627794b,ham,0,S:)8 min to go for lunch:),0.28226352292772366,0.6874010331930496,ham,TN
+47270fe576adc30e5451ae964c13a3b249537fa3f86e2c0c57a6f05253e44de4,ham,0,Then anything special?,0.04060514830437499,0.6874010331930496,ham,TN
+2d73d4f5b10bcd0d33ed5f757702697bc0a9ef440e7deb1f7c1da12724c3cbab,ham,0,Id have to check but there's only like 1 bowls worth left,0.2642625699508357,0.6874010331930496,ham,TN
+edbd07f414105b3b6b3c460f773d89039fe92ec015d4b726a0f89fecd3701110,ham,0,Double eviction this week - Spiral and Michael and good riddance to them!,0.45438601405134804,0.6874010331930496,ham,TN
+639b8fddadf9527a74f333c3ed3dc047b1cbc3f5337aa0e97c8982199e8c34bc,ham,0,We are both fine. Thanks,0.035079566107299634,0.6874010331930496,ham,TN
+62289047034ad0ff6c4811911704c90e9bf387239e4a87288fa8aea362266461,ham,0,There generally isn't one. It's an uncountable noun - u in the dictionary. pieces of research?,0.03801993695516721,0.6874010331930496,ham,TN
+e28fa2cd0ba6771e3b12ec6cf0f1081bd89273bc927c5d4c4aa63ec2e280e9c3,ham,0,Hmm ill have to think about it... ok you're forgiven! =D,0.05669215468095923,0.6874010331930496,ham,TN
+f5d1a38dc560820482c5168d74e4da951994d00b8fd5ea0cd1db6196689e68c2,ham,0,Oh great. I.ll disturb him more so that we can talk.,0.011486054990654785,0.6874010331930496,ham,TN
+439028495a2be3da6fb41480901aa56d49c16a388197c3b1ace4aa24155689f3,ham,0,"I've not called you in a while. This is hoping it was l8r malaria and that you know that we miss you guys. I miss Bani big, so pls give her my love especially. Have a great day.",0.007696028151459542,0.6874010331930496,ham,TN
+eab7e221a93a6faa8fb1a594da6620f6cbdd778330bbd9fda3461ff6b7d7d28f,ham,0,"Sorry man, accidentally left my phone on silent last night and didn't check it til I got up",0.015221344487281028,0.6874010331930496,ham,TN
+3d5d6a8df9f5909ba086282a33b08db78396b9c3d4b318d19a86c2dd3e9d83e1,spam,1,Welcome! Please reply with your AGE and GENDER to begin. e.g 24M,0.9021597935485026,0.6874010331930496,spam,TP
+87803a058959dbb0b19bebb174948928d3622b060fb6fa8f387e65c35aa83f8a,ham,0,Mode men or have you left.,0.14904239554959242,0.6874010331930496,ham,TN
+61782bcd89f95e335e8f6cd0ac29bf1f20b6052efdeb2515f305d37472c57062,ham,0,Get ready for  &lt;#&gt;  inches of pleasure...,0.0365170374314461,0.6874010331930496,ham,TN
+92a82b012c2477c5ca241617ae976c1b9b18e533563102f0fe6171b49f267e90,ham,0,"Sorry, I'll call you  later. I am in meeting sir.",0.012152686265741864,0.6874010331930496,ham,TN
+167d31fdcc0633ce500ef072e2202178d0e8cdfa6843f4eb444dbe3c66fbcc97,ham,0,I walked an hour 2 c u! doesnt that show I care y wont u believe im serious?,0.06237527927133305,0.6874010331930496,ham,TN
+79125c178f06ea753339eb2e846a104a67fedbb863ac7330dcb8fc018d34260e,ham,0,Kay... Since we are out already ,0.08857984061644292,0.6874010331930496,ham,TN
+99f337f26e094cd31b9cd75aaca55144f5497c43bdab45e30e732fdd1719172e,spam,1,ASKED 3MOBILE IF 0870 CHATLINES INCLU IN FREE MINS. INDIA CUST SERVs SED YES. L8ER GOT MEGA BILL. 3 DONT GIV A SHIT. BAILIFF DUE IN DAYS. I O £250 3 WANT £800,0.4941205060188878,0.6874010331930496,ham,FN
+3fcafc85888bd0e073bf8bf3ad10691515a79053d5ec86540bdf5ab619732648,ham,0,Mmmm ... Fuck ... Not fair ! You know my weaknesses ! *grins* *pushes you to your knee's* *exposes my belly and pulls your head to it* Don't forget ... I know yours too *wicked smile*,0.09527579484593096,0.6874010331930496,ham,TN
+b5a244bd2602e52528430f00e92485ad6668e600789711799e49b65479e078fb,ham,0,Huh means computational science... Y they like dat one push here n there...,0.020119668550632436,0.6874010331930496,ham,TN
+b44105fe40a7e7bc41ca90d55a6cbb195768639ddcdbbfa215018970bba5d723,ham,0,Where in abj are you serving. Are you staying with dad or alone.,0.056301663827096136,0.6874010331930496,ham,TN
+6b670ba97072113d2fe04c637dc0e527393b614c8676fb57347af4fd65e89553,spam,1,"SMS. ac JSco: Energy is high, but u may not know where 2channel it. 2day ur leadership skills r strong. Psychic? Reply ANS w/question. End? Reply END JSCO",0.4687245576854364,0.6874010331930496,ham,FN
+531ca9a8fdd9774234ebd7f26112f8f517b7571349c842a416a9fc164c0e0c5f,ham,0,Ok but knackered. Just came home and went to sleep! Not good at this full time work lark.,0.030796752822070332,0.6874010331930496,ham,TN
+1632bf84ed41867bf7ed4d9a8f344271f8632271086d57aa964bcdc3771835a9,ham,0,"Not sure yet, still trying to get a hold of him",0.04886355142504867,0.6874010331930496,ham,TN
+1a9f147fffe500ff25d4f9e818a2cfbba607526b42cee742c3138a54331d61a7,ham,0,"Sorry I flaked last night, shit's seriously goin down with my roommate, what you up to tonight?",0.038291512790009204,0.6874010331930496,ham,TN
+0b5daa1eff1e72a78e8c0f21a976bf0b566428dfa7da96ac97b8d85a9ae8a4f9,ham,0,Aight what time you want me to come up?,0.020674280081659644,0.6874010331930496,ham,TN
+cd1e268cbc220d5c6e2e9762a293a509abf981720af33d9a82d288b01b7dcb59,ham,0,Happy birthday... May u find ur prince charming soon n dun work too hard...,0.03768194590245221,0.6874010331930496,ham,TN
+d1132361ead0f9368b8e9e1247b34f9f09a5ca31b925156a2e91c7764980dfd4,spam,1,URGENT! Your Mobile number has been awarded with a £2000 prize GUARANTEED. Call 09061790126 from land line. Claim 3030. Valid 12hrs only 150ppm,0.988961368493711,0.6874010331930496,spam,TP
+6224139c8c6b803e29c7380f53311970ac279e1c97ba2d9f939e3eb9537467e0,ham,0,Hi neva worry bout da truth coz the truth will lead me 2 ur heart. Its the least a unique person like u deserve. Sleep tight or morning,0.04890169597988632,0.6874010331930496,ham,TN
+560425dc14a32f21aed0a2fafd54c1ae2d80980b9a5a134f7fb585ee44c98481,ham,0,Good words.... But words may leave u in dismay many times.,0.02051304358136665,0.6874010331930496,ham,TN
+e3f7793231639e9122b82fe42a8e8f62d723b71acb963eda17e3d6ac40ab7d31,ham,0,How's ur paper?,0.06431356096673509,0.6874010331930496,ham,TN
+b046dc3f3bd2505f98a457266c6dbcdc1bfac1c0598be7e91819d1aa3c3d1e89,ham,0,Have a great trip to India. And bring the light to everyone not just with the project but with everyone that is lucky to see you smile. Bye. Abiola,0.1779714586166009,0.6874010331930496,ham,TN
+93b8c7d97c0783f3f2c3e9a17391bcb7cfd12ddf9765348c1974f1d3d60622ec,spam,1,"u r subscribed 2 TEXTCOMP 250 wkly comp. 1st wk?s free question follows, subsequent wks charged@150p/msg.2 unsubscribe txt STOP 2 84128,custcare 08712405020",0.9327123412648564,0.6874010331930496,spam,TP
+e0aa30cde9fae3efc62a964f6a842cb0830f5c0b3ef06237e2f334a76d2c80a3,ham,0,"Ok., is any problem to u frm him? Wats matter?",0.0412459392652197,0.6874010331930496,ham,TN
+82ac10a09722b91c79396788e6844fc9b1308f2bd606b7d621fa1ce435fb6995,spam,1,"FreeMsg Hey U, i just got 1 of these video/pic fones, reply WILD to this txt & ill send U my pics, hurry up Im so bored at work xxx (18 150p/rcvd STOP2stop)",0.6273013790709601,0.6874010331930496,ham,FN
+cc48104154afd75f1641803277010617f343d15b13830a6868e83b833957deb5,spam,1,Cashbin.co.uk (Get lots of cash this weekend!) www.cashbin.co.uk Dear Welcome to the weekend We have got our biggest and best EVER cash give away!! These..,0.8717024911638058,0.6874010331930496,spam,TP
+dcf6b44edbd005b981db52f03bf22cb7925d596a656a239f14ce013f31451816,ham,0,Get ready to put on your excellent sub face :),0.2607617993192767,0.6874010331930496,ham,TN
+3e180168100ae6523dd84477bbfabcb37417965ad94d438de12fdfc76f6c8d21,ham,0,"Life is more strict than teacher... Bcoz Teacher teaches lesson &amp; then conducts exam, But Life first conducts Exam &amp; then teaches Lessons. Happy morning. . .",0.029432204047888932,0.6874010331930496,ham,TN
+f730b9e0c5f692dc8fa6384d95bd54df442f1f51d22c599f47180a6e95bd48d9,ham,0,tap & spile at seven. * Is that pub on gas st off broad st by canal. Ok?,0.027875339879715886,0.6874010331930496,ham,TN
+0139dd9e3c1c74f29e5b760456e6da40dbff4bd0f9814fd63239b529c2920803,ham,0,Thts wat Wright Brother did to fly..,0.09610367589213191,0.6874010331930496,ham,TN
+d49dc29723248e5b011f3bd8f2473a4f0e1a30d0018d8945944c32d48f01366b,ham,0,Thanks. It was only from tescos but quite nice. All gone now. Speak soon ,0.04691281771139906,0.6874010331930496,ham,TN
+b7d58d3693b1ce38a3044ab920aeae742fe7495f9a6784b9b6601bc305106621,ham,0,"7 wonders in My WORLD 7th You 6th Ur style 5th Ur smile 4th Ur Personality 3rd Ur Nature 2nd Ur SMS and 1st ""Ur Lovely Friendship""... good morning dear",0.08374351593458106,0.6874010331930496,ham,TN
+63798d8e22a0f246f430b903c810ce1e28855209fac6bc123d347ad11d596332,ham,0,Miles and smiles r made frm same letters but do u know d difference..? smile on ur face keeps me happy even though I am miles away from u.. :-)keep smiling.. Good nyt,0.01755604369625106,0.6874010331930496,ham,TN
+c27ca0bd8dc8428b3d0dffa93363a60f4b832a889013e6fc06a8e81f8448ef1c,ham,0,"Im in inperialmusic listening2the weirdest track ever byleafcutter john-sounds like insects being molested&someone plumbing,remixed by evil men on acid!",0.12841172856486127,0.6874010331930496,ham,TN
+5a8714ce772fdb85891dc84322d85997625d7f32b948187fdfa35b67f034b311,ham,0,Yes see ya not on the dot,0.05259994793744792,0.6874010331930496,ham,TN
+81b90922efbe673c0797c27e9da92d4e5d37a490cf2ac004dc06490151235083,ham,0,Its a part of checking IQ,0.0793078972118537,0.6874010331930496,ham,TN
+afae5c04f8409bb5ae68c1918eb1f79c6aab44bbfb583ce7d53eae65fa1580db,ham,0,Oh... Okie lor...We go on sat... ,0.039349754624431396,0.6874010331930496,ham,TN
+1960a4f100c070093d80761a5b8e0623c395e0fdabfce3faee308024efabfa3d,ham,0,Aiyah e rain like quite big leh. If drizzling i can at least run home.,0.010867507425690407,0.6874010331930496,ham,TN
+05abd7f122fad86ea097fd715c99ab3548f06a37ee9ee44c6191dfa86e228219,ham,0,"Please protect yourself from e-threats. SIB never asks for sensitive information like Passwords,ATM/SMS PIN thru email. Never share your password with anybody.",0.6040850082095155,0.6874010331930496,ham,TN
+69d030486bcf898140cb29daaec0975b9e03f03dc4749bbc57c2e43a524a5697,ham,0,Great! I hope you like your man well endowed. I am  &lt;#&gt;  inches...,0.010421676384803812,0.6874010331930496,ham,TN
+aaf908f6e02c115d605eec6b382ec6e045b755aef6e19f48af47c0d8291d5dcb,ham,0,"That day ü say ü cut ur hair at paragon, is it called hair sense? Do ü noe how much is a hair cut? ",0.02579104091953836,0.6874010331930496,ham,TN
+e7d90135b894d5294b3bfd5c552823a5d322942db0c024029b521b0861c735b8,ham,0,No my mum went 2 dentist.,0.0711914288498031,0.6874010331930496,ham,TN
+dfb2969544d1bea87946eced32f8bfa5d322a7ce386f8de5ce336111ed4347d5,spam,1,<Forwarded from 21870000>Hi - this is your Mailbox Messaging SMS alert. You have 4 messages. You have 21 matches. Please call back on 09056242159 to retrieve your messages and matches,0.940466401626353,0.6874010331930496,spam,TP
+24063841eea2f5ba64e4b419ed17ea02591d28e65761ae791efd31e9a2b82257,ham,0,How are you doing? Hope you've settled in for the new school year. Just wishin you a gr8 day,0.06256948563290539,0.6874010331930496,ham,TN
+ba45a4fba55ca4e0b7231925e61830306f897583f7195468e8f96aaf81905d53,ham,0,"Tonight? Yeah, I'd be down for that",0.04763388301848972,0.6874010331930496,ham,TN
+a975b1feb4df2c224385f63b0ef7a4966e675906ccaf3417470b7889c9d0729a,spam,1,"FREE GAME. Get Rayman Golf 4 FREE from the O2 Games Arcade. 1st get UR games settings. Reply POST, then save & activ8. Press 0 key for Arcade. Termsapply",0.8093046049288445,0.6874010331930496,spam,TP
+26a94c2ace8445abfbe0348d003de99ede95d5c1f1284a65ccb8077d2901e36a,ham,0,"I love you !!! You know? Can you feel it? Does it make your belly warm? I wish it does, my love ... I shall meet you in your dreams, Ahmad ... *adoring kiss*",0.025743988805345317,0.6874010331930496,ham,TN
+95dac51ab999c438e8294ad807b81c0702501ef8ae1ba7a881a4ecaf9fd029b2,ham,0,"Yup, no need. I'll jus wait 4 e rain 2 stop.",0.16567900748558034,0.6874010331930496,ham,TN
+b19f23b8880c00a73bb977065a1b8c6a4cd493f179161e268ac91ff67e86cf02,ham,0,Then ü come n pick me at 530 ar?,0.013077577506044075,0.6874010331930496,ham,TN
+7453c476d9d6277557aa20816e5bcb526f08e0788ca7ee6a48e310182a7d2434,ham,0,Annoying isn't it.,0.037496380266431734,0.6874010331930496,ham,TN
+222593981a5f602d79d5eb1f82e53e9ba825fef468930d820950598ed4b28dd0,ham,0,"Aight yo, dats straight dogg",0.05140676942955328,0.6874010331930496,ham,TN
+8a34d7d0bcde994adcbfef25e6f1ced4b16fca3a8505f1079951065886616a45,spam,1,Hey I am really horny want to chat or see me naked text hot to 69698 text charged at 150pm to unsubscribe text stop 69698,0.6774131948530141,0.6874010331930496,ham,FN
+70ca5c09deaf040beb5f207d815ce22b5c3b9eed2019d792ef2fcfe0774fbdb3,spam,1,Ur cash-balance is currently 500 pounds - to maximize ur cash-in now send CASH to 86688 only 150p/msg. CC: 08718720201 PO BOX 114/14 TCR/W1,0.9540799556960361,0.6874010331930496,spam,TP
+2aad5dc2b382187aec8ad537d2c571289e42f55821572511f6306660c0f0f4bf,ham,0,Designation is software developer and may be she get chennai:),0.056717857455172487,0.6874010331930496,ham,TN
+094a0e1aea8ee422316e3b68a9a2d5259c83f7c2e5c812935a76708dc8921908,ham,0,"It'll be tough, but I'll do what I have to",0.02999526708309055,0.6874010331930496,ham,TN
+bf32ef645ace20086268c8dd5727a854439edd49e0be8d40c9d35df6d233a907,ham,0,Ü come lt 25 n pass to me lar,0.028464141638471475,0.6874010331930496,ham,TN
+f223e2757feda1b3e42841d5548d924c8fab03dfa980dbbd207b4c2b7da8f6d7,ham,0,Its too late:)but its k.wish you the same.,0.010963326539382114,0.6874010331930496,ham,TN
+7bdd3b9b672b6612f92f6c0b488d552837ec5835e4d162b785a3c397ff459643,ham,0,Okay... We wait ah,0.03015107740862649,0.6874010331930496,ham,TN
+f0b2968ae7999aba135b480d802f0fafc74488ecfb9b0ff609d699972adc5d21,ham,0,I will come to ur home now,0.03902471977906186,0.6874010331930496,ham,TN
+5a2df857506ed49d7f4d56ce72b39c4a46372b6942bdf8a5fda135161034b3b1,ham,0,Remind me how to get there and I shall do so,0.022525935434839193,0.6874010331930496,ham,TN
+b0f87617dbeabbdefb0ec43887edf48383d3e1adbb33f941dc6ed5133a03c660,ham,0,Meanwhile in the shit suite: xavier decided to give us  &lt;#&gt;  seconds of warning that samantha was coming over and is playing jay's guitar to impress her or some shit. Also I don't think doug realizes I don't live here anymore,0.0162310646070887,0.6874010331930496,ham,TN
+083fa3ae40683d11d3bcac999480d44e02bd240e625e92af8360816528430d13,spam,1,"You have been selected to stay in 1 of 250 top British hotels - FOR NOTHING! Holiday Worth £350! To Claim, Call London 02072069400. Bx 526, SW73SS",0.9758725301165212,0.6874010331930496,spam,TP
+143be5e52ca2d249e6ffb499ab5a5f7afd0a9057e2ca52e3a398c23b090cf247,ham,0,"""Hey! do u fancy meetin me at 4 at cha  hav a lil beverage on me. if not txt or ring me and we can meet up l8r. quite tired got in at 3 v.pist ;) love Pete x x x""",0.046060087242861765,0.6874010331930496,ham,TN
+3527582f99c07facf08d5101dc9e44ca2ac185f61d474f71a95ddf80eb72ce4f,ham,0,"Sez, hows u & de arab boy? Hope u r all good give my love 2 evry1 love ya eshxxxxxxxxxxx",0.021831368167072283,0.6874010331930496,ham,TN
+7da8b0d61dd2b804de7071977e9136bc1e39cfce79444aa1586f2ce9c14ab2f7,ham,0,I'm on the bus. Love you,0.029142416715994802,0.6874010331930496,ham,TN
+0a01f78feaa85d3c71bd06fcb06da3cfc536841e2d398bbba8f88a5bdc34370f,ham,0,Ok i also wan 2 watch e 9 pm show...,0.029019787199170543,0.6874010331930496,ham,TN
+05872a18b963e993d20a6c73b7d73d025cabb17a9fb9cb0eaf226b7a97197798,ham,0,Sos! Any amount i can get pls.,0.0452129347793526,0.6874010331930496,ham,TN
+53a624c12ebbca669c69a05197c09660ab72c5343901f70b6bc7b6eaeb72b106,ham,0,How's it going? Got any exciting karaoke type activities planned? I'm debating whether to play football this eve. Feeling lazy though.,0.06976760003595928,0.6874010331930496,ham,TN
+aa2e4e2313029671486c098d527d30aaf47b10da70b1b3f9d1af832d773900f8,ham,0,"Sir, I need Velusamy sir's date of birth and company bank facilities details.",0.04931212443498454,0.6874010331930496,ham,TN
+57b3af2545a34621a92a8a05627e22ab6c242c727cb293a3f617d0cc2270edb3,ham,0,I'm glad. You are following your dreams.,0.1736803304898281,0.6874010331930496,ham,TN
+b674c2e5ab3b6a74afa710085d6ed232c155abf2b0eee51ee9af1b66073832e6,ham,0,The Xmas story is peace.. The Xmas msg is love.. The Xmas miracle is jesus.. Hav a blessed month ahead &amp; wish U Merry Xmas...,0.18116497881207916,0.6874010331930496,ham,TN
+db2f02c539d0dae6a4a96d788bb7b7c80f4745be1dd007435a5bc394ecfd7f4e,ham,0,Wat time r ü going to xin's hostel?,0.028233328468207815,0.6874010331930496,ham,TN
+b076029ff4cdfd8fa27f3baf280bf87f439ed34f620ecef251d15ce5de123b1d,ham,0,I called and said all to him:)then he have to choose this future.,0.10034039748491322,0.6874010331930496,ham,TN
+264d3a08fad4300e7ac9b8d2a985f0dd41d35a441a63f66be7cd3a1d3ab8243c,ham,0,Oic... I saw him too but i tot he din c me... I found a group liao...,0.016331334578605104,0.6874010331930496,ham,TN
+1224769acede2c5a1fa4ca78956e6a18dd99dfa3d917cc33bb294efdf789e740,ham,0,I like to think there's always the possibility of being in a pub later.,0.03835947587789337,0.6874010331930496,ham,TN
+5438c05268728f4445cbabaa2f2cf9527c5a1ecbbc643a94a3275768e29e555d,ham,0,Joy's father is John. Then John is the ____ of Joy's father. If u ans ths you hav  &lt;#&gt;  IQ. Tis s IAS question try to answer.,0.027102742652284486,0.6874010331930496,ham,TN
+e06a488aaefee8a62ca4831e5ca51a9121e7a8d647b3d5a38aa577f7ab3724cc,ham,0,"Time n Smile r the two crucial things in our life. Sometimes time makes us to forget smile, and sometimes someone's smile makes us to forget time gud noon",0.08761039871996662,0.6874010331930496,ham,TN
+875fe9ff979fb51268cec87dfd7da044ac89d83ecd35a67d6b0edb4b1a552a0f,ham,0,Tomarrow final hearing on my laptop case so i cant.,0.020885779299562705,0.6874010331930496,ham,TN
+79d5eb592c539382650aa88a81432fc9ecba1f194ae6d1cf548a61f04912446c,ham,0,"Same here, but I consider walls and bunkers and shit important just because I never play on peaceful but I guess your place is high enough that it don't matter",0.01877096226584025,0.6874010331930496,ham,TN
+9d56d1c9eac925ed40f7a30ef8a529acf66c50fb380507be86d88826ef2cb20b,ham,0,"Good afternoon, babe. How goes that day ? Any job prospects yet ? I miss you, my love ... *sighs* ... :-(",0.01011913864104192,0.6874010331930496,ham,TN
+a0d91873577bd443a44f9558be1d51734d017e4173c215739187cb673c5ff679,ham,0,I want to send something that can sell fast.  &lt;#&gt; k is not easy money.,0.0132819001135626,0.6874010331930496,ham,TN
+1a87ba36311edfb2a3fb6a22a6d8bb23ad451dbbdaeca0d4c884a127d213c574,ham,0,Dai what this da.. Can i send my resume to this id.,0.07847032024090878,0.6874010331930496,ham,TN
+bdbc61910801619a8cd85643b369a611593ce487c482b9653fa78cb7371473eb,ham,0,"How are you, my Love ? Are you with your brother ? Time to talk english with him ? *grins* Say : Hey Muhommad, Penny says hello from across the sea",0.0627380156971839,0.6874010331930496,ham,TN
+feaf21efacee97ecfb2cb7d87652c1350f8cfba147a272ccf45715053ba80cfd,ham,0,See you there! ,0.1102033970378412,0.6874010331930496,ham,TN
+385ef184d92f7a9e1e5fcd4146c6296d38830315b14425de4be2caa105e174b4,ham,0,Yup i shd haf ard 10 pages if i add figures... Ü all got how many pages?,0.008604856926338679,0.6874010331930496,ham,TN
+0be0154c933462600ce8e7bb3b67241998da81d3a1832be2cb69d8c074373432,ham,0,I'm really sorry i won't b able 2 do this friday.hope u can find an alternative.hope yr term's going ok:-),0.040985463263957245,0.6874010331930496,ham,TN
+2da6863808acdbb8106370849cb0a72cd2946ddce64bc42e4749c6077bba7cf0,ham,0,Yes I know the cheesy songs from frosty the snowman :),0.04551298386650068,0.6874010331930496,ham,TN
+a29dd87f0dae32e1f379cafde7d79ea7f3b0b69c3b2cfd34b05c03549afd4994,ham,0,Slept? I thinkThis time ( &lt;#&gt;  pm) is not dangerous,0.012312768562938522,0.6874010331930496,ham,TN
+9979e948cf69b7e679c6422315193a30c74140147602c084c01844ac69d6bfd6,ham,0,"Aight, see you in a bit",0.032871236901885884,0.6874010331930496,ham,TN
+1c13d0970b7101ecbf19be08881a018337378a74d8b8766635d8b510b19f74e4,ham,0,Dear how is chechi. Did you talk to her,0.05707378048324279,0.6874010331930496,ham,TN
+8db3ace1159de86ac417942e535ef4f34613eed60e328d2e475ed06e160277a1,ham,0,Olol i printed out a forum post by a guy with the exact same  prob which was fixed with a gpu replacement. Hopefully they dont ignore that.,0.0974173548951953,0.6874010331930496,ham,TN
+3f920c75438b9120bcdb2a0d45e6967881b302882226a102cec2252fc0965116,ham,0,"Come to mu, we're sorting out our narcotics situation",0.1511877050519875,0.6874010331930496,ham,TN
+7d8c18ebaed79e86ec51a4edd7ab4d9e8feec70a29a04db4692e094c426bfbdf,ham,0,Does cinema plus drink appeal tomo? * Is a fr thriller by director i like on at mac at 8.30.,0.06279571611352294,0.6874010331930496,ham,TN
+301f4eda1f3aad26d2f3e6903232071efe8838aee51c5c403a2a14f61fe8c546,ham,0,Hey i'm bored... So i'm thinking of u... So wat r u doing?,0.011761058804409459,0.6874010331930496,ham,TN
+d69ce88decdd799cacd6774a40c0a8f39ac25b83271a643671666c38dd67a663,ham,0,MMM ... Fuck .... Merry Christmas to me,0.046800962169510595,0.6874010331930496,ham,TN
+f75e49e18902e3e2b0ab1835584de4addd183c7285234136a1d9b4d2846863f8,ham,0,Yeh. Indians was nice. Tho it did kane me off a bit he he. We shud go out 4 a drink sometime soon. Mite hav 2 go 2 da works 4 a laugh soon. Love Pete x x,0.051274798113840524,0.6874010331930496,ham,TN
+19935109f938d6942038204043ddfa696bb38806e42a47619ffebc2b775a2ed4,ham,0,Omg Joanna is freaking me out. She's looked thru all my friends to find photos of me. And then she's asking about stuff on my MySpace which I haven't even logged on in like a year. :/,0.028531744688843487,0.6874010331930496,ham,TN
+3c84d28432352fe5691009aa784c13f453ebec0e955bbced0d64852cc6acd6b0,ham,0,In fact when do you leave? I think addie goes back to school tues or wed,0.055648039172103425,0.6874010331930496,ham,TN
+fa0b2596999dc3cca511e951e73ace8cbd2d6b3f0a57ced6de7e77bd686cc34c,ham,0,"U so lousy, run already come back then half dead... Hee...",0.02360240217851042,0.6874010331930496,ham,TN
+511f060f75bb462409241eaa45d74376b110f561d79108fcff44a75f05dcdf9e,ham,0,"Haha... Sounds crazy, dunno can tahan anot...",0.051177112669786924,0.6874010331930496,ham,TN
+3e6fe93698722d8f39343f32d9e8891b3882b001083db3574e7a56e1df0e4241,ham,0,I am in your office na.,0.028261143911440165,0.6874010331930496,ham,TN
+565286cb30f5a590ed0d493589fa4a1f300cd446d141f2565a13d44081c919d3,spam,1,"URGENT! Your Mobile No was awarded a £2,000 Bonus Caller Prize on 1/08/03! This is our 2nd attempt to contact YOU! Call 0871-4719-523 BOX95QU BT National Rate",0.9952250261586595,0.6874010331930496,spam,TP
+3ed1c9d54fe7da602c11c528f9d48fc0d523fe7375773e9997d843b335a97b56,ham,0,Well good morning mr . Hows london treatin' ya treacle?,0.025608624222007645,0.6874010331930496,ham,TN
+5d734cca5715cfaea9f063edde5eccb7a02c4f33f5be9a747e5cd5b5fe11f048,spam,1,No. 1 Nokia Tone 4 ur mob every week! Just txt NOK to 87021. 1st Tone FREE ! so get txtin now and tell ur friends. 150p/tone. 16 reply HL 4info,0.9772953272366735,0.6874010331930496,spam,TP
+e2c72cb6a32d98404baa9f46984f81d9c3da1f8aeb509e86f0393abb2b0beedd,spam,1,December only! Had your mobile 11mths+? You are entitled to update to the latest colour camera mobile for Free! Call The Mobile Update Co FREE on 08002986906,0.9818871546525643,0.6874010331930496,spam,TP
+42d3adcaf751d7a748f21e3b31e40c88647f9f6b61073db06662effc3a6496be,ham,0,"Evry Emotion dsn't hav Words.Evry Wish dsn't hav Prayrs.. If u Smile,D World is wit u.Othrwise even d Drop of Tear dsn't lik 2 Stay wit u.So b happy.. Good morning, keep smiling:-)",0.030137930670552735,0.6874010331930496,ham,TN
+842eaa390ca590cf0ade4f0230d97342a6639db34e7c4d9c214cdcb8d9d0c09c,ham,0,R u in this continent?,0.05718001495629111,0.6874010331930496,ham,TN
+54baf0190256baea26e5a243e268b447ba8c09d0a860c853bcd2096a323358e3,ham,0,"Nah man, my car is meant to be crammed full of people",0.05300814972794903,0.6874010331930496,ham,TN
+f872888a884e4668b16c29a6feee7d3d175ae145f915c2874d82415c45b49dc5,ham,0,Take some small dose tablet for fever,0.06522545538795108,0.6874010331930496,ham,TN
+bb95673310fb307f9aa6eaba9a68fd2f324b489f585e6ae146cf0102ed99f999,ham,0,How. Its a little difficult but its a simple way to enter this place,0.07201811349074959,0.6874010331930496,ham,TN
+52e9cda9cc673edad4636b59abf3c50bacc69d2a3326849f08e2ce5f571eceae,ham,0,She just broke down a list of reasons why nobody's in town and I can't tell if she's being sarcastic or just faggy,0.0336079540210674,0.6874010331930496,ham,TN
+dfe9bcd49a14c2adb2647b82df4bfc9179544fbb03127f147b88400734c3175f,ham,0,"Aight, I should be there by 8 at the latest, probably closer to 7. Are jay and tyler down or should we just do two trips?",0.07801886720336429,0.6874010331930496,ham,TN
+2be5d6e3fbe79ad5147eff404bb2517a2c6cd585b2559a4f767b35ba920ced42,ham,0,Yeah we do totes. When u wanna?,0.03059088566279902,0.6874010331930496,ham,TN
+6c629b59564017ed38bddb030c2dce705246f5e10198fe7641b3161a9685bfe6,ham,0,"Sure, I'll see if I can come by in a bit",0.015963873903533737,0.6874010331930496,ham,TN
+a112dc2eabffd76099a418d0d6a07755b219bd84361bd1a08ae88498b7ddbd3b,ham,0,Nope... Juz off from work...,0.09099204651772745,0.6874010331930496,ham,TN
+4bbe7cde715c7dc52bf4386afe1012e90ec376c1faef2e207d8653e50fdb116c,ham,0,I keep ten rs in my shelf:) buy two egg.,0.01856272892577546,0.6874010331930496,ham,TN
+4af6b7a5a17167f2344306256e4710ffe2d33a0aa1b5d1a9e6c48eb086b3d265,ham,0,Yeah get the unlimited,0.08595580778709308,0.6874010331930496,ham,TN
+b1f9c4665144215fb5b713681fce87ef58374c1e57f518a3cede23ce83fb4d07,ham,0,"Aight, text me tonight and we'll see what's up",0.09209608190651458,0.6874010331930496,ham,TN
+7b564ea7435c98ff9eb7d079f63256dbe4ff023145ae073d0ae61080b5314307,ham,0,"Sorry, got a late start, we're on the way",0.035655174515515725,0.6874010331930496,ham,TN
+b04ea93c0baa3a7de40b6a4a9197f714610f6ee54adc0384f3a068ffab83190a,ham,0,"Its good, we'll find a way",0.06536666333857823,0.6874010331930496,ham,TN
+c396eeda8fd8648f528e2855bf2f7bf8c375491ed2b6c428db196b9172f8f6a2,ham,0,Geeeee ... I love you so much I can barely stand it,0.011066215802170327,0.6874010331930496,ham,TN
+14bb9a7aa61322b943c6461015dd900e5fc770f261916cb496a0af9232f7d4d6,ham,0,Neva mind it's ok..,0.027544782653278817,0.6874010331930496,ham,TN
+ef2601ac3773b7269a5b86a650ae12a2ccee944588804cbf680538699086034b,ham,0,"sir, you will receive the account no another 1hr time. Sorry for the delay.",0.122060826004395,0.6874010331930496,ham,TN
+01028a9212508efd40999cb8219e9459b157a75a56baf8ca850d2e508d2790e9,ham,0,"Theoretically yeah, he could be able to come",0.03508220542666574,0.6874010331930496,ham,TN
+986f3d1230eabdc6b62760ef8d5bc6a571435238810e1ccbe31791ff34501bad,ham,0,They said ü dun haf passport or smth like dat.. Or ü juz send to my email account..  ,0.11419213043656341,0.6874010331930496,ham,TN
+62ae72d3ac69b2bce2c40c3bb393095c4b18ef5a61434b45bc29f31a5c004dec,ham,0,"Did he say how fantastic I am by any chance, or anything need a bigger life lift as losing the will 2 live, do you think I would be the first person 2 die from N V Q? ",0.1123952341856623,0.6874010331930496,ham,TN
+b5e52a8112858d3385a96b35e2e8eb1ac6be5c1ac8e1d58537a8463ab6d9e321,spam,1,thesmszone.com lets you send free anonymous and masked messages..im sending this message from there..do you see the potential for abuse???,0.49894842728505584,0.6874010331930496,ham,FN
+dcc6d48b4b6744ed2791ced3bfc81eaa5dc256c83f90e9c180476d9ff73de83d,spam,1,Todays Voda numbers ending 5226 are selected to receive a ?350 award. If you hava a match please call 08712300220 quoting claim code 1131 standard rates app ,0.9143670536474768,0.6874010331930496,spam,TP
+a5219b8be6516045999d90bd5ee83108cade6453e5bf287009747eedb8232ca2,ham,0,Dear how you. Are you ok?,0.022358835854992185,0.6874010331930496,ham,TN
+ea2e9811309bbf8083f0874a94dfd6ee12c39e94bed296e493515fa27bc16dec,ham,0,Now? I'm going out 4 dinner soon..,0.05227011865152891,0.6874010331930496,ham,TN
+cb9d13f17db6f472449c79218ebe3f7a728ac1fbe873c81a5321da284f8c53a9,ham,0,Send me the new number,0.2848222349922921,0.6874010331930496,ham,TN
+84531b3558955c54acdf787b3b13703ea0b0518553a9976a3e85b3a52636e013,ham,0,I'm watching lotr w my sis dis aft. So u wan 2 meet me 4 dinner at nite a not?,0.017047968184188713,0.6874010331930496,ham,TN
+d1cf6f23985e8ce44b5fb73b85a68214eab3d8e0bd0ff7c581dac9dd3034ad8b,ham,0,"Carlos is down but I have to pick it up from him, so I'll swing by usf in a little bit",0.03524326081964959,0.6874010331930496,ham,TN
+58e37c8ba6544bcff6e9c7319bb04333346a1061e74c44b45b68cdf2a2f68273,ham,0,Aiyah then i wait lor. Then u entertain me. Hee...,0.007905790807491897,0.6874010331930496,ham,TN
+5b10c6584dbcaac94540fa38259c5ac7318c38da8dec49718cc4fd7e9df29c9c,ham,0,What's up my own oga. Left my phone at home and just saw ur messages. Hope you are good. Have a great weekend.,0.029832037847493498,0.6874010331930496,ham,TN
+665afd9536d56b9157e9e04cff70eb3fb9a66cd740ddf1f3f7ca790a73f5c725,ham,0,"""Thinking of u ;) x""",0.06428565171562049,0.6874010331930496,ham,TN
+955d4e3830c6605320f99b79d559a68029b022ceca820d279376623421012c1a,ham,0,Wife.how she knew the time of murder exactly,0.031053536616371002,0.6874010331930496,ham,TN
+25b6cf52618b9046f25bb7f9761b820bd2c6b6a45a0182e25214e1f1167a4a4e,ham,0,"Well, I was about to give up cos they all said no they didn‘t do one nighters. I persevered and found one but it is very cheap so i apologise in advance. It is just somewhere to sleep isnt it?",0.014409282470955674,0.6874010331930496,ham,TN
+f51f3a5374c35027b647c7b982238ae8f03e680bd0b22c4df18f21d13a59370d,spam,1,Want a new Video Phone? 750 anytime any network mins? Half price line rental free text for 3 months? Reply or call 08000930705 for free delivery,0.9890966325572534,0.6874010331930496,spam,TP
+f60138878f65f2fb4448de15c263723b4484b28d1d300f83e19fe9a4e7848ca9,ham,0,I have no idea where you are,0.0509567544257411,0.6874010331930496,ham,TN
+33f22d004249f3b81c8ce0b3ce73f25d5ac98c5133e1a32f80d5fa08198eeb5b,ham,0,yay! finally lol. i missed our cinema trip last week :-(,0.10605164058852402,0.6874010331930496,ham,TN
+9c9a715845fc7a3606e74aabcc1f7fe9d7867e803f6f10197ed7c4a0584cb3f3,ham,0,Hey! There's veggie pizza... :/,0.12023937792347979,0.6874010331930496,ham,TN
+b42d0abcc79a81dc8ba2fb004cb34fe6cd6f71b44d38b7d3334f02838753b3c0,ham,0,Ooooooh I forgot to tell u I can get on yoville on my phone,0.029118830790431184,0.6874010331930496,ham,TN
+28debdca1ace5f953b023192ef33ba22c7cc5d195cdfb2224f81ee8b16860ff6,ham,0,If u laugh really loud.. If u talk spontaneously.. If u dont care what others feel.. U are probably with your dear &amp; best friends.. GOODEVENING Dear..:),0.0439650773751002,0.6874010331930496,ham,TN
+e5a1688723de4a574078c383006c4e330b8f4cd17394efd82cfe04b4b2dcdc70,ham,0,"Save yourself the stress. If the person has a dorm account, just send your account details and the money will be sent to you.",0.36074224421873163,0.6874010331930496,ham,TN
+9a9c658a6963cfd848e7103bfd9dad18c33bb0f2adaa8092d92378cb0ba22cf0,ham,0,K ill drink.pa then what doing. I need srs model pls send it to my mail id pa.,0.009803830761081442,0.6874010331930496,ham,TN
+813e9b19571823f2a20086206078f542a5e76ac98c44b994a421438fea8ee395,ham,0,"Ugh y can't u just apologize, admit u were wrong and ask me to take u back?",0.03001013892577685,0.6874010331930496,ham,TN
+406b1e94371517f1ad5db052f87b1a40ed77127ec1b7482094c31c3d15d313ed,ham,0,You have got tallent but you are wasting.,0.1538172949459313,0.6874010331930496,ham,TN
+ffd542205c66ce20e95dd23b1fe338641b63a2da1715440a8606611b75405f24,ham,0,When/where do I pick you up,0.03195995812608477,0.6874010331930496,ham,TN
+af8b3a0b61bc02862027e53057a4d4a9e04d2358e87e38645ed552f26b7275ab,ham,0,What is your record for one night? :),0.13852432022306005,0.6874010331930496,ham,TN
+79205b5327b57d25ff307101c508a0cd823a975de701dd1b8587b66e5cea8ee6,ham,0,K.k:)when are you going?,0.012509461145858205,0.6874010331930496,ham,TN
+d31e2ab96b2e51ac2d93d16d9f192659e049c9c04e155d714775263192619efa,ham,0,Ok i am on the way to railway,0.013703629601160254,0.6874010331930496,ham,TN
+a1c5b5678bb5f71cece7d64f519bf396449ea792def833ab8d03a5876213abae,ham,0,Hows that watch resizing,0.02538315330053994,0.6874010331930496,ham,TN
+3a9de15b367d12f1ccc875c514fa69c29f25f887250299f5d86c7393bcea72ee,spam,1,**FREE MESSAGE**Thanks for using the Auction Subscription Service. 18 . 150p/MSGRCVD 2 Skip an Auction txt OUT. 2 Unsubscribe txt STOP CustomerCare 08718726270,0.9911975187214017,0.6874010331930496,spam,TP
+c05828d0b82c408ebd3a7fad01ff2c4e2c9cbeb32e575d3dce1e4d4fb5a12861,ham,0,Thanx 4 e brownie it's v nice...,0.033998591820286014,0.6874010331930496,ham,TN
+094baa6fe7fe085e72161055403302304677c7167ad0398ed3c78b8c3e245b2b,ham,0,"I wonder how you got online, my love ? Had you gone to the net cafe ? Did you get your phone recharged ? Were you on a friends net ? I think of you, boytoy",0.03664995700031192,0.6874010331930496,ham,TN
+ea56aa5efae137618c46b1d99ec33a1d749c3692490361f6d4ca4a5d73f2da0c,ham,0,They finally came to fix the ceiling.,0.14320425324741545,0.6874010331930496,ham,TN
+9c0036990b9f4bd42a45e1da036e383b1286f1909ef0622d833030d54eca9f78,spam,1,WINNER!! As a valued network customer you have been selected to receivea £900 prize reward! To claim call 09061701461. Claim code KL341. Valid 12 hours only.,0.9870567814006106,0.6874010331930496,spam,TP
+83244716a0704177d44d1ef6133567394e37bd5180d0ce73ce1e6b032e6d239e,ham,0,U guys never invite me anywhere :(,0.03348250120282367,0.6874010331930496,ham,TN
+0ccca73e062428f8e4fc21a518cc4eddcabe53493477271d6065fa7642a7b133,ham,0,If you're thinking of lifting me one then no.,0.02912724107199641,0.6874010331930496,ham,TN
+3149861a4722eac988fc7be7f5b70920c579164c3c05e03b3c7b07532851b278,ham,0,"I don't think I can get away for a trek that long with family in town, sorry",0.015531996083428668,0.6874010331930496,ham,TN
+d1b01fc049e49622f5385c28957ea7a13438287b3080ac6431fd6cd648adc673,ham,0,Your daily text from me – a favour this time,0.5160969128699632,0.6874010331930496,ham,TN
+65a5738dca2d2b502343808a5f25223ef313c3391a147f15bfc58f5d268f6723,ham,0,"Hello baby, did you get back to your mom's ? Are you setting up the computer now ? Filling your belly ? How goes it loverboy ? I miss you already ... *sighs*",0.0780572336413294,0.6874010331930496,ham,TN
+be6660ca19869b5657e5128e809ed3db48119e5e1e000c02b528da33f5073092,ham,0,THIS IS A LONG FUCKIN SHOWR,0.36401141862863434,0.6874010331930496,ham,TN
+e42c579bb35d1d851a19a934ffdb04e1120c965c341dec14585fc87b8f01ad54,ham,0,"What do you do, my dog ? Must I always wait till the end of your day to have word from you ? Did you run out of time on your cell already?",0.12391534640798425,0.6874010331930496,ham,TN
+97dd1a79ef3b3b4d364b8fd90ac30ddeea02e456e571cc39f9e66f8bde09f1d7,ham,0,What you thinked about me. First time you saw me in class.,0.021390737277816232,0.6874010331930496,ham,TN
+ac595bf5994e405f7742f64f4c4837e3be38de444f2ecea7926c7b92959568b7,ham,0,Change again... It's e one next to escalator...,0.11078410918517004,0.6874010331930496,ham,TN
+6dfc05af1aafb1ebbab8b8c9b4e7de2693948366660f3c0e47dfefd35210aacb,ham,0,"Haha awesome, be there in a minute",0.04719370450737041,0.6874010331930496,ham,TN
+9f813b65889a8facd13409b161737d0b7af26aa14304cb6e52cf2b5ce216e62b,ham,0,That's ok. I popped in to ask bout something and she said you'd been in. Are you around tonght wen this girl comes?,0.03688525366279001,0.6874010331930496,ham,TN
+3c5e186cb9206ac3a062bd7eb850c5ad263e8025f6142d5b9690e1af99050160,ham,0,"LOOK AT AMY URE A BEAUTIFUL, INTELLIGENT WOMAN AND I LIKE U A LOT. I KNOW U DONT LIKE ME LIKE THAT SO DONT WORRY.",0.014660408838106664,0.6874010331930496,ham,TN
+6ba29dae10f7193332b2b0110b5725151404238be4bf918d615eae63c85c0505,ham,0,I finished my lunch already. U wake up already?,0.009651860627642955,0.6874010331930496,ham,TN
+f9323255194bedbe4bc55646d95fa3aa1c58032bc1b3aaf05ebd97fa1ba54f6d,spam,1,"SMSSERVICES. for yourinclusive text credits, pls goto www.comuk.net login= 3qxj9 unsubscribe with STOP, no extra charge. help 08702840625.COMUK. 220-CM2 9AE",0.8490356138882424,0.6874010331930496,spam,TP
+4a7b2ff08a4a443cdc0d4719e8a716944c016e2eacf0bad735b498a5b6eddf70,ham,0,If you ask her or she say any please message.,0.14833560318946423,0.6874010331930496,ham,TN
+c18cc804b1a14e50a27b37dc42365a55d83096087b7507f8610228c89cfdeaae,ham,0,This is hoping you enjoyed your game yesterday. Sorry i've not been in touch but pls know that you are fondly bein thot off. Have a great week. Abiola,0.07093339999190158,0.6874010331930496,ham,TN
+9fcb89627329f0dc509af101ec27fb8460f20edac12c38db4dab5650c1505cf4,ham,0,Not directly behind... Abt 4 rows behind ü...,0.05389866192072573,0.6874010331930496,ham,TN
+95f80b9e029809c11bed53ff836bd7f5373d9215385a6601c2b887e7b20a64d6,ham,0,K k pa Had your lunch aha.,0.05620022557810349,0.6874010331930496,ham,TN
+3afbce8b03ce8b182176524feae8874aea75294079916a5f55e5a5a30370655b,ham,0,Good morning princess! Have a great day!,0.08785593920787046,0.6874010331930496,ham,TN
+e407e8494b9b6a162e98087e1ad33e80ca2f1ca21660d13c07b5cd64b0874bf4,ham,0,"Goodmorning, today i am late for 2hrs. Because of back pain.",0.025190660239194272,0.6874010331930496,ham,TN
+b3fb7a3b11d0a07961bdd14d9d9539578ac308583aff8594142a3916ff3934f4,ham,0,Yes there were many sweets,0.041360412967614155,0.6874010331930496,ham,TN
+1a43add2b5d2dd0e5f2cd322defc3da65eeb217026f0009751a626474782cce2,ham,0,Ok c ü then.,0.03147717239897751,0.6874010331930496,ham,TN
+b8d079fc5f9c37a5acd3f570f6b4b6f6ad1a746cc7bb3d61baf56c26e3d76734,spam,1,"For ur chance to win £250 cash every wk TXT: PLAY to 83370. T's&C's www.music-trivia.net custcare 08715705022, 1x150p/wk.",0.9708551869115308,0.6874010331930496,spam,TP
+f1bc155fe85897941f2460af353f20bcec97109e1c6754e1ce86b379b54f6882,ham,0,But am going to college pa. What to do. are else ill come there it self. Pa.,0.015605769681108968,0.6874010331930496,ham,TN
+b44bf6730595913cc8e1d8249d43693455761ae9cad78ac3a369770ba83e98ec,ham,0,Hey tmr maybe can meet you at yck,0.02240593529459948,0.6874010331930496,ham,TN
+104ef689d713a26f270ee02449ed40fc89e7c693f2ab487701b2c12b8603c54f,ham,0,I'm thinking that chennai forgot to come for auction..,0.05838884022026681,0.6874010331930496,ham,TN
+9fbc084c8274fd08d5a206f6b6440f8460d643c028b47754c41282ec9a07d4a8,spam,1,"You have won ?1,000 cash or a ?2,000 prize! To claim, call09050000327. T&C: RSTM, SW7 3SS. 150ppm",0.9838925732369218,0.6874010331930496,spam,TP
+e1b0b1466e71ef8f77d44d8c75d50ced8a1631b0c16ffe7d066a04c13ee2ce78,ham,0,Why don't you wait 'til at least wednesday to see if you get your .,0.11199666982782448,0.6874010331930496,ham,TN
+3d5bd7fd5302b7a452d0cfddff76fc1320ba3def649b621bbf60e06aa77c5e7e,ham,0,Ha... U jus ate honey ar? So sweet...,0.029277567554362956,0.6874010331930496,ham,TN
+5e40a84f9da5aabd44876a27a63ef896cd50e63d6f0637449c44dfdeb61002c1,ham,0,That's y i said it's bad dat all e gals know u... Wat u doing now?,0.01629736066786266,0.6874010331930496,ham,TN
+ad7107a9f6d7d796c8c4e49ab0ef1937faac0fd34f413ff14e0c72879381f732,ham,0,Thanks for understanding. I've been trying to tell sura that.,0.08889322624611137,0.6874010331930496,ham,TN
+7f6326343a839613cadbc4db38a8724b30911940a2bcd085ed597c74bde840a7,ham,0,Happy New year my dear brother. I really do miss you. Just got your number and decided to send you this text wishing you only happiness. Abiola,0.09962288659972868,0.6874010331930496,ham,TN
+3cae6cbd136021f13eb43ccf6c7b47c2d31d43e658de37b44aaa8ce8b8b13ec3,ham,0,Where are you call me.,0.046969432121218097,0.6874010331930496,ham,TN
+2bea45de0ab32e299f2419c74d4e3172a88495f10b74d114850562519157855b,ham,0,Whos this am in class:-),0.039889846983580064,0.6874010331930496,ham,TN
+818616be0dd472ef2d4c10c8dd405ef842383a893e934375a0f797f854a1e974,ham,0,What i mean is do they come chase you out when its over or is it stated you can watch as many movies as you want.,0.04139630693973845,0.6874010331930496,ham,TN
+39908633d87b2122a0f1a228f64ed26d113477a0d6a5af76d1ef08dd26f44fc2,ham,0,Lol! U drunkard! Just doing my hair at d moment. Yeah still up 4 tonight. Wats the plan? ,0.02916923099204353,0.6874010331930496,ham,TN
+c3a2c13cd11235d4d0484d3bfbdcff0da1e2cf82d22417f2e1f8b3d80fc4198c,ham,0,Ok... The theory test? when are ü going to book? I think it's on 21 may. Coz thought wanna go out with jiayin. But she isnt free,0.055054538276154516,0.6874010331930496,ham,TN
+075d3052f8d75f34cb0adca119decf591b5fb8f9fc2ee90b9614cc24558a73f8,spam,1,CLAIRE here am havin borin time & am now alone U wanna cum over 2nite? Chat now 09099725823 hope 2 C U Luv CLAIRE xx Calls£1/minmoremobsEMSPOBox45PO139WA,0.7426905966498583,0.6874010331930496,spam,TP
+4c830071619c98fb30afbd2d0899d232271d028b8bb709af12468976295bcfbf,ham,0,I lost 4 pounds since my doc visit last week woot woot! Now I'm gonna celebrate by stuffing my face!,0.12058594619425397,0.6874010331930496,ham,TN
+359d5bf5cc9d8798d241eba916672f6cf0b9b13285e6ba59a7ad5332e0e7de70,ham,0,Ma head dey swell oh. Thanks for making my day,0.024277838423424805,0.6874010331930496,ham,TN
+a9bc7e8116cfaab37ff0431a90b6499087ebc1b274082c9e6ac916e7ee60da0e,ham,0,Well you told others you'd marry them...,0.037415156447568966,0.6874010331930496,ham,TN
+a815adce861d28b4bc3cd2f7e9722e8f1d128bbd57f98ee52db01c5afde91893,ham,0,cool. We will have fun practicing making babies!,0.11434733072379552,0.6874010331930496,ham,TN
+1b2bd0ba20c0fb80bda256d046e2935b3c397b43dc9ee71074d225d379bcc314,spam,1,U’ve Bin Awarded £50 to Play 4 Instant Cash. Call 08715203028 To Claim. EVERY 9th Player Wins Min £50-£500. OptOut 08718727870,0.9887977792320712,0.6874010331930496,spam,TP
+4fb0ad24371fdd955ec2349ed3f9666e2e1a298e8d4e843a41a5e7bb8752ac32,spam,1,Someone U know has asked our dating service 2 contact you! Cant Guess who? CALL 09058091854 NOW all will be revealed. PO BOX385 M6 6WU,0.9223344229176736,0.6874010331930496,spam,TP
+d3e9bc496db438a787c673cced77b183819479249443379ab963beb462bb1270,ham,0,Ok ok take care. I can understand.,0.007954446682491428,0.6874010331930496,ham,TN
+32a63ec86272cf27ebda90456d2f318d0500ed2676dfbd90db368e95edb69f59,ham,0,Beauty sleep can help ur pimples too.,0.051849693587398576,0.6874010331930496,ham,TN
+ca0d015852f9707b5312998a72f13851fb90af62faf48371ced1043ba86d6feb,ham,0,Call me when u're done...,0.059854457842635475,0.6874010331930496,ham,TN
+f306b1909aa7257ca1816ecef1427355799936730be4537fc8dcd4fb77a70b79,spam,1,Guess who am I?This is the first time I created a web page WWW.ASJESUS.COM read all I wrote. I'm waiting for your opinions. I want to be your friend 1/1,0.2834282818762774,0.6874010331930496,ham,FN
+432a2fc2d2081a7f837e073638c1947697ea10b449ea9fe829cc50b7d9077e2b,spam,1,we tried to contact you re your response to our offer of a new nokia fone and camcorder hit reply or call 08000930705 for delivery,0.9601047058745702,0.6874010331930496,spam,TP
+33ca90807d75ac7a57188df8bff6b6e2d572eaa0eb3b0af6452afe88a348569f,ham,0,Yunny i'm walking in citylink now ü faster come down... Me very hungry...,0.024842883228017514,0.6874010331930496,ham,TN
+e5a92a6f01502d74854248dd9934bce73b729c49c184524a8f44a379e9951f8e,ham,0,"I can't right this second, gotta hit people up first",0.02552482954609697,0.6874010331930496,ham,TN
+406f588a5581d8ac32bf86cb9630f7fc40f68d32e576db5500d0769f2cefe75a,ham,0,Great. Never been better. Each day gives even more reasons to thank God,0.10798710461220537,0.6874010331930496,ham,TN
+965f247fa2e64acea1e7dab98d428f40c57f1f307c4a5ca545c2741eca942e37,ham,0,Is it your yahoo boys that bring in the perf? Or legal.,0.09007877854758489,0.6874010331930496,ham,TN
+b7f46ff45e83af68c33c853945e0bf46ea04f3913edb239f66a826a93252a2d8,ham,0,I'm fine. Hope you are good. Do take care.,0.018667906395154768,0.6874010331930496,ham,TN
+05f039b2eafae2c9222ee8477a279ced85c7dd5224135ba7d5c4bfe06377b896,ham,0,It vl bcum more difficult..,0.07010174704247701,0.6874010331930496,ham,TN
+c5d4cb9f38275a52e772185763646f0eeb0a7a2e1780e568c8995f4aae08e81d,ham,0,"Aight I'll grab something to eat too, text me when you're back at mu",0.04285062375786275,0.6874010331930496,ham,TN
+c8bd7cf1ea9f27ebc475c83fa54621dfa226aa25cf4224ef6e845a442cdb7be5,ham,0,what are your new years plans?,0.2845216362155176,0.6874010331930496,ham,TN
+d9f0973a4a691cfb8d6ce978042f82ba193a14053a21a1ae7c5580d91713778e,ham,0,Ok lor... Sony ericsson salesman... I ask shuhui then she say quite gd 2 use so i considering...,0.012346268716859914,0.6874010331930496,ham,TN
+d743ecac0c2f44edb5c715e51d5b27483e684417379c96edbdd1b8137d738930,ham,0,I'm fine. Hope you are also,0.028428558815232874,0.6874010331930496,ham,TN
+df16a5214241b00739ccb63d722073d9cc7caf2edf45a3b64e904c19b646d920,ham,0,Yes but I don't care cause I know its there!,0.009735244844875186,0.6874010331930496,ham,TN
+d9a25ad29198db091429336087ab7314afc893159d8adb8231b130a82318dfa2,ham,0,You said to me before i went back to bed that you can't sleep for anything.,0.022665145465378827,0.6874010331930496,ham,TN
+50a242f54a52ca923b3c381553b2c927bfa3447c152b241193ce630ff48e85c2,ham,0,Yo guess what I just dropped,0.024687633685143234,0.6874010331930496,ham,TN
+bd89f238372762cb3ba3fee215accfbedff359544ff120d4078af4b42035c70e,ham,0,hi baby im sat on the bloody bus at the mo and i wont be home until about 7:30 wanna do somethin later? call me later ortxt back jess xx,0.03606621707204774,0.6874010331930496,ham,TN
+183f418b9f2e1c06eeff5113021dc7e1124940f5cb544f36005e0aabb5a42015,ham,0,Jordan got voted out last nite!,0.145338932975241,0.6874010331930496,ham,TN
+704b9a250b2361b03c77a769d9fd2332199e83aeb404c82bdccd59998cc7d141,spam,1,"cmon babe, make me horny, *turn* me on! Txt me your fantasy now babe -) Im hot, sticky and need you now. All replies cost £1.50. 2 cancel send STOP",0.9654596970682522,0.6874010331930496,spam,TP
+613a370d67cb18f2ef5e855c18d17548e0c5910d8bcbe87a287643ad018a8619,ham,0,"Babe! I fucking love you too !! You know? Fuck it was so good to hear your voice. I so need that. I crave it. I can't get enough. I adore you, Ahmad *kisses*",0.01886931962456583,0.6874010331930496,ham,TN
+a43d7ce65e99c44947960e724b26ab484ea7c4414e763d1b90f4f96ddf4a709b,ham,0,"Aight, can you text me the address?",0.07362104295811327,0.6874010331930496,ham,TN
+728af0a0026469bb0d86b646e61b35d4fb4ea9d64c54ed598181c784991c616c,spam,1,U have a secret admirer. REVEAL who thinks U R So special. Call 09065174042. To opt out Reply REVEAL STOP. 1.50 per msg recd. Cust care 07821230901,0.9589257141893869,0.6874010331930496,spam,TP
+ad929d9bf7edcf2127a0959e008e37ab2bd9663c04a188c241851d771d8b61b6,ham,0,HI ITS KATE CAN U GIVE ME A RING ASAP XXX,0.05684090452311093,0.6874010331930496,ham,TN
+424fe5b5026e0f5bd2cef874ef867883b0d7c7fab81d0241b07b4bded772d1f4,ham,0,Happy new years melody!,0.43024741433932573,0.6874010331930496,ham,TN
+70f80bbd0cede38e12a93322e62687f3457f74edab1e04aa34ae080ba4395893,ham,0,"Plz note: if anyone calling from a mobile Co. &amp; asks u to type # &lt;#&gt;  or # &lt;#&gt; . Do not do so. Disconnect the call,coz it iz an attempt of 'terrorist' to make use of the sim card no. Itz confirmd by nokia n motorola n has been verified by CNN IBN.",0.4524493104039746,0.6874010331930496,ham,TN
+3b5f9fda78da2ff45abb919b65ec6860f0d62fff3c14f98e433c8abee0fe112c,ham,0,"Well the general price is  &lt;#&gt; /oz, let me know if/when/how much you want",0.008708873507260106,0.6874010331930496,ham,TN
+6e67b538cbf55e39c5d6415146ceacf2e822b4e2c8504f8b961fa7b1b8190bc9,ham,0,Is there any movie theatre i can go to and watch unlimited movies and just pay once?,0.03798507868807061,0.6874010331930496,ham,TN
+a5a84764a04b2b1a5f0e63df39b653783e5037f8bf32ce77061863cde279a6b8,spam,1,"Hi this is Amy, we will be sending you a free phone number in a couple of days, which will give you an access to all the adult parties...",0.26256848280465883,0.6874010331930496,ham,FN
+8327639f1fa7dbe7dc88260fc737001474f6c1eef78b573cceb192eccb4242c9,ham,0,What makes you most happy?,0.029845557969169663,0.6874010331930496,ham,TN
+7e7a8bde1c7fff754abdf8e136c370a741a832a82cb3c3f6b36d1911a114d954,ham,0,When are you guys leaving?,0.023882323048426933,0.6874010331930496,ham,TN
+0a19467ba4631e9145eda4d40b6cda01ea6005b3460580d8ff0465db4df8644d,ham,0,"Geeeee ... Your internet is really bad today, eh ?",0.092444680004814,0.6874010331930496,ham,TN
+fee67ddcf4693dda3822f8c58aff1c91f1fb074af1fc1f697fb5df50f0aeda56,ham,0,"Oh, the grand is having a bit of a party but it doesn't mention any cover charge so it's probably first come first served",0.027354936663572867,0.6874010331930496,ham,TN
+dd9e83f0642f4a0506c0c6ff9933d7f5be3cd4ae514bdf2cdf40e51db06fa301,spam,1,UR GOING 2 BAHAMAS! CallFREEFONE 08081560665 and speak to a live operator to claim either Bahamas cruise of£2000 CASH 18+only. To opt out txt X to 07786200117,0.9687594118282554,0.6874010331930496,spam,TP
+45a466f10670993f59f5a00e1b4641ab22ab7215441b8655e3fd2f3a060e2e99,ham,0,Yes. Please leave at  &lt;#&gt; . So that at  &lt;#&gt;  we can leave,0.005188092053121082,0.6874010331930496,ham,TN
+00d7d8bdf55de75f40253a245bcac377f893e3827e5192684582031abd3d6f87,ham,0,Yeah that'd pretty much be the best case scenario,0.04902850199691405,0.6874010331930496,ham,TN
+6fd46e29b5ab6d5b8db8940669e23f58bb95571a7a63f3197acbe1e19e886825,ham,0,Hey do you want anything to buy:),0.07859950352074276,0.6874010331930496,ham,TN
+49fb7687032bd66a24b920c544fcc856c177dcfa982756f09c71d50c405ca30f,ham,0,That's my honeymoon outfit. :),0.00955090583849885,0.6874010331930496,ham,TN
+1b25f002d8f6737119a7aa1bab56494a9454787df88437fe27a2a2b60c2150ea,ham,0,excellent. I spent  &lt;#&gt;  years in the Air Force. Iraq and afghanistan. I am stable and honest. do you like traveling?,0.010943696410620457,0.6874010331930496,ham,TN
+67a9c8cab6a035a8a96f6a761a568a51e5b3397c879695e674c4c46ef464d2e2,ham,0,Is that what time you want me to come?,0.019292922349811205,0.6874010331930496,ham,TN
+70d60eac3ab97897965212559690a5acd0bdd19316345a3fe315b6fb7ed7697c,ham,0,Please reserve ticket on saturday eve from chennai to thirunelvali and again from tirunelvali to chennai on sunday eve...i already see in net..no ticket available..i want to book ticket through tackle ..,0.1623640777180485,0.6874010331930496,ham,TN
+efacc49ce67375f7d03a5f1524646961dcb58edf316be4f86407eaa6566d062a,ham,0,"""Si.como no?!listened2the plaid album-quite gd&the new air1 which is hilarious-also boughtbraindancea comp.ofstuff on aphexs ;abel,u hav2hear it!c u sn xxxx""",0.29903879751014495,0.6874010331930496,ham,TN
+0210e53a46ba4305fcb492261417af5096a2af7f044377e5e4795e1bff1950da,ham,0,You still at grand prix?,0.019843340443015337,0.6874010331930496,ham,TN
+ee74e3c4365791eb191d51e0072694bb93028c37074f88228cedde16f4ba61b3,ham,0,"That means you got an A in epi, she.s fine. She.s here now.",0.025500773214485534,0.6874010331930496,ham,TN
+1f4b5ea74a375c38ed8d4598942b8fa3c237e0d4c4c26dbf4f3c06fc71caf483,ham,0,aathi..where are you dear..,0.025941918033602747,0.6874010331930496,ham,TN
+3985a2409173ba5e9073e23ffc8b6d824436de0b941c9f28fe225bb719798641,ham,0,Its not the same here. Still looking for a job. How much do Ta's earn there.,0.018312480875486797,0.6874010331930496,ham,TN
+6ecc4f66456dc787ba58075014647c81be71021b167f186a349ebc08183d1e5d,ham,0,"I'll see if I can swing by in a bit, got some things to take care of here firsg",0.019164636220956554,0.6874010331930496,ham,TN
+32ba0036091a16e1a355ebd1f9106feab18aa4868942e0aab79760275a63fad4,ham,0,Sure but since my parents will be working on Tuesday I don't really need a cover story,0.0256856420882308,0.6874010331930496,ham,TN
+7b878843a6ec8b476cced711e731d9b79059036113fdb8da15cd77c914486550,ham,0,And how's your husband.,0.24825547682503563,0.6874010331930496,ham,TN
+ddae4c5831a4795d3dc22b080efa734a877c97a473c83089d8dec7bd53f84df6,ham,0,"What i mean was i left too early to check, cos i'm working a 9-6.",0.01702283776843125,0.6874010331930496,ham,TN
+4e861cc083cbd7168ced7e59b2a7e34a0978fa8fbfa35a332d7ec890d4723762,ham,0,"I'm used to it. I just hope my agents don't drop me since i've only booked a few things this year. This whole me in boston, them in nyc was an experiment.",0.0108248880082085,0.6874010331930496,ham,TN
+b9031536fc2afbba36a2ff4e4e2230f69a23dd2618acbd8ef38ba1c854144d7c,ham,0,Even my brother is not like to speak with me. They treat me like aids patent.,0.05040429220217068,0.6874010331930496,ham,TN
+0a8eb24e93a38659ada2b31d59fbd93f8b3dbab42fe850f9ccd2e546f812fdf9,ham,0,How dare you change my ring,0.026651878972303242,0.6874010331930496,ham,TN
+64d937bd145b6a9a82ac110088a0bf79103600fe63cb6573d3a25e4b15ec02de,ham,0,"It‘s reassuring, in this crazy world.",0.05130463998270304,0.6874010331930496,ham,TN
+1076a298fdeb773fc41cf49e309cacc321868225660014a747efe19d033c4efb,ham,0,I was just callin to say hi. Take care bruv!,0.042976005186224686,0.6874010331930496,ham,TN
+9bdbed6b133d960f50fd180e258da33589dca1dd666b30123bb832bd73ed19fc,ham,0,Ü collecting ur laptop then going to configure da settings izzit?,0.026333886851421524,0.6874010331930496,ham,TN
+2173b5e7088d6311cd97b024985564ff6a4bda0d30cc12b176486cb3d7728894,ham,0,Dear got train and seat mine lower seat,0.031068430114679503,0.6874010331930496,ham,TN
+301b42c4dd540afbda5569cdc889daf86ef11859cf559f2c3c0b79bb9215b941,ham,0,:-) :-),0.08156687375318233,0.6874010331930496,ham,TN
+4b1c2393b750d32f3ec88cc0d130a3000cc2101f72b407029fd45d9476b45b9c,ham,0,"Hey , is * rite u put »10 evey mnth is that all?",0.03270207060245988,0.6874010331930496,ham,TN
+0a8563d73aa274eced6c74b8e888fffbbae9a9e556e5c491074a058962f68019,ham,0,"You are everywhere dirt, on the floor, the windows, even on my shirt. And sometimes when i open my mouth, you are all that comes flowing out. I dream of my world without you, then half my chores are out too. A time of joy for me, lots of tv shows i.ll see. But i guess like all things you just must exist, like rain, hail and mist, and when my time here is done, you and i become one.",0.015845040405747798,0.6874010331930496,ham,TN
+47316c8c04b5ee3bb6bba3c1f8e781d93916326594f1c2605311105a2f25a6cb,ham,0,So that means you still think of teju,0.017844907913778317,0.6874010331930496,ham,TN
+53bf43971619da130f76e7a5c61e0655c198c408cb195e76445c0dc7c6fc1537,ham,0,* Will have two more cartons off u and is very pleased with shelves,0.12339082349404507,0.6874010331930496,ham,TN
+6873d537a14839ab38cfcf3b07dea2452c43523868321bac910a660ded5a1d06,ham,0,Hi dear we saw dear. We both are happy. Where you my battery is low,0.014539815878133255,0.6874010331930496,ham,TN
+74ff737c73b792b9b97f9f80ccceec1fc6bf64ea21609688b9bdba3d958af0b2,spam,1,Here is your discount code RP176781. To stop further messages reply stop. www.regalportfolio.co.uk. Customer Services 08717205546,0.9814270478512434,0.6874010331930496,spam,TP
+86aae6233e5ff9df4378bc2604ceb8cda9231cee62439b7dd2262bc51ba9ad63,ham,0,My love ! How come it took you so long to leave for Zaher's? I got your words on ym and was happy to see them but was sad you had left. I miss you,0.022361180816499418,0.6874010331930496,ham,TN
+0ab2b29e1553ca3210aae2e5020cb3e8ab8821930b414b75ff1958b3a739f1b8,ham,0,Will be office around 4 pm. Now i am going hospital.,0.0707645546276695,0.6874010331930496,ham,TN
+146af0f428553deffa9f04f16e7fdd5ad32699a72cbac4a7fc5e008f703eae24,spam,1,Get a brand new mobile phone by being an agent of The Mob! Plus loads more goodies! For more info just text MAT to 87021.,0.9226446058020336,0.6874010331930496,spam,TP
+78fea6419c412ea8b368f657c3ce914b013a7d9e6398a183139c50ba4f5161d4,ham,0,"Yeah hopefully, if tyler can't do it I could maybe ask around a bit",0.019302165367951905,0.6874010331930496,ham,TN
+504dbe4a8adca989ed2a5183df6c183f5a53ce4ac0f6f9ccc475353a0082289c,ham,0,Yun ah.now ü wkg where?btw if ü go nus sc. Ü wana specialise in wad?,0.02384701469373005,0.6874010331930496,ham,TN
+6b9a91004987ae97e3ab994c12e81ef57921d05572f7bbd713872c56b7861e84,ham,0,Then u going ikea str aft dat?,0.023288787203512552,0.6874010331930496,ham,TN
+a1d1475fb94b4b60926b37e29ca3df347e2fd2715b0a8d072d6b18468b35c4e9,ham,0,Early bird! Any purchases yet?,0.10988606996314405,0.6874010331930496,ham,TN
+67ed86e1a16176ccb932ff7bbc1ba6c6f26bbc0b39bd603de16e141f7f0125d0,ham,0,Well I might not come then...,0.007739625990479826,0.6874010331930496,ham,TN
+f98365d76aa116b457771bff7652312e0333b61b46f21f01a0d9533313fe30f8,ham,0,what is your account number?,0.17160003330845303,0.6874010331930496,ham,TN
+6712c9a915cfc90a9207485086c53c500414e9e56ba35280f0ff3a78220c4160,ham,0,S but not able to sleep.,0.04513446393913404,0.6874010331930496,ham,TN
+00176f719fde04250b37dcf625f02023e56e98d7fde124314f711c1a963470c1,ham,0,"Lol you forgot it eh ? Yes, I'll bring it in babe",0.016949619206655258,0.6874010331930496,ham,TN
+6186f5074cfe787f2c411b5bd2d6677d98e31e925735748cf9160718d44cb861,spam,1,Congratulations ur awarded either a yrs supply of CDs from Virgin Records or a Mystery Gift GUARANTEED Call 09061104283 Ts&Cs www.smsco.net £1.50pm approx 3mins,0.9779440656286154,0.6874010331930496,spam,TP
+fe7a6d52eda6a788f8e2fc06df16aece0124594e736a3b65b371ad9200cdf921,ham,0,Aiyar sorry lor forgot 2 tell u...,0.058427929092418736,0.6874010331930496,ham,TN
+32250650977e4219570ae1ff30e426d01f907697ac002479fda3a8b71ba68aad,ham,0,"Wat time liao, where still got.",0.010397855332621825,0.6874010331930496,ham,TN
+b947fb54e2831f100bebde51f733381021c7eb485969ea3fe619c2a7426d0753,spam,1,"Your account has been credited with 500 FREE Text Messages. To activate, just txt the word: CREDIT to No: 80488 T&Cs www.80488.biz",0.9891887028471499,0.6874010331930496,spam,TP
+ea4411a3a347f4770a22b335a0aea6f048746f6d5e9f5874ac92f2526e7bc65d,ham,0,"chile, please! It's only a  &lt;DECIMAL&gt;  hour drive for me. I come down all the time and will be subletting feb-april for audition season.",0.05056089790599825,0.6874010331930496,ham,TN
+26a5992964d36210f33eebda855dc97de2d064f3e394b63a92540c42ca2d8266,ham,0,Great. Hope you are using your connections from mode men also cos you can never know why old friends can lead you to today,0.16199220375655712,0.6874010331930496,ham,TN
+764aa9d0d40ddb568873f748e13707e1c4b23ec0d7c5367fd377e4d9021d95df,ham,0,hi baby im cruisin with my girl friend what r u up 2? give me a call in and hour at home if thats alright or fone me on this fone now love jenny xxx,0.0688555901094489,0.6874010331930496,ham,TN
+fbab94b43ed086bc9f2b3ae43da4502f019153eee6d3174c6f7abfa66b01cf90,ham,0,Kaiez... Enjoy ur tuition... Gee... Thk e second option sounds beta... I'll go yan jiu den msg u...,0.08437776289820384,0.6874010331930496,ham,TN
+e1d9dbb06bae3944bc54d4ba8c33aab5f2453f99f5d12b6639e4f8c18acf6062,ham,0,"It‘s £6 to get in, is that ok?",0.09807856272677633,0.6874010331930496,ham,TN
+5e9f85d1c79575545a0469374cac4e6e66064c0d8d83dc2db044cbb97b98cfbf,ham,0,S:)s.nervous  &lt;#&gt; :),0.010841311238182775,0.6874010331930496,ham,TN
+6f1b41ac87c5c983f3c1fe3256032223391f016c9f563a278478979d89660e26,ham,0,Hey what happen de. Are you alright.,0.02311709905611097,0.6874010331930496,ham,TN
+622a6e3b0d330dc534e262c09462aad7e0fea57657d4980ee5fcf068458798de,ham,0,Also andros ice etc etc,0.1467015566602862,0.6874010331930496,ham,TN
+2e3d87d06495dac8bb7ad73fc488688b9e64754a578d0b4be064a4256ada5dee,ham,0,Nope i'll come online now..,0.04897695005816952,0.6874010331930496,ham,TN
+2436563ea7fa8550014488d98006bc37099b514f4fab43134378d8f5dd642379,spam,1,Gr8 new service - live sex video chat on your mob - see the sexiest dirtiest girls live on ur phone - 4 details text horny to 89070 to cancel send STOP to 89070,0.9910686790938671,0.6874010331930496,spam,TP
+d1fc50429b609739db98dddbb666a52d51e6a0f35d691a997d78a354b53001e2,ham,0,Your right! I'll make the appointment right now.,0.14696554116306093,0.6874010331930496,ham,TN
+5ce376195302329daa491688852ad05bc6ecf8426090adbbcce52a864e10bb64,ham,0,I had askd u a question some hours before. Its answer,0.030010230772528436,0.6874010331930496,ham,TN
+f76fba816d752041319f5f6df790aeb56edf690a982f5cea898b6969c230707e,ham,0,"Awesome question with a cute answer: Someone asked a boy ""how is ur life?"" . . He smiled &amp; answered: . . ""She is fine!"" Gudnite",0.11036986964899546,0.6874010331930496,ham,TN
+ed404d8414aa5be9b5eb2ff453d9e6d03227a68cceaf8d02d7d9d2a679b30a16,ham,0,Happy new year to u too!,0.15071315785754869,0.6874010331930496,ham,TN
+f3e733f4288115517eaa3869495820ea7e5b8f6204b4c8584464ea5df314d4fe,ham,0,When u love someone Dont make them to love u as much as u do. But Love them so much that they dont want to be loved by anyone except you... Gud nit.,0.02988340268952681,0.6874010331930496,ham,TN
+a07737f113ce1f1a71d88b5f796f0a38d4fe371d0a28ef6158372a807e564dc8,ham,0,"Nowadays people are notixiquating the laxinorficated opportunity for bambling of entropication.... Have you ever oblisingately opted ur books for the masteriastering amplikater of fidalfication? It is very champlaxigating, i think it is atrocious.. Wotz Ur Opinion???? Junna",0.05219556540721783,0.6874010331930496,ham,TN
+edcdfd5981f17282db08c21ea298ebde35a24a048f45ace734dd394d53077538,ham,0,Pls go there today  &lt;#&gt; . I dont want any excuses,0.006144819798557869,0.6874010331930496,ham,TN
+722765fc7136897545b0f43f577a90a00bcc6ba292e008b61afdec3a2b40d6bd,ham,0,"Sorry man, my stash ran dry last night and I can't pick up more until sunday",0.01985982378100545,0.6874010331930496,ham,TN
+21c692152405832f73d10e983fa256d99df5171532882b31dd6c184558aff6a4,spam,1,Ur cash-balance is currently 500 pounds - to maximize ur cash-in now send COLLECT to 83600 only 150p/msg. CC: 08718720201 PO BOX 114/14 TCR/W1,0.942934039488587,0.6874010331930496,spam,TP
+bba39093bdefea927d96d84486c6455a1798793056624c83c85a7f717b9c4d71,ham,0,I have no money 4 steve mate! !,0.27168801414751176,0.6874010331930496,ham,TN
+89cfa95400209eb91ca3176cbea7d68a4728f5d2b83ed58678c337255e40397f,ham,0,I hope you know I'm still mad at you.,0.008223137954015405,0.6874010331930496,ham,TN
+cb35751a5ab980bdf3e17a67c27fface51ce42eab9023857163e8ce031cf3626,ham,0,When did you get to the library,0.08235003337944974,0.6874010331930496,ham,TN
+9ef985c69de3528e69ec4e23a5a3b72c4432c2416006ff1df41018e0e075e4b0,ham,0,He says he'll give me a call when his friend's got the money but that he's definitely buying before the end of the week,0.056590015962989765,0.6874010331930496,ham,TN
+90edc9aadf58dd47baa9826963725c1089f935f264dfa118859b65c8164f8c7c,spam,1,PRIVATE! Your 2003 Account Statement for <fone no> shows 800 un-redeemed S. I. M. points. Call 08715203656 Identifier Code: 42049 Expires 26/10/04,0.9619499464391166,0.6874010331930496,spam,TP
+49ce16f509e6bef7f9f9a95b35e2c3f8724eb4f86b451bc819426913f40380b8,ham,0,God bless.get good sleep my dear...i will pray!,0.015913253608771667,0.6874010331930496,ham,TN
+2927518c4a9e46b9415411a9928ba45a778a1697b66658e7dae8c277151d5346,ham,0,Ü takin linear algebra today?,0.05360338495902079,0.6874010331930496,ham,TN
+4b614c4d3e189f48357b6695790f5d784cda37a2c146a8afe457752a6f9e58b8,ham,0,No..but heard abt tat..,0.04303148775918785,0.6874010331930496,ham,TN
+60b5576e43496e81f543c1b8c32b377bbad6e4978d1778a07e561a1f2cd913fe,ham,0,"Tick, tick, tick .... Where are you ? I could die of loneliness you know ! *pouts* *stomps feet* I need you ...",0.02854027419849266,0.6874010331930496,ham,TN
+f7996d4edd40ba2bad4dfb285da4780adcae1afa378f9ae9551800440c97bd30,ham,0,"I can't keep going through this. It was never my intention to run you out, but if you choose to do that rather than keep the room clean so *I* don't have to say no to visitors, then maybe that's the best choice. Yes, I wanted you to be embarassed, so maybe you'd feel for once how I feel when i have a friend who wants to drop buy and i have to say no, as happened this morning. I've tried everything. I don't know what else to do.",0.019619571465020698,0.6874010331930496,ham,TN
+218156ae91dd26cea9040b9443a834f258f5a5b0565bb6eed1fb0fe6ef364a40,ham,0,But I'm on a diet. And I ate 1 too many slices of pizza yesterday. Ugh I'm ALWAYS on a diet.,0.03383525067055587,0.6874010331930496,ham,TN
+e88ce4684d92059b4dea283cbfb15301714d3fe2f04939907845eea2207317aa,ham,0,Fyi I'm gonna call you sporadically starting at like  &lt;#&gt;  bc we are not not doin this shit,0.020832763177846568,0.6874010331930496,ham,TN
+19e7b0bb678143b1943781221bbb83db708569fdda15bd748a98f70b16df8d08,ham,0,"Greetings me, ! Consider yourself excused.",0.0841748444722456,0.6874010331930496,ham,TN
+939d6642462b9071a068fef42b38571322ff2548e66eb53c5929b8ec729a3322,ham,0,"Dude. What's up. How Teresa. Hope you have been okay. When i didnt hear from these people, i called them and they had received the package since dec  &lt;#&gt; . Just thot you'ld like to know. Do have a fantastic year and all the best with your reading. Plus if you can really really Bam first aid for Usmle, then your work is done.",0.05444974692507863,0.6874010331930496,ham,TN
+7e963901915cf5910ccb972cb6d7a1eb6e65d7914e70eacc1c49fdc499de7d89,ham,0,Ok lor but not too early. Me still having project meeting now.,0.008067149593861055,0.6874010331930496,ham,TN
+2bd623dedbb1f5ca9620c5aeafdb7e6bad9f984aaae3f371a182c8b60438765b,ham,0,twenty past five he said will this train have been to durham already or not coz i am in a reserved seat,0.047019004364954584,0.6874010331930496,ham,TN
+c33ddd204c172804c1a7a486309807c9ecdaa535825d6243e5dc233bd61afce2,ham,0,"""NOT ENUFCREDEIT TOCALL.SHALL ILEAVE UNI AT 6 +GET A BUS TO YOR HOUSE?""",0.05796021793989776,0.6874010331930496,ham,TN
+a3fc51e250f9f544f906aa720763bcec3f90a81f329a25dacab1b45d25c91c0f,ham,0,No got new job at bar in airport on satsgettin 4.47per hour but means no lie in! keep in touch,0.06701619483866142,0.6874010331930496,ham,TN
+1fb9033e27b53b494eb5675988e9bcfc194c68ccdc470986b13de5f44ff15269,ham,0,Oh ok wait 4 me there... My lect havent finish,0.012539019870416022,0.6874010331930496,ham,TN
+86a5a18f37eaedfe2ff668855276af5fe468f752b94497ca1b5f18efbffbd151,ham,0,have got * few things to do. may be in * pub later.,0.035943096158898485,0.6874010331930496,ham,TN
+0d1cb86b2a0915c4af8abc342b34ccf4b104f6279fb7baa572f89235eb928a7a,ham,0,"""Hey j! r u feeling any better, hopeSo hunny. i amnow feelin ill & ithink i may have tonsolitusaswell! damn iam layin in bedreal bored. lotsof luv me xxxx""",0.03246727316029102,0.6874010331930496,ham,TN
+dbda9cc4bf678f7d497d031fda0d627c0aba2aba1766918cfbdee971f5cbbd1f,ham,0,You intrepid duo you! Have a great time and see you both soon. ,0.13222074162971584,0.6874010331930496,ham,TN
+6c47a4937d7a8f5e95a21f1f1bf032d74c6fc0d8ae656a23bb7260de45b59393,ham,0,ok....take care.umma to you too...,0.04676153194116974,0.6874010331930496,ham,TN
+6c959ff81aa3383868fed711fe22835390a92afb47ad0fead8ee74c8f93db053,ham,0,I see a cup of coffee animation,0.06653064450392221,0.6874010331930496,ham,TN
+d832a58e060a6614a299a9cf723c9c597ac80c33a035037489d955be95931dcf,ham,0,Have a safe trip to Nigeria. Wish you happiness and very soon company to share moments with,0.14825473513040258,0.6874010331930496,ham,TN
+63ce41e3c576b91e718d0d8a6e8831351bcd2ca16582f11ae74a54598913b869,ham,0,When ü login dat time... Dad fetching ü home now?,0.02439634924325804,0.6874010331930496,ham,TN
+a174a050dc8a3ca4a75cbe57cfb7e5b7321c3fb7cdc1fb33339b72207c2f0eba,ham,0,Goodo! Yes we must speak friday - egg-potato ratio for tortilla needed! ,0.16284152458405016,0.6874010331930496,ham,TN
+b1836f62c2ed773f2ab04663d6c64a6e2daf4b85fc7dfdf1d715ad564b057a3a,ham,0,Your bill at 3 is £33.65 so thats not bad!,0.4551094513172115,0.6874010331930496,ham,TN
+69b67e9cc41f47922fe1f8eecba0339b8fac2bbb27ef3f3b8e7456caf9f8f26b,ham,0,Ambrith..madurai..met u in arun dha marrge..remembr?,0.03456980988614436,0.6874010331930496,ham,TN
+fa0eab19bf0cec5102129ffdec8db2a1c609926af9a38fa2e77f4af1d0fa422b,ham,0,What type of stuff do you sing?,0.0900977443138272,0.6874010331930496,ham,TN
+bc73453640aef2c45550f2c914d458ca4e2998328f206a8b288bfdd5a7f79360,ham,0,Do u hav any frnd by name ashwini in ur college?,0.09936371136731517,0.6874010331930496,ham,TN
+8277a2ef04718e5c823dab9c4519231ee335f4c50840267d21ccc28a2f8f4750,ham,0,"Den only weekdays got special price... Haiz... Cant eat liao... Cut nails oso muz wait until i finish drivin wat, lunch still muz eat wat... ",0.031107123610529183,0.6874010331930496,ham,TN
+87730ae490d7aff65cba891bb9f3e9ec1b20b450052e39e390a801c700dabeb3,ham,0,Am slow in using biola's fne,0.031334398876473345,0.6874010331930496,ham,TN
+66ab18044976aa1db1f995fd94b810f8644917336fcf420ffd12976a00b2b715,ham,0,(You didn't hear it from me),0.05723473460825244,0.6874010331930496,ham,TN
+ece0522742b3efc73fc8327e5dba7e2b40d9bcadb26cfdcc1ca3e4c8d37e5fec,spam,1,Do you want a New Nokia 3510i Colour Phone Delivered Tomorrow? With 200 FREE minutes to any mobile + 100 FREE text + FREE camcorder Reply or Call 8000930705,0.9696596401153866,0.6874010331930496,spam,TP
+95c2cef2abe32f26a19c7fbe341b561792d514b6947393f750c064ca5f671915,spam,1,"pdate_Now - Double mins and 1000 txts on Orange tariffs. Latest Motorola, SonyEricsson & Nokia & Bluetooth FREE! Call MobileUpd8 on 08000839402 or call2optout/!YHL",0.9709641264185755,0.6874010331930496,spam,TP
+3ba26b2fae86c1afecf02d9a217772371c621590b81556e3c9506cc3415215e6,ham,0,I tot it's my group mate... Lucky i havent reply... Wat time do ü need to leave... ,0.029294817601813898,0.6874010331930496,ham,TN
+bb791ffd2cc96422d5b6f4ec7c58e95173ff83b82e68bbc11b5f8846489eca29,ham,0,"THATS ALRITE GIRL, U KNOW GAIL IS NEVA WRONG!!TAKE CARE SWEET AND DONT WORRY.C U L8TR HUN!LOVE Yaxxx",0.0724441428494925,0.6874010331930496,ham,TN
+3af5ab4f1924ad95cd573a9584d4b800f06054f54fd12b52f4aeeb2a0de3e18b,spam,1,"YOU 07801543489 are guaranteed the latests Nokia Phone, a 40GB iPod MP3 player or a £500 prize! Txt word:COLLECT to No:83355! TC-LLC NY-USA 150p/Mt msgrcvd18+",0.9645265442015696,0.6874010331930496,spam,TP
+d591c5ba7a68feaa716ba7e573f6a9bbdbb78202fb4183baee06f366538d54d7,ham,0,You still around? Looking to pick up later,0.04529536130369885,0.6874010331930496,ham,TN
+1aae3db2307439b62241ae8b654fc768dd1847188d1126540b76ecb5d88f08bc,ham,0,Guess he wants alone time. We could just show up and watch when they do..,0.023659670233552418,0.6874010331930496,ham,TN
+ebaf088101cc98fa75952afd5db14fc53a9e3d9876914e385e295788aa10bfc9,ham,0,I am not sure about night menu. . . I know only about noon menu,0.016133765017303608,0.6874010331930496,ham,TN
+8ba3b79dbbf2ef15120693a89015d8e893451437e9e7513000097881048b55e6,ham,0,Thats cool. How was your day?,0.04950466694708666,0.6874010331930496,ham,TN
+5e11beb98be231a98eed5a65826bfdd4eec5ef7ebe3bb04b6a330ca68317bdd7,ham,0,Gud mrng dear have a nice day,0.041560340569659356,0.6874010331930496,ham,TN
+a21045bf3a4a936b7d82f7a7db2c478271054756b3973b3ac87a12a899a8d2b1,ham,0,"Hello, my love. What are you doing? Did you get to that interview today? Are you you happy? Are you being a good boy? Do you think of me?Are you missing me ?",0.024528682840969224,0.6874010331930496,ham,TN
+297be68d5e541d4fb3ed32765883b325f80eff952434074ba032bb6c4cf0b614,ham,0,"Nah, Wednesday. When should I bring the mini cheetos bag over?",0.023164766380944925,0.6874010331930496,ham,TN
+e92b28fa4c630a7ec915b3e8c76b91c9a54ea4d44d1d3b7c20e5e43069b52c38,ham,0,Can you plz tell me the ans. BSLVYL sent via fullonsms.com,0.07013813231110112,0.6874010331930496,ham,TN
+b7725c371d26009ec694f748e6974ec66eff232edd530fba0d63223fb83927de,ham,0,Was just about to ask. Will keep this one. Maybe that's why you didn't get all the messages we sent you on glo,0.05984975685543811,0.6874010331930496,ham,TN
+a0a854327183a8e86a0b284df155cc2f97180c76b07a1fe7928b15b0656da186,ham,0,Is toshiba portege m100 gd?,0.048868360689789864,0.6874010331930496,ham,TN
+779dd06b4b1975f0714e7279be29c72f232faf88bdce620ef6b47ecd8bca3d93,ham,0,Should i buy him a blackberry bold 2 or torch. Should i buy him new or used. Let me know. Plus are you saying i should buy the  &lt;#&gt; g wifi ipad. And what are you saying about the about the  &lt;#&gt; g?,0.03360722376598834,0.6874010331930496,ham,TN
+e58c81c8fa29bca2a8712b2a3e8e3ca74cc9cbc643ef5a140b07ad86bcba5d2f,ham,0,"""HEY HEY WERETHE MONKEESPEOPLE SAY WE MONKEYAROUND! HOWDY GORGEOUS, HOWU DOIN? FOUNDURSELF A JOBYET SAUSAGE?LOVE JEN XXX""",0.05882762860427001,0.6874010331930496,ham,TN
+bd60cbd5d0086b3a24b787e19362d395f16678b350eb62244d6151b53c1beb0b,ham,0,"Erm … ill pick you up at about 6.45pm. That'll give enough time to get there, park and that.",0.02543616364148557,0.6874010331930496,ham,TN
+7dc248448e8c5a17f0868c8994288dd9213b22573b3da21655ec4b6e61f1549c,ham,0,"Edison has rightly said, ""A fool can ask more questions than a wise man can answer"" Now you know why all of us are speechless during ViVa.. GM,GN,GE,GNT:-)",0.17318613335828356,0.6874010331930496,ham,TN
+1daea5dce18d8e6753eda3dffa600dbf057b3794cab9baa51228460aca395aaf,ham,0,Yup song bro. No creative. Neva test quality. He said check review online.,0.03706974745315819,0.6874010331930496,ham,TN
+12b3efde331acf5a2df2440fdca09a459579b1ba69e9f4e5b61ae142a01a8a99,ham,0,"Sir, Waiting for your mail.",0.12965907673217994,0.6874010331930496,ham,TN
+5da14e0a35eae9a6846278effacea3af72b925e533b1d15a859365c3819ce7fa,ham,0,"Hiya, had a good day? Have you spoken to since the weekend?",0.08224257953545477,0.6874010331930496,ham,TN
+ddfed7c6dd191fdebd8be9201d86985e6524812c50e5aeb8196ce2845005aca0,ham,0,Got c... I lazy to type... I forgot ü in lect... I saw a pouch but like not v nice...,0.014416729765007498,0.6874010331930496,ham,TN
+7a6c53c75acaaba0eb14a439fd07e8d3a143185f02cfd446067eb360d7b87958,ham,0,Sitting in mu waiting for everyone to get out of my suite so I can take a shower,0.044724626577324504,0.6874010331930496,ham,TN
+d719e3fe546103514fdd9ec89ebaa4d73b58a57fa76dcf3cee4d547043ccf909,ham,0,Hey r ü still online? I've finished the formatting...,0.019869046403642513,0.6874010331930496,ham,TN
+3d8fdd17871cf516cc60ce655b874c92f89cbd9e24cb697210db084f58b958e9,ham,0,"Sorry, I can't text &amp; drive coherently, see you in twenty",0.02877402379276431,0.6874010331930496,ham,TN
+f964530998450de25cedf7e453227db177562a37204fc40f09e522fa3c2ca0fc,ham,0,Ü bot notes oredi... Cos i juz rem i got...,0.008740443230165103,0.6874010331930496,ham,TN
+12f2043494a5c40b4e583b275abc14ee3681123ed075c458bc4fcd318e368993,ham,0,Ok try to do week end course in coimbatore.,0.09152142440999042,0.6874010331930496,ham,TN
+3623155147b0aab2dd6211792ed9f25fe10db50b8ad205bd3649a5f8beb3ae77,ham,0,How would my ip address test that considering my computer isn't a minecraft server,0.026320004581816384,0.6874010331930496,ham,TN
+9409cd02b62afa739f6d223509934e60c75ef5672b223b552fa853fb5e69ba39,spam,1,+123 Congratulations - in this week's competition draw u have won the £1450 prize to claim just call 09050002311 b4280703. T&Cs/stop SMS 08718727868. Over 18 only 150ppm,0.9938155340339111,0.6874010331930496,spam,TP
+be5572bb9f96dd4d4995e176bf168e2caa441c0010e74377956d3759574a0e38,ham,0,I've reached sch already...,0.044279617961488923,0.6874010331930496,ham,TN
+b8d1d273d9a103e6aafbd0ae7d306dff6d31defce13da4b286d60f0589dd5ddc,ham,0,She's fine. Sends her greetings,0.03976901928391295,0.6874010331930496,ham,TN
+2751fe585dbe49cc50a04a54ffd797eb79d9379c477d09abc0a2ef95a724e4cc,ham,0,That seems unnecessarily affectionate,0.029614547192865288,0.6874010331930496,ham,TN
+116a1c8f39e675ad3dbefa4ecb423392bcd66424100c449d239f61e937c3aad5,ham,0,"Aight I've been set free, think you could text me blake's address? It occurs to me I'm not quite as sure what I'm doing as I thought I was",0.025947175314583883,0.6874010331930496,ham,TN
+49fcd6db3389bd4913fb056fbe427eefedc43c8613b262f351f987aa8be546d1,ham,0,Watching telugu movie..wat abt u?,0.03392761240261855,0.6874010331930496,ham,TN
+bd624fd021e5596313baf7316598f65ac65c9da98f7b7866af8ebe65e02fb227,ham,0,Yo come over carlos will be here soon,0.043333679973349415,0.6874010331930496,ham,TN
+bec1c2412a5d2e533b32bd3e52d369cd84ab3c70b6c9350fca83e7e527e729dc,spam,1,You have WON a guaranteed £1000 cash or a £2000 prize.To claim yr prize call our customer service representative on,0.9959424566026667,0.6874010331930496,spam,TP
+2e7f3610a5e7c9e9c35c1a0730c5de039da58d6fc9a15ea2d1d527fa0138fefd,spam,1,(Bank of Granite issues Strong-Buy) EXPLOSIVE PICK FOR OUR MEMBERS *****UP OVER 300% *********** Nasdaq Symbol CDGT That is a $5.00 per..,0.6972937192960948,0.6874010331930496,spam,TP
+688fb09bc5f4f1134b6551bec38b45d445fbcccb0300190b3451dc06decb1561,ham,0,Okie... Thanx...,0.03693198417121057,0.6874010331930496,ham,TN
+8a84979708470b853c2e4d8fc1d4b5edba75768f711deaf0b34f181038debeea,ham,0,Lmao ok I wont be needing u to do my hair anymore.,0.01692580933445526,0.6874010331930496,ham,TN
+7396a94f9de1ba98be9840464ad72991c64cd4dcce23866ec67db8c89acc65c8,ham,0,I'm at home. Please call,0.2636536444129353,0.6874010331930496,ham,TN
+f4c49539815c5f3dccf4c58524eec5f3b9ae808b2ad4df8a9729fa87579d361b,ham,0,Hey we can go jazz power yoga hip hop kb and yogasana ,0.03682549095685992,0.6874010331930496,ham,TN
+d26d9d7a440ca4e3b1002f3c41a43a5e6f5105e762cc550780d47bba869a74f3,ham,0,Have you laid your airtel line to rest?,0.41036596366661243,0.6874010331930496,ham,TN
+a3793eb32f2932997b97fb9a19f171d3d02f147186216853d6d9d7ac4a593238,spam,1,T-Mobile customer you may now claim your FREE CAMERA PHONE upgrade & a pay & go sim card for your loyalty. Call on 0845 021 3680.Offer ends 28thFeb.T&C's apply,0.9577768812906027,0.6874010331930496,spam,TP
+eb962fc8e291bdbc37c55242b7da9adfbc72d5f111d9bef6d88250067169b622,ham,0,Raviyog Peripherals bhayandar east,0.08156687375318233,0.6874010331930496,ham,TN
+dfbea03d3a58478bb4f87c3afad8e1140101da51408358ba6f5633f93f0397b0,ham,0,"A Boy loved a gal. He propsd bt she didnt mind. He gv lv lttrs, Bt her frnds threw thm. Again d boy decided 2 aproach d gal , dt time a truck was speeding towards d gal. Wn it was about 2 hit d girl,d boy ran like hell n saved her. She asked 'hw cn u run so fast?' D boy replied ""Boost is d secret of my energy"" n instantly d girl shouted ""our energy"" n Thy lived happily 2gthr drinking boost evrydy Moral of d story:- I hv free msgs:D;): gud ni8",0.043562386627612366,0.6874010331930496,ham,TN
+48e2fc18f4f02c7a6880ee0209d5ae4cc3ce74e99ea67e781c19d844305f70ec,ham,0,I gotta collect da car at 6 lei.,0.02670987833369272,0.6874010331930496,ham,TN
+d1b66b8c857f65d1b66782d56e6df8e0a1ba5950db712306fce793cb9aa2fc02,spam,1,Send a logo 2 ur lover - 2 names joined by a heart. Txt LOVE NAME1 NAME2 MOBNO eg LOVE ADAM EVE 07123456789 to 87077 Yahoo! POBox36504W45WQ TxtNO 4 no ads 150p,0.880960614044231,0.6874010331930496,spam,TP
+db3f430d2fb12050a10f742c8c879c0643606f49a065292844ee9250a475e4dc,ham,0,Where are you ? What are you doing ? Are yuou working on getting the pc to your mom's ? Did you find a spot that it would work ? I need you,0.05571181931714579,0.6874010331930496,ham,TN
+8e3cd79b84e42bcfd924f76704a7f315fe6a82510ad758c404fc90eda1c8cbd8,ham,0,Oh ok.. Wat's ur email?,0.05555624956340608,0.6874010331930496,ham,TN
+d6ed26bf0c9815320cebb0e4cf4dc29df83a242612e6ef72d285627eb4aa7821,ham,0,Oh and by the way you do have more food in your fridge! Want to go out for a meal tonight? ,0.20795917087447582,0.6874010331930496,ham,TN
+bf479d02543bc9b6c2b5ab51d665cea17608829b1f0a368b910a4c90fa81cc67,ham,0,i cant talk to you now.i will call when i can.dont keep calling.,0.04705102980498385,0.6874010331930496,ham,TN
+341adbabd00e4a5bcda760347c5c9cd1dfc018a2ca0f49f53877fc70f085658f,ham,0,I've reached already.,0.04566602311302359,0.6874010331930496,ham,TN
+488781c91f90fa903c8847a82f433a26f305badc23d30a5ec41359fc20fd1e58,ham,0,"Good morning, my Love ... I go to sleep now and wish you a great day full of feeling better and opportunity ... You are my last thought babe, I LOVE YOU *kiss*",0.025353336562010297,0.6874010331930496,ham,TN
+3ff0202a3d01755fcdabce520967fe703b4e83d2282402b01c192592e1cd5fb5,ham,0,This message is from a great Doctor in India:-): 1) Do not drink APPY FIZZ. It contains Cancer causing age,0.4362041445284349,0.6874010331930496,ham,TN
+d7767a8c1ef4fc71cab85b59fca5bc62c46b274e73fbb6ab3081126e0d2ae723,ham,0,my ex-wife was not able to have kids. Do you want kids one day?,0.04578426009870257,0.6874010331930496,ham,TN
+0da26bc21cadf9f0b48c81552cdf45aa899610d00ce150a69e4e2f88c59721f8,ham,0,"Nothing really, just making sure everybody's up to speed",0.07001324728468845,0.6874010331930496,ham,TN
+499fc7d7659335dd501af5477446e9322c1201e0f62f4688d0755ef4be7acf58,ham,0,Hi..i got the money da:),0.011147461534741403,0.6874010331930496,ham,TN
+5fa80b0419721dd26d8118aa95251c450e8ea5492a7edca1b7607c2b642893dd,ham,0,This is wishing you a great day. Moji told me about your offer and as always i was speechless. You offer so easily to go to great lengths on my behalf and its stunning. My exam is next friday. After that i will keep in touch more. Sorry.,0.02715793386756005,0.6874010331930496,ham,TN
+0c7cc641a48138b8cb77236a005791459672a19a8b9aad96eba707fcb28e0d32,ham,0,"""alright babe, justthought id sayhey! how u doin?nearly the endof me wk offdam nevamind!We will have 2Hook up sn if uwant m8? loveJen x.""",0.04601033051238425,0.6874010331930496,ham,TN
+939aa5b4af68bc1d4730a5cb669aeee7202d782f03cd71d52a15bdc03f8f44a2,ham,0,Nvm it's ok...,0.02029403437777362,0.6874010331930496,ham,TN
+d9bfca28bbd84b343ed7c79901aaebde689bbf6ecc6e8dea55cb065251238c60,ham,0,"Hello. Sort of out in town already. That . So dont rush home, I am eating nachos. Will let you know eta.",0.011018329365086727,0.6874010331930496,ham,TN
+d2116713d400172d7f5aa823f323eb6dbaf219a7e4704e4ca45c5d6f37989364,ham,0,I came hostel. I m going to sleep. Plz call me up before class. Hrishi.,0.032921134171602945,0.6874010331930496,ham,TN
+af3b62350eb4d5167d14d7b3a01c36e53485d0134e3f0a5cee9e35a2b74811ba,ham,0,Call me when u finish then i come n pick u.,0.01681948561739189,0.6874010331930496,ham,TN
+b0e3cf332bf0a73124f7909c6e88644863a87fb0ed30494168d0c101929b825e,ham,0,Yes... I trust u to buy new stuff ASAP so I can try it out,0.0540342212714282,0.6874010331930496,ham,TN
+caa291278b4cc5c05fc4e0f6f05bfef7c38ad39af78a875f5c10b6284db8c291,ham,0,Going to take your babe out ?,0.14463905441445937,0.6874010331930496,ham,TN
+c45d2990eec78294ed7d79ea0739d630d0e1a6610355aa0ff04724cda4f3c1ae,ham,0,I am 6 ft. We will be a good combination!,0.05017337464356341,0.6874010331930496,ham,TN
+020936731f6ee552744c4f85740f1daedce00f8fd411a74cc2ef46dd772f8499,ham,0,Oh k...i'm watching here:),0.015708708620054187,0.6874010331930496,ham,TN
+03986d21629f73c88832d0f74a9935963516be0fb587d6d11baaa8d15fddd63a,ham,0,How u doin baby girl ?? hope u are okay every time I call ure phone is off! I miss u get in touch,0.04226025347839621,0.6874010331930496,ham,TN
+d4688bf6a0c2710ba8bdb3a92fade9e0c4acfbccccf5f58dff67656ea8236d9e,ham,0,But my family not responding for anything. Now am in room not went to home for diwali but no one called me and why not coming. It makes me feel like died.,0.019175802580125256,0.6874010331930496,ham,TN
+e055853ef645002fc0d2b9e469eb1fbd61ee4a9a6f5a08fa87b16cab7caa8265,ham,0,But i'm surprised she still can guess right lor...,0.00784791379871817,0.6874010331930496,ham,TN
+1ce305a42eae4e8d45a75b8ac404a0ab57dc592c9222293877ccc8cad093c3eb,ham,0,Have a good trip. Watch out for . Remember when you get back we must decide about easter.,0.06408187301120745,0.6874010331930496,ham,TN
+07a7a7aedfb069a66ccb0d20dbe7ff4be3b78a310a5e7af00396d0a8a0375670,ham,0,Thk some of em find wtc too far... Weiyi not goin... E rest i dunno yet... R ur goin 4 dinner den i might b able to join...,0.03823615131318826,0.6874010331930496,ham,TN
+a72de7b759af1263bf7acb5da70b105fa404a363417ede5a6fd2fc602fd0d7d0,ham,0,"""Hi darlin i cantdo anythingtomorrow as myparents aretaking me outfor a meal. when are u free? Katexxx""",0.05358345717665088,0.6874010331930496,ham,TN
+ca61ec978a5c51f9b52758bd6865c45d3a0d4e47242f055e3c9096c84b277180,ham,0,"K, want us to come by now?",0.08575834346790741,0.6874010331930496,ham,TN
+b588bb6d11ca3cb95d902bc07429ade5d7d106621bec20060a8ca34b77eec9da,ham,0,Hai dear friends... This is my new &amp; present number..:) By Rajitha Raj (Ranju),0.1204844837990906,0.6874010331930496,ham,TN
+8e257741c9748a8cd348f8be608804b9d8a74f76f152a8b8a6421cabaaff7a59,ham,0,So when do you wanna gym?,0.05829736675052009,0.6874010331930496,ham,TN
+9daa297f3b3f9f54f723b3af26edf9855cb140502b25984a8e51d1bfcdfdaef4,ham,0,You got called a tool?,0.06866763879268797,0.6874010331930496,ham,TN
+379e66a69df3a284e84889754aaa9637e0d6eb3ea90b060f90f143b3a4fc7e4e,ham,0,You always make things bigger than they are,0.07221864248612406,0.6874010331930496,ham,TN
+9bdfe964b9e93cf3ca2ad7410ee4e457368300e858adc5efd95b2c2e06331e75,ham,0,I'm in chennai velachery:),0.017550917545406622,0.6874010331930496,ham,TN
+7cb1cbb904b0ce176b786482141afeb90942e228b96bf3ab84c5a491fc2bd5fc,ham,0,Is ur paper in e morn or aft tmr?,0.08503364381059109,0.6874010331930496,ham,TN
+ce03bda231382aa1c3f394b57caea1ea8663f134cc1d327f3671a6eb084b9043,ham,0,And by when you're done I mean now,0.057339791010493434,0.6874010331930496,ham,TN
+defebac553bac818fd884b93bce02a2838499f3f6c73994d1bb61a7c74c08434,ham,0,Eh sorry leh... I din c ur msg. Not sad already lar. Me watching tv now. U still in office?,0.029071952081983463,0.6874010331930496,ham,TN
+5ede7fa8a06d2e78ed3a2aeaa0ec576533d7f087f2b10e57b07bbd9e12e3d767,ham,0,Jus finish my lunch on my way home lor... I tot u dun wan 2 stay in sch today...,0.015451185383950355,0.6874010331930496,ham,TN
+9c4684bb819aa888bab02661688429019bd7494bcb2dff87019ee10262169973,ham,0,Dunno cos i was v late n when i reach they inside already... But we ate spageddies lor... It's e gals who r laughing at me lor...,0.005912397030590651,0.6874010331930496,ham,TN
+af60b8727e39717c8c61ed38523c57c3da3f4284bd4c83bf9accba447524177c,ham,0,Armand says get your ass over to epsilon,0.2004716811733766,0.6874010331930496,ham,TN
+8c7ea1dc4ae400325428a246dbfce32ee4904797e9ceaddcb77a3f57d9dbaf13,ham,0,Well obviously not because all the people in my cool college life went home ;_;,0.012782583501772292,0.6874010331930496,ham,TN
+c2f076d2ecdd04062ffacb55e1139c767b38f987d1d2eefb9c2996856d6a4126,ham,0,Yes baby! We can study all the positions of the kama sutra ;),0.08978045505939984,0.6874010331930496,ham,TN
+fe09e2632b7d8c702b7593edca8b0b623458869f408a5d68cc51fc9d39178f04,ham,0,I though we shd go out n have some fun so bar in town or something – sound ok?,0.03262101491665631,0.6874010331930496,ham,TN
+2a00bea30638fcbfdbf38be4e98d196bd989daed9bea218613a401e98360513a,ham,0,These won't do. Have to move on to morphine,0.2666650693098323,0.6874010331930496,ham,TN
+17ded3bfe610a6b57629140b9e6481f6e73766f47ee089951f004e3681ab7db8,ham,0,An excellent thought by a misundrstud frnd: I knw u hate me bt the day wen u'll knw the truth u'll hate urself:-( Gn:-),0.05527205645181999,0.6874010331930496,ham,TN
+9f70925faa6af062f5438fa8fb6448fa1662913673a8d3b395722ad54ba23788,ham,0,I'm so in love with you. I'm excited each day i spend with you. You make me so happy.,0.016066753525786952,0.6874010331930496,ham,TN
+28f3fbf90ac4e9f08d8574141a81b7039b4a3b243772a97405f286bfac54e1e5,spam,1,"Thanks for your ringtone order, reference number X29. Your mobile will be charged 4.50. Should your tone not arrive please call customer services 09065989180",0.9652273389475001,0.6874010331930496,spam,TP
+7aa61a377e2129f66977f6b879d19400a472a0105ec27a562cc055b979fc194a,ham,0,"Motivate Behind every darkness, there is a shining light waiting for you to find it... Behind every best friend, there is always trust and love... BSLVYL",0.18671051893477328,0.6874010331930496,ham,TN
+15b11fe5cd822be5030fa934e47ef7ecbaf60a2dec44e6a4bef7bf1d831a4137,spam,1,"Had your contract mobile 11 Mnths? Latest Motorola, Nokia etc. all FREE! Double Mins & Text on Orange tariffs. TEXT YES for callback, no to remove from records.",0.947504075325584,0.6874010331930496,spam,TP
+d914aee78c3c45dd69f95412e82e2538399691c3b985f524a497426861a14b5b,ham,0,Ü log off 4 wat. It's sdryb8i,0.053079412699788026,0.6874010331930496,ham,TN
+ce96279bcceb0c615cf044d41c837cd565b235fde3d6c0e6490ae743b73cf9fd,ham,0,K... Must book a not huh? so going for yoga basic on sunday?,0.03938673519821597,0.6874010331930496,ham,TN
+40b55f86188c14f0cf52d13e3ad28301aed596af8a62fa632ea4931f00d44ead,ham,0,Want to send me a virtual hug?... I need one,0.04523063426756023,0.6874010331930496,ham,TN
+9ac6b62172247c8530f18d2d3741155944ed9b1f06df0ba60130e732e536dc33,ham,0,When did dad get back.,0.03523246207874601,0.6874010331930496,ham,TN
+ff0a9ac23374c874cae009058168b36bd2fa359d8d10911f6b1ca8228c5550e5,ham,0,Carlos says he'll be at mu in  &lt;#&gt;  minutes,0.013244545632296519,0.6874010331930496,ham,TN
+bc86ebb3742944867d3da495d88271c0bdd1967c0a9fe5841ad71aeadb4dfdab,spam,1,PRIVATE! Your 2003 Account Statement for shows 800 un-redeemed S. I. M. points. Call 08715203652 Identifier Code: 42810 Expires 29/10/0,0.966054316097184,0.6874010331930496,spam,TP
+890bba29d84878a5bded807e13613bdb3eae82e9a9623f2e779eb3ec59a3d95f,spam,1,"Rock yr chik. Get 100's of filthy films &XXX pics on yr phone now. rply FILTH to 69669. Saristar Ltd, E14 9YT 08701752560. 450p per 5 days. Stop2 cancel",0.7430035101147542,0.6874010331930496,spam,TP
+2b153ac4a8e263ad368d9c5312ccb6df2ed0b9d9549611ec7849c1541a003124,spam,1,TheMob>Yo yo yo-Here comes a new selection of hot downloads for our members to get for FREE! Just click & open the next link sent to ur fone...,0.8113554904418684,0.6874010331930496,spam,TP
+98188b498b9db0d6026877674f9c3068e079b77e01a133774bf1bc511bb25d11,ham,0,Tomorrow i am not going to theatre. . . So i can come wherever u call me. . . Tell me where and when to come tomorrow,0.007827588114619057,0.6874010331930496,ham,TN
+36f7fc00e0fb189c35bbf23552e8545b55e663c3de4342f95633485dfac580d7,ham,0,"Uncle G, just checking up on you. Do have a rewarding month",0.09960172257451655,0.6874010331930496,ham,TN
+d393cf188994401aa3633b793a12819e1a48c89c9630f398f6b5c5d3ddb92f4d,ham,0,HI DARLIN IVE JUST GOT BACK AND I HAD A REALLY NICE NIGHT AND THANKS SO MUCH FOR THE LIFT SEE U TOMORROW XXX,0.020507517595638344,0.6874010331930496,ham,TN
+e451fde031aeb07a8b886600330abdc518fbe8430f2818074ad01307606433f0,ham,0,Hai ana tomarrow am coming on morning.  &lt;DECIMAL&gt;  ill be there in sathy then we ll go to RTO office. Reply me after came to home.,0.025286996769543407,0.6874010331930496,ham,TN
+54d626e08c1c802b305dad30b7e54a82f102390cc92c7d4db112048935236e9c,ham,0,:) ,0.08156687375318233,0.6874010331930496,ham,TN
+0b1046af7b1b2b6ffe2589930b796de783739e4ec47971ff858d14eb36996646,ham,0,Not..tel software name..,0.05822622654482249,0.6874010331930496,ham,TN
+8e15b308390ac0889e44f84eb0531d0306c17a986a97b90d59ebd343b481fcc2,ham,0,Prepare to be pounded every night...,0.15669712364400862,0.6874010331930496,ham,TN
+2ad4025d4571a32ddf19ee16649aa047e461c09d92bb597d658e7fd8f84ec525,ham,0,"Cool, I'll text you when I'm on the way",0.0430886335510008,0.6874010331930496,ham,TN
+0f8c5d02faaf40be16991abd7984573507b5eed3211391d84eb77ff4f612d788,ham,0,No. Yes please. Been swimming?,0.114006641891327,0.6874010331930496,ham,TN
+42eaacb8cab1cd3283e79474d1653ec490de98b3247fac536a6426735b1f6030,ham,0,Ya even those cookies have jelly on them,0.07222604354931328,0.6874010331930496,ham,TN
+f73027919325520a522db009bf16a6e55cc65c04ebf48b902fa61f9b2d9c2b52,ham,0,Heehee that was so funny tho,0.021512994080203407,0.6874010331930496,ham,TN
+402c2a404ec85a4bdf45e18596e491adb5b6aa4a7cfd691899f8fbba597b2de1,ham,0,CERI U REBEL! SWEET DREAMZ ME LITTLE BUDDY!! C YA 2MORO! WHO NEEDS BLOKES,0.3430924913862824,0.6874010331930496,ham,TN
+1d8f0dc568c7d915d98446fb16ee2d2719149807fc775f5ba8dc1a10ab99a6c9,ham,0,Have your lunch and come quickly and open the door:),0.11062659214561076,0.6874010331930496,ham,TN
+24607fe69ff4df94c98dcc7612247375ce40f5129add0e4314ec6ffbcde35ec8,ham,0,Dont you have message offer,0.558270106917762,0.6874010331930496,ham,TN
+3f1815ddd2e75fb139daf039a4b27014ee5d6b1f80aef1fa58b95848d121ca47,ham,0,Where do you need to go to get it?,0.07437721421641541,0.6874010331930496,ham,TN
+f181c14b407f1051e4242f7e981f14231436cf2a66e85ea68c2d46700d226cf1,ham,0,"Hey babe! I saw you came online for a second and then you disappeared, what happened ?",0.047739422751389135,0.6874010331930496,ham,TN
+8d9eda69dd48ced71f2e017b029111453db1f41057759c0cf0f33fb0dcfc10ce,ham,0,I am taking you for italian food. How about a pretty dress with no panties? :),0.030463757008636856,0.6874010331930496,ham,TN
+df49220408cd0f7392882cbba72fdb51dc8346bb6ac10f8761f2b5a3871f293d,spam,1,URGENT! Your Mobile number has been awarded with a £2000 Bonus Caller Prize. Call 09058095201 from land line. Valid 12hrs only,0.9887946546571925,0.6874010331930496,spam,TP
+31b08d2b033840df92c697c479e25a477d435e679e5037d77070c17e5c37b97d,ham,0,See the forwarding message for proof,0.3324888674959945,0.6874010331930496,ham,TN
+c50c25531c295e068a14ec4031035051d987d4f41bb545e204682ccc87ec296c,ham,0,"Aight, I'll hit you up when I get some cash",0.026684380043761984,0.6874010331930496,ham,TN
+a42cb9e3394795a63ed43d65526152348da0220c859d90b25fc380e380145abe,ham,0,"Hi, can i please get a  &lt;#&gt;  dollar loan from you. I.ll pay you back by mid february. Pls.",0.02729675037784675,0.6874010331930496,ham,TN
+9ace0111e9574683cccb7ee2c3fafb9ab10eccfc7437c92df98ec7ee644d75ec,spam,1,3. You have received your mobile content. Enjoy,0.9109821292693175,0.6874010331930496,spam,TP
+5dbf038097caaa3fd3d9cb35bae3cf40a3063e72ed38c89eddd308d37c2cb14c,ham,0,"Ha. You don‘t know either. I did a a clever but simple thing with pears the other day, perfect for christmas.",0.0479020822531877,0.6874010331930496,ham,TN
+ce124010e8f1acb8c31ba082c0b839150659bb5a880da8cef4ca91ebead058ef,ham,0,Dude ive been seeing a lotta corvettes lately,0.0965978585841116,0.6874010331930496,ham,TN
+a9109dbcb7b14571776a991002882f1fec9046d3a87c97e4d0420e312c5f1dbc,ham,0,Sounds like a plan! Cardiff is still here and still cold! I'm sitting on the radiator!,0.10195516032944558,0.6874010331930496,ham,TN
+879eaa8114482d1766d3715be60c558da994257c56d1d81b07a3e7f528dd37d9,spam,1,Good Luck! Draw takes place 28th Feb 06. Good Luck! For removal send STOP to 87239 customer services 08708034412,0.8239195163961819,0.6874010331930496,spam,TP
+4503ae87f7eca67097dd62a5d70b2bda357d0f5a4777df649265114ca79510d3,ham,0,I know that my friend already told that.,0.0077284689563126546,0.6874010331930496,ham,TN
+7ccf571b82a5d3850853e1df3f078e0b1f4fee49c9389f70090ca479104a53e0,spam,1,Dear Subscriber ur draw 4 £100 gift voucher will b entered on receipt of a correct ans. When was Elvis Presleys Birthday? TXT answer to 80062,0.7233458748549061,0.6874010331930496,spam,TP
+dc0e3fa27e3485719aefeed856508acf0a6110a65bc01043b892c0bcbc8e9723,ham,0,I am back. Good journey! Let me know if you need any of the receipts. Shall i tell you like the pendent?,0.01843979585472921,0.6874010331930496,ham,TN
+5c927092d6b1ef34528810e1c020439230b7a6aab632ea49c6c5118f8bde886d,ham,0,Lol you won't feel bad when I use her money to take you out to a steak dinner =D,0.0626538216418623,0.6874010331930496,ham,TN
+abd1d7e217d0a885ad764199254433c0dbaea939f126a46d027368aad3267e1b,ham,0,Yo theres no class tmrw right?,0.019555693578690775,0.6874010331930496,ham,TN
+b7b8e838f0aa02ec2cf5369a4508ca12364c1f34abf2b2cb1d2e594197f1249e,ham,0,On the road so cant txt,0.2163341331388873,0.6874010331930496,ham,TN
+994972de41ef31d9e652f4bd97a6757177fcee70d337f045fbe2eb5b9791e16d,ham,0,Everybody had fun this evening. Miss you.,0.11272060942923451,0.6874010331930496,ham,TN
+27f53a958fe0c7815642b07c73244eff6d8e578ad2619bf04d21f555cc9a392f,spam,1,"Dear Voucher Holder, To claim this weeks offer, at your PC please go to http://www.wtlp.co.uk/text. Ts&Cs apply.",0.9277635875132351,0.6874010331930496,spam,TP
+cbf422aa3c25ffed3265824571142f81a19b2f5541b6e781e5ed53204e702fd1,ham,0,Don't forget who owns you and who's private property you are ... And be my good boy always .. *passionate kiss*,0.09417192169721181,0.6874010331930496,ham,TN
+edf255188ea6fdf344f2164868c88aa6ecf1cf1a88328a9e0f09e9e9b4482530,ham,0,I want to tel u one thing u should not mistake me k THIS IS THE MESSAGE THAT YOU SENT:),0.02837499592773528,0.6874010331930496,ham,TN
